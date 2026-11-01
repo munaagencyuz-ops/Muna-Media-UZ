@@ -15,6 +15,8 @@
   "assets/bundles/services.bundle.js",
   "assets/city-hub.2cbcad7a1d9297df.css",
   "assets/city-hub.2b018e56af41c809.js",
+  "assets/city-hub.59ff34c1e0d12cda.css",
+  "assets/city-services.ebafc916d282dfd1.css",
   "assets/cases/unionpay-logo.png",
   "assets/cases/xiaomi-logo.png",
   "assets/favicon/android-chrome-192x192.png",
@@ -120,5 +122,17 @@
   "smm.html",
   "telegram-marketing.html",
   "unionpay.html",
-  "xiaomi.html"
+  "xiaomi.html",
+  "assets/bundles/index.86fededf450ac5a8.bundle.js",
+  "assets/bundles/about.c323b7cd61bb727a.bundle.js",
+  "assets/bundles/influence.af5553ffea6cfe53.bundle.js",
+  "assets/bundles/services.ffccc632a0dc3b86.bundle.js",
+  "assets/bundles/service-detail.b8a057a0f2e16dcd.bundle.js",
+  "assets/bundles/case-detail.448d31499b54fafd.bundle.js",
+  "assets/bundles/cases.719a632114939c5d.bundle.js",
+  "assets/bundles/koronapay.c9c0b22247755f69.bundle.js",
+  "assets/bundles/index.55e8bf11c5682774.bundle.js",
+  "assets/bundles/about.d4a3f5366e120c11.bundle.js",
+  "assets/bundles/influence.93a98d966fe82474.bundle.js",
+  "assets/bundles/services.d6d5d72cb5c58939.bundle.js"
 ]

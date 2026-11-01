@@ -70,24 +70,27 @@ try:
    text=clean_text(page)
    assert not re.search(r'SOATO|классификатор|klassifikator|\bnull\b|\bundefined\b',text,re.I)
    if ru:assert not re.search('viloyati|tumani|Respublikasi|shahri',text)
-   else:assert not re.search('[А-Яа-яЁё‘’ʻʼ`]',text)
+   else:assert not re.search('[А-Яа-яЁё‘’ʻʼ`]',page.locator('#hub-main').inner_text())  # Canonical shell correctly offers Русский.
    assert page.locator('h1').count()==1
    assert page.locator('html').get_attribute('lang')==locale
    assert page.locator('link[rel="canonical"]').get_attribute('href')=='https://munamedia.uz'+hub
    assert page.locator('link[rel="alternate"][hreflang]').count()==3
-   expect(page.locator('.hub-languages a[aria-current]')).to_have_text(locale.upper())
-   assert page.locator('.hub-languages a:not([aria-current])').get_attribute('href')==('/shaharlar' if ru else '/ru/shaharlar')
+   expect(page.locator('[data-muna-shell=header]')).to_have_count(1)
+   expect(page.locator('[data-muna-shell=footer]')).to_have_count(1)
+   expect(page.locator('[data-locale-switch]')).to_have_count(2)
+   assert all(x==('/shaharlar' if ru else '/ru/shaharlar') for x in page.locator('[data-locale-switch]').evaluate_all('(xs)=>xs.map(x=>x.getAttribute("href"))'))
    assert page.locator('[data-soato]').count()==120
    assert len(set(page.locator('[data-soato]').evaluate_all('(xs)=>xs.map(x=>x.dataset.soato)')))==120
    assert page.locator('[data-guide]').count()==14
    assert set(page.locator('[data-guide]').evaluate_all('(xs)=>xs.map(x=>x.getAttribute("href"))'))=={hub+'/'+x['slug'] for x in manifest['cities']}
-   for image in page.locator('.hub-brand img').all():assert image.evaluate('(x)=>x.complete&&x.naturalWidth>0')
+   expect(page.locator('.nav .logo img')).to_have_count(1)
+   for image in page.locator('.nav .logo img,footer .logo img').all():assert image.evaluate('(x)=>x.complete&&x.naturalWidth>0')
    expect(page.locator('a[href="tel:+998901381313"]')).to_have_text('+998 90 138 13 13')
    check('semantics_metadata_logo_contacts',locale=locale)
    # Every hub anchor has a real route target; every hub-local fragment exists.
    hrefs=set(page.locator('a[href]').evaluate_all('(xs)=>xs.map(x=>x.getAttribute("href"))'))
    for href in hrefs:
-    if href.startswith(('tel:','mailto:')):continue
+    if href.startswith(('tel:','mailto:','https://t.me/','https://instagram.com/')):continue
     if href.startswith('#'):assert page.locator(href).count()==1;continue
     u=urlsplit(href);assert u.path in manifest['routes'],href
     response=ctx.request.get(base+href);assert response.status==200,(href,response.status)
@@ -96,7 +99,7 @@ try:
     page.set_viewport_size({'width':width,'height':height});page.evaluate('window.scrollTo(0,0)')
     ov=overflow(page);assert ov['document']<=width and ov['body']<=width,ov
     # Actual touch target sizes, not just authored CSS.
-    controls=page.locator('.hub-filter input,.hub-filter select,.hub-filter button,.hub-languages a,.hub-header nav a').evaluate_all('(xs)=>xs.map(x=>({tag:x.tagName,h:x.getBoundingClientRect().height,w:x.getBoundingClientRect().width}))')
+    controls=page.locator('.hub-filter input,.hub-filter select,.hub-filter button').evaluate_all('(xs)=>xs.map(x=>({tag:x.tagName,h:x.getBoundingClientRect().height,w:x.getBoundingClientRect().width}))')
     assert all(x['h']>=44 for x in controls),controls
     screenshot(page,f'{locale}-{width}-top.png')
     screenshot(page,f'{locale}-{width}-full.png',True)

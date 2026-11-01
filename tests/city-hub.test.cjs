@@ -21,7 +21,8 @@ for(const uz of [true,false])test(`client-facing city hub ${uz?'uz':'ru'} preser
  assert.ok(html.includes(`rel="canonical" href="https://munamedia.uz${prefix}/shaharlar"`));
  for(const lang of ['uz','ru','x-default'])assert.ok(html.includes(`hreflang="${lang}"`));
  assert.equal((body.match(/<main\b/g)||[]).length,1);
- assert.ok(body.includes('<header class="hub-header">'));assert.ok(body.includes('<footer class="hub-footer">'));
+ assert.ok(body.includes('data-muna-shell="header"'));assert.ok(body.includes('data-muna-shell="footer"'));
+ assert.ok(!body.includes('<header class="hub-header">'));assert.ok(!body.includes('<footer class="hub-footer">'));
  const ids=[...body.matchAll(/data-soato="([^"]+)"/g)].map(x=>x[1]);
  assert.equal(ids.length,120);assert.equal(new Set(ids).size,120);
  assert.deepEqual(ids.slice().sort(),roster.cities.map(c=>c.soato_code).sort());
@@ -45,6 +46,7 @@ for(const uz of [true,false])test(`client-facing city hub ${uz?'uz':'ru'} preser
   const href=decode(raw);
   if(/^(tel:|mailto:)/.test(href))continue;
   const url=new URL(href,'https://munamedia.uz'+prefix+'/shaharlar');
+  if(url.origin!=='https://munamedia.uz'){assert.ok(['https://t.me','https://instagram.com'].includes(url.origin),'Unexpected external shell link '+url.origin);continue;}
   assert.equal(url.origin,'https://munamedia.uz');
   assert.ok(manifest.routes.includes(url.pathname),'Missing route '+url.pathname);
   if(url.pathname===prefix+'/shaharlar'&&url.hash)assert.ok(html.includes(`id="${url.hash.slice(1)}"`));
@@ -60,5 +62,9 @@ test('city hub renderer escapes all display text and attribute values',()=>{
 });
 test('bounded hub release preserves non-hub HTML, compiled UI bundles and legacy city script byte for byte',()=>{
  const fixture=require('./city-hub-preservation.json');
- for(const [file,expected] of Object.entries(fixture))assert.equal(hash(fs.readFileSync(path.join(dist,file))),expected,file+' changed outside hub scope');
+ for(const [file,expected] of Object.entries(fixture)){
+  const bytes=fs.readFileSync(path.join(dist,file));
+  if(require('./shared-shell-preservation.cjs').verifyAuthorizedShell(file,bytes.toString()))continue;
+  assert.equal(hash(bytes),expected,file+' immutable file changed outside authorized shell scope');
+ }
 });

@@ -3,7 +3,7 @@ const MUNA_UZ = document.documentElement.lang === 'uz';
 function munaText(ru, uz) { return MUNA_UZ ? uz : ru; }
 function munaCityTask() {
  const code=new URLSearchParams(window.location.search).get('soato');
- return Object.hasOwn(MUNA_CITY_NAMES,code) ? munaText('Город: ', 'Shahar: ')+MUNA_CITY_NAMES[code]+' (SOATO '+code+')' : '';
+ return Object.hasOwn(MUNA_CITY_NAMES,code) ? munaText('Город: ', 'Shahar: ')+MUNA_CITY_NAMES[code][MUNA_UZ?'uz':'ru']+' (SOATO '+code+')' : '';
 }
 function munaLocaleHref(href) {
  if (typeof href !== 'string') return href;

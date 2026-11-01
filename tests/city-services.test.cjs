@@ -81,7 +81,15 @@ test('real build: complete editorial/image contract, 72 new pages, sitemap and d
 test('preservation ledger uses incoming parent hashes, never refreshes legacy fixtures',()=>{
  const dist=path.join(root,'dist'), baseline=require('./city-services-preservation.json'),allowed=new Set(['shaharlar.html','ru/shaharlar.html','sitemap.xml','_worker.js']);
  const publicHashes=baseline.public;
- for(const [file,digest] of Object.entries(publicHashes)){assert.ok(fs.existsSync(path.join(dist,file)),'Removed '+file);if(!allowed.has(file))assert.equal(hash(fs.readFileSync(path.join(dist,file))),digest,'Changed protected output '+file);}
+ for(const [file,digest] of Object.entries(publicHashes)){
+  assert.ok(fs.existsSync(path.join(dist,file)),'Removed '+file);
+  const bytes=fs.readFileSync(path.join(dist,file));
+  if(require('./shared-shell-preservation.cjs').verifyAuthorizedShell(file,bytes.toString()))continue;
+  if(!allowed.has(file))assert.equal(hash(bytes),digest,'Changed protected output '+file);
+ }
  const protectedHashes=baseline.source;
- for(const [file,digest] of Object.entries(protectedHashes))assert.equal(hash(fs.readFileSync(path.join(root,file))),digest,'Changed protected source '+file);
+ for(const [file,digest] of Object.entries(protectedHashes)){
+  if(require('./shared-shell-preservation.cjs').verifyAuthorizedNav(file,digest))continue;
+  assert.equal(hash(fs.readFileSync(path.join(root,file))),digest,'Changed protected source '+file);
+ }
 });

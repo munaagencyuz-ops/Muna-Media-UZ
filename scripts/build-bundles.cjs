@@ -42,8 +42,9 @@ const builds = [
 async function buildOne({ out, inputs }) {
   const localeDir = path.resolve(__dirname, '../locales');
   const serviceCopy = require(path.join(localeDir, 'services-uz.cjs'));
-  const cityNames = Object.fromEntries(require(path.join(localeDir,'city-roster.json')).cities.map(c=>[c.soato_code,c.name_uz_display]));
-  const source = 'const MUNA_CITY_NAMES = '+JSON.stringify(cityNames)+';\n'+fs.readFileSync(path.join(localeDir, 'runtime.jsx'), 'utf8') + '\n' + inputs
+  const cityNames = Object.fromEntries(require(path.join(localeDir,'city-roster.json')).cities.map(c=>[c.soato_code,{uz:c.name_uz_display,ru:c.administrative_status==='capital_city'?'Ташкент':c.name_ru_source}]));
+  // Locale must initialize before catalog replacements can call munaText in names.
+  const source = fs.readFileSync(path.join(localeDir, 'runtime.jsx'), 'utf8')+'\nconst MUNA_CITY_NAMES = '+JSON.stringify(cityNames)+';\n' + inputs
     .map((file) => `// ---- ${file} ----\n${fs.readFileSync(file, 'utf8')}` + (file === 'service-detail-data.jsx' ? `\nif (MUNA_UZ) Object.entries(${JSON.stringify(serviceCopy)}).forEach(([key,value]) => {if(SERVICE_PAGES[key]) Object.assign(SERVICE_PAGES[key],value)});` : ''))
     .join('\n\n');
   const result = await esbuild.transform(source, {
@@ -62,12 +63,27 @@ async function buildOne({ out, inputs }) {
     const uz=value.match(/^\s*/)[0]+catalog[value].trim()+value.match(/\s*$/)[0];
     return `munaText(${token},${JSON.stringify(uz)})`;
   });
-  fs.writeFileSync(out, localized.trimEnd() + '\n');
-  console.log(`built ${out} from ${inputs.join(', ')}`);
+  // Published /assets/* URLs are immutable. Retain all eight legacy files.
+  // Staged pages use a static canonical shell, so legacy app shell mounts are inert.
+  const guarded = localized.replace(/function Nav\(\) \{/, 'function Nav() { if (window.__MUNA_STATIC_SHELL__) return null;')
+    .replace(/function MunaFooter\(\) \{/, 'function MunaFooter() { if (window.__MUNA_STATIC_SHELL__) return null;');
+  const bytes=guarded.trimEnd()+'\n';
+  const hash=require('node:crypto').createHash('sha256').update(bytes).digest('hex').slice(0,16);
+  const immutable=out.replace('.bundle.js','.'+hash+'.bundle.js');
+  fs.writeFileSync(immutable,bytes);
+  return {out,immutable};
 }
 
 async function buildAll() {
-  for (const build of builds) await buildOne(build);
+  const built=[];
+  for (const build of builds) built.push(await buildOne(build));
+  require('./site-shell/build.cjs').build();
+  const manifestPath=path.resolve('scripts/public-files.json');
+  const publicFiles=JSON.parse(fs.readFileSync(manifestPath,'utf8'));
+  for(const entry of built)if(!publicFiles.includes(entry.immutable))publicFiles.push(entry.immutable);
+  fs.writeFileSync(manifestPath,JSON.stringify(publicFiles,null,2)+'\n');
+  fs.mkdirSync('.build',{recursive:true});
+  fs.writeFileSync('.build/bundle-manifest.json',JSON.stringify(built,null,2)+'\n');
   // Immutable assets need a new URL whenever their bytes change.
   const crypto = require('crypto');
   for (const file of fs.readdirSync('.').filter(file => file.endsWith('.html'))) {
@@ -80,10 +96,7 @@ async function buildAll() {
       updated = updated.replace(/(body\s*\{[^}]*?)overflow-x:\s*hidden;?/g, '$1');
       updated = updated.replace(/(text-rendering: optimizeLegibility;\n)[ \t]*\n/g, '$1');
     }
-    updated = updated.replace(/(assets\/bundles\/[a-z-]+\.bundle\.js)(?:\?[^"']*)?/g, (_, asset) => {
-      const version = crypto.createHash('sha256').update(fs.readFileSync(asset)).digest('hex').slice(0, 16);
-      return `${asset}?v=${version}`;
-    });
+    updated = updated.replace(/assets\/bundles\/([a-z-]+)(?:\.[a-f0-9]{16})?\.bundle\.js(?:\?[^"']*)?/g, (all,name) => built.find(entry=>entry.out===`assets/bundles/${name}.bundle.js`)?.immutable || all);
     if (['index.html','about.html','influence.html','services-uzbekistan.html'].includes(file)) {
       // Keep a usable email fallback before React attaches (also on script failure).
       // The Uzbek staging template already supplies its localized email link.

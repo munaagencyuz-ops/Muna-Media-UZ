@@ -49,7 +49,7 @@ export async function onRequest(context) {
 }
 
 function shouldSkip(pathname) {
-  return pathname.startsWith('/api/') || pathname.startsWith('/blog') || pathname.startsWith('/assets/') || pathname.includes('.') && !pathname.endsWith('.html')
+  return pathname.startsWith('/api/') || /^\/(?:ru\/)?blog(?:\/|$)/.test(pathname) || pathname.startsWith('/assets/') || pathname.includes('.') && !pathname.endsWith('.html')
 }
 
 function normalizePath(pathname) {

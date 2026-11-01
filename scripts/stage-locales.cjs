@@ -4,6 +4,7 @@ const catalog=require('../locales/uz.json');
 const roster=require('../locales/city-roster.json');
 const {createHash}=require('node:crypto');
 const {renderHub}=require('./city-hub/render.cjs');
+const shell=require('./site-shell/build.cjs');
 if(roster.cities.length!==120 || new Set(roster.cities.map(c=>c.soato_code)).size!==120)throw Error('City roster count mismatch');
 const ORIGIN='https://munamedia.uz';
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
@@ -15,9 +16,9 @@ const special={
  influence:["Blogerlar bilan reklama | Muna Media","O'zbekistondagi auditoriya uchun bloger tanlash, tekshiruv, brif, reklama xaridi va natija hisobi."],
  'influencer-marketing':["Blogerlar bilan reklama xizmatlari | Muna Media","Bloger auditoriyasi, til, hudud va obro'ni tekshirish. Nashrlar, shartnomalar va natijani hisoblash tartibi."],
  cases:["Reklama loyihalari arxivi | Muna Media","Xiaomi, UnionPay va KoronaPay tarixiy loyihalari. Arxiv natijalari yangi kampaniya uchun kafolat emas."],
- xiaomi:["Xiaomi loyihasi arxivi | Muna Media","Xiaomi bilan ishlash tarixiy loyihasi. Asl matn va loyiha raqamlari rus tilida saqlangan."],
+ xiaomi:["Xiaomi loyihasi arxivi | Muna Media","Xiaomi bilan tarixiy ish: blogerlar, mahsulot taqdimoti va kampaniya misollari. Arxiv natijalari yangi kampaniyaga kafolat emas."],
  unionpay:["UnionPay loyihasi arxivi | Muna Media","UnionPay promo kampaniyasi arxivi. Asl matn va tarixiy raqamlar saqlangan, yangi natija va'da qilinmaydi."],
- koronapay:["KoronaPay loyihasi arxivi | Muna Media","KoronaPay tarixiy loyihasi. Asl materiallar rus tilida saqlangan. Natijalar yangi kampaniyaga kafolat emas."],
+ koronapay:["KoronaPay loyihasi arxivi | Muna Media","KoronaPay tarixiy loyihasi: blogerlar va reklama natijalari. Arxiv raqamlari yangi kampaniya uchun kafolat emas."],
  blog:["Marketing va reklama blogi | Muna Media","O'zbekistonda reklamani rejalashtirish va boshqarish haqida maqolalar."]
 };
 function metadata(file,html){
@@ -43,6 +44,7 @@ function seo(html,p,uz,title,description){
 module.exports=function generate(root,dist,files){
  const generated=[];const routes=[];
  const write=(f,s)=>{fs.mkdirSync(path.dirname(path.join(dist,f)),{recursive:true});fs.writeFileSync(path.join(dist,f),s);generated.push(f);};
+ shell.stage(write);
  const pages=files.filter(f=>!f.includes('/')&&f.endsWith('.html')&&f!=='404.html');
  for(const file of pages){
   const p=file==='index.html'?'/':'/'+file.replace('.html','');routes.push(p,'/ru'+(p==='/'?'/':p));
@@ -59,15 +61,15 @@ module.exports=function generate(root,dist,files){
   }
   ru=ru.replace(/href="\/(?!assets\/|cms\/|api\/|favicon|site\.webmanifest|ru\/)([^"\s]*)"/g,(m,x)=>x.startsWith('/')?m:`href="/ru/${x}"`);
   // Canonical/alternate are absolute; assets stay shared and root-absolute.
-  write(file,uz);write('ru/'+file,ru);
+  write(file,shell.inject(uz,'uz',p));write('ru/'+file,shell.inject(ru,'ru','/ru'+(p==='/'?'/':p)));
  }
  const expansion=require('./city-services/render.cjs').generate(root,dist,write);
  routes.push(...expansion.routes);
  const template=fs.readFileSync(path.join(dist,'index.html'),'utf8');
  function cityPage(p,uz,title,desc,body){
   let html=seo(template.replace(/<link rel="alternate"[^>]*>/g,''),p,uz,title,desc);
-  html=html.replace(/<div id="root">[\s\S]*?<\/main><\/div>/,`<div id="root">${body}</div>`)
-   .replace(/<script src="\/assets\/(?:vendor|bundles)\/[^>]+><\/script>/g,'');
+  const frame=shell.frame(uz?'uz':'ru',(uz?'':'/ru')+p);
+  html=html.replace(/<body>[\s\S]*?<\/body>/,`<body>${frame.header}${body}${frame.footer}${frame.scripts}</body>`);
   const canonical=ORIGIN+(uz?p:'/ru'+p);
   const breadcrumbs={'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:uz?'Bosh sahifa':'Главная',item:ORIGIN+(uz?'/':'/ru/')},{'@type':'ListItem',position:2,name:uz?'Shaharlar':'Города',item:ORIGIN+(uz?'':'/ru')+'/shaharlar'},...(p==='/shaharlar'?[]:[{'@type':'ListItem',position:3,name:title.replace(' | Muna Media',''),item:canonical}])]};
   html=html.replace('</head>','<style>.city-nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;padding-bottom:24px;border-bottom:1.5px solid var(--ink)}.city-nav a{font-size:14px;text-decoration:none}.city-nav img{max-width:42vw;height:auto}.seo-fallback ol li,.seo-fallback ul li{margin-bottom:10px}</style></head>');
@@ -80,13 +82,14 @@ module.exports=function generate(root,dist,files){
   // Hub-only assets are content addressed: /assets/* is immutable for one year.
   const hubAssets={};
   for(const ext of ['css','js']){
-   const content=fs.readFileSync(path.join(__dirname,'city-hub/hub.'+ext),'utf8');
+   const raw=fs.readFileSync(path.join(__dirname,'city-hub/hub.'+ext),'utf8');
+   const content=ext==='css'?shell.scopeCss(raw,'#hub-main'):raw;
    const hash=createHash('sha256').update(content).digest('hex').slice(0,16);
    const asset='assets/city-hub.'+hash+'.'+ext;
    write(asset,content);hubAssets[ext]='/'+asset;
   }
   let hubHtml=cityPage('/shaharlar',uz,rendered.title,rendered.description,rendered.body)
-   .replace(/<style>[\s\S]*?<\/style>/g,'')
+   .replace(/<style>[\s\S]*?<\/style>/,'')
    .replace('</head>',`<link rel="stylesheet" href="${hubAssets.css}"></head>`)
    .replace('<script src="/assets/city-directory.js" defer></script>',`<script src="${hubAssets.js}" defer></script>`);
   write((uz?'':'ru/')+'shaharlar.html',hubHtml);
@@ -99,7 +102,7 @@ module.exports=function generate(root,dist,files){
    const checklist=uz?c.checklist:c.ruChecklist;
    const related=[cities[(i+1)%cities.length],cities[(i+cities.length-1)%cities.length]];
    const scope=uz?"Media reja, matn va hisobotni masofadan tayyorlaymiz. Mahalliy suratga olish, montaj, tadbir yoki joylashtirish kerak bo'lsa, pudratchi, ruxsat, logistika va muddatni alohida tekshiramiz. Bu shaharda ofisimiz yoki tayyor inventarimiz borligi haqidagi da'vo emas.":'Медиаплан, тексты и отчетность готовим дистанционно. Для местной съемки, монтажа, события или размещения отдельно проверяем подрядчика, разрешения, логистику и сроки. Это не заявление о местном офисе или готовом инвентаре.';
-   const body=`<main class="seo-fallback">${nav}<p><a href="${hub}">${uz?'Barcha shaharlar':'Все города'}</a> / ${esc(name)}</p><h1>${esc(title.replace(' | Muna Media',''))}</h1><p>${esc(uz?c.region:c.ruRegion)}</p><section><h2>${esc(focus)}</h2><p>${esc(uz?c.intro:c.ruIntro)}</p></section><section><h2>${uz?'Brifga nimalarni kiriting':'Что включить в бриф'}</h2><ol>${checklist.map(x=>'<li>'+esc(x)+'</li>').join('')}</ol></section><section><h2>${uz?'Rejalashtirish misoli':'Пример планирования'}</h2><p>${esc(uz?c.scenario:c.ruScenario)}</p><p>${uz?'Bu bajarilgan kampaniya yoki kafolatlangan natija emas.':'Это не выполненная кампания и не гарантированный результат.'}</p></section><section><h2>${uz?'Bajarish doirasi va tekshiruvlar':'Исполнение и проверки'}</h2><p>${esc(scope)}</p><ul><li>${uz?'Ish hajmi va narx faqat brifdan keyin kelishiladi.':'Объем и цена согласуются только после брифа.'}</li><li>${uz?'Reklama joylari va mahalliy pudratchilar mavjudligi tasdiqlanadi.':'Наличие рекламных мест и местных подрядчиков подтверждается отдельно.'}</li><li>${uz?'Davr, ruxsatlar va hisobot turi yozma kelishiladi.':'Период, разрешения и отчетность согласуются письменно.'}</li></ul></section><section><h2>${uz?'Mos xizmatlar':'Подходящие услуги'}</h2>${c.services.map(slug=>{return `<p><a href="${prefix}/${slug}">${esc(uz?special[slug]?.[0]?.replace(' | Muna Media','')||catalog[{'context-ads':'Контекстная реклама','seo-optimization':'SEO-оптимизация','smm':'SMM','led-screens':'LED-экраны','telegram-marketing':'Telegram-маркетинг','influencer-marketing':'Инфлюенс-маркетинг','event-management':'Ивент-менеджмент','mall-ads':'Реклама в торговых центрах'}[slug]]||'SMM':{'context-ads':'Контекстная реклама','seo-optimization':'SEO','smm':'SMM','led-screens':'LED-экраны','telegram-marketing':'Telegram-маркетинг','influencer-marketing':'Инфлюенс-маркетинг','event-management':'События','mall-ads':'Реклама в ТЦ'}[slug])}</a></p>`}).join('')}<a class="btn lime" href="${prefix}/?soato=${official.city_soato_code}#contact">${uz?'Shahar va vazifani yozish':'Указать город и задачу'}</a></section><section><h2>${uz?'Boshqa shaharlar briflari':'Брифы других городов'}</h2>${related.map(x=>`<p><a href="${hub}/${x.slug}">${esc(uz?x.name:x.ruName)}</a></p>`).join('')}</section><p>${uz?'O\'zbekiston bo\'ylab reklama. Aloqa:':'Реклама в Узбекистане. Контакт:'} <a href="mailto:info@munamedia.me">info@munamedia.me</a></p></main>`;
+   const body=`<main class="seo-fallback" data-page="guide"><p><a href="${hub}">${uz?'Barcha shaharlar':'Все города'}</a> / ${esc(name)}</p><h1>${esc(title.replace(' | Muna Media',''))}</h1><p>${esc(uz?c.region:c.ruRegion)}</p><section><h2>${esc(focus)}</h2><p>${esc(uz?c.intro:c.ruIntro)}</p></section><section><h2>${uz?'Brifga nimalarni kiriting':'Что включить в бриф'}</h2><ol>${checklist.map(x=>'<li>'+esc(x)+'</li>').join('')}</ol></section><section><h2>${uz?'Rejalashtirish misoli':'Пример планирования'}</h2><p>${esc(uz?c.scenario:c.ruScenario)}</p><p>${uz?'Bu bajarilgan kampaniya yoki kafolatlangan natija emas.':'Это не выполненная кампания и не гарантированный результат.'}</p></section><section><h2>${uz?'Bajarish doirasi va tekshiruvlar':'Исполнение и проверки'}</h2><p>${esc(scope)}</p><ul><li>${uz?'Ish hajmi va narx faqat brifdan keyin kelishiladi.':'Объем и цена согласуются только после брифа.'}</li><li>${uz?'Reklama joylari va mahalliy pudratchilar mavjudligi tasdiqlanadi.':'Наличие рекламных мест и местных подрядчиков подтверждается отдельно.'}</li><li>${uz?'Davr, ruxsatlar va hisobot turi yozma kelishiladi.':'Период, разрешения и отчетность согласуются письменно.'}</li></ul></section><section><h2>${uz?'Mos xizmatlar':'Подходящие услуги'}</h2>${c.services.map(slug=>{return `<p><a href="${prefix}/${slug}">${esc(uz?special[slug]?.[0]?.replace(' | Muna Media','')||catalog[{'context-ads':'Контекстная реклама','seo-optimization':'SEO-оптимизация','smm':'SMM','led-screens':'LED-экраны','telegram-marketing':'Telegram-маркетинг','influencer-marketing':'Инфлюенс-маркетинг','event-management':'Ивент-менеджмент','mall-ads':'Реклама в торговых центрах'}[slug]]||'SMM':{'context-ads':'Контекстная реклама','seo-optimization':'SEO','smm':'SMM','led-screens':'LED-экраны','telegram-marketing':'Telegram-маркетинг','influencer-marketing':'Инфлюенс-маркетинг','event-management':'События','mall-ads':'Реклама в ТЦ'}[slug])}</a></p>`}).join('')}<a class="btn lime" href="${prefix}/?soato=${official.city_soato_code}#contact">${uz?'Shahar va vazifani yozish':'Указать город и задачу'}</a></section><section><h2>${uz?'Boshqa shaharlar briflari':'Брифы других городов'}</h2>${related.map(x=>`<p><a href="${hub}/${x.slug}">${esc(uz?x.name:x.ruName)}</a></p>`).join('')}</section><p>${uz?'O\'zbekiston bo\'ylab reklama. Aloqa:':'Реклама в Узбекистане. Контакт:'} <a href="mailto:info@munamedia.me">info@munamedia.me</a></p></main>`;
    let html=cityPage(p,uz,title,uz?c.intro:c.ruIntro,body);
    // City language switch must point to the exact equivalent, not the hub.
    html=html.replace(`href="${uz?'/ru/shaharlar':'/shaharlar'}" lang=`,`href="${uz?'/ru':''}${p}" lang=`);

@@ -435,7 +435,11 @@ function Nav() {
           <button
             className={`burger-btn ${isOpen ? 'open' : ''}`}
             onClick={() => setIsOpen(!isOpen)}
-            aria-label="Toggle navigation menu"
+            aria-label={isOpen ? munaText('Закрыть меню', 'Menyuni yopish') : munaText('Открыть меню', 'Menyuni ochish')}
+            data-open-label={munaText('Открыть меню', 'Menyuni ochish')}
+            data-close-label={munaText('Закрыть меню', 'Menyuni yopish')}
+            aria-expanded={isOpen}
+            aria-controls="muna-mobile-drawer"
           >
             <span className="burger-line" />
             <span className="burger-line" />
@@ -444,7 +448,7 @@ function Nav() {
         </div>
 
         {/* Mobile Menu Drawer */}
-        <div className={`mobile-drawer ${isOpen ? 'open' : ''}`}>
+        <div id="muna-mobile-drawer" className={`mobile-drawer ${isOpen ? 'open' : ''}`} aria-hidden={!isOpen} role="dialog" aria-label={munaText('Основное меню', 'Asosiy menyu')}>
           <div className="mobile-drawer-links">
             {links.map((link, idx) => (
               <React.Fragment key={idx}>
@@ -491,7 +495,6 @@ function Nav() {
           </div>
         </div>
       </nav>
-      {MUNA_UZ && /^\/(cases|xiaomi|unionpay|koronapay)(?:\/|$)/.test(window.location.pathname) && <aside className="container" lang="uz" style={{paddingTop:18,paddingBottom:18}}>Arxiv loyihalari. Asl matn va tarixiy raqamlar rus tilida saqlangan. Ular yangi kampaniya natijasiga kafolat emas.</aside>}
     </>
   );
 }

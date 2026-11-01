@@ -1,5 +1,6 @@
 const fs = require('node:fs'), path = require('node:path'), {createHash} = require('node:crypto');
 const copy = require('./copy.cjs');
+const shell=require('../site-shell/build.cjs');
 const ORIGIN = 'https://munamedia.uz';
 const esc = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
 const hash = b => createHash('sha256').update(b).digest('hex');
@@ -81,8 +82,8 @@ function renderPage({city, service, page, images, locale, assets, catalog}) {
  ];
  const button = (href,label,secondary=false) => `<a class="cs-button${secondary?' cs-secondary':''}" href="${href}">${esc(label)} <span aria-hidden="true">↗</span></a>`;
  const logo = `<a href="${home}" class="cs-brand" aria-label="Muna Media · ${esc(t.home)}"><img src="/assets/logo/muna-media-navbar-logo.jpg" alt="MUNA MEDIA" width="156" height="60"></a>`;
- return `<!doctype html><html lang="${locale}"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(p.title)}</title><meta name="description" content="${esc(p.description)}"><link rel="canonical" href="${canonical}">${['uz','ru','x-default'].map(l=>`<link rel="alternate" hreflang="${l}" href="${ORIGIN+route(city,service,l==='x-default'?'uz':l)}">`).join('')}<meta property="og:type" content="website"><meta property="og:title" content="${esc(p.title)}"><meta property="og:description" content="${esc(p.description)}"><meta property="og:url" content="${canonical}"><meta property="og:image" content="${ORIGIN+images[0].src}"><meta property="og:image:alt" content="${esc(images[0].alt)}"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="${assets.css}"><script type="application/ld+json">${JSON.stringify(graph).replaceAll('<','\\u003c')}</script><script src="${assets.js}" defer></script></head><body>
- <a class="cs-skip" href="#main">${esc(t.skip)}</a><header class="cs-header"><div class="cs-wrap cs-header-inner">${logo}<nav aria-label="${esc(t.services)}"><a href="${hub}">${esc(t.cities)}</a><a href="${prefix+service.parentPath}">${esc(service.label[locale])}</a></nav><div class="cs-languages" aria-label="${esc(t.language)}">${['uz','ru'].map(l=>`<a href="${route(city,service,l)}" lang="${l}"${l===locale?' aria-current="page"':''}>${l.toUpperCase()}</a>`).join('')}</div></div></header>
+ return shell.inject(`<!doctype html><html lang="${locale}"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(p.title)}</title><meta name="description" content="${esc(p.description)}"><link rel="canonical" href="${canonical}">${['uz','ru','x-default'].map(l=>`<link rel="alternate" hreflang="${l}" href="${ORIGIN+route(city,service,l==='x-default'?'uz':l)}">`).join('')}<meta property="og:type" content="website"><meta property="og:title" content="${esc(p.title)}"><meta property="og:description" content="${esc(p.description)}"><meta property="og:url" content="${canonical}"><meta property="og:image" content="${ORIGIN+images[0].src}"><meta property="og:image:alt" content="${esc(images[0].alt)}"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="${assets.css}"><script type="application/ld+json">${JSON.stringify(graph).replaceAll('<','\\u003c')}</script><script src="${assets.js}" defer></script></head><body>
+ <a class="cs-skip" href="#main">${esc(t.skip)}</a>
  <main class="seo-fallback" id="main"><div class="cs-wrap"><nav class="cs-breadcrumb" aria-label="${esc(t.plan)}"><a href="${home}">${esc(t.home)}</a><span>/</span><a href="${hub}">${esc(t.cities)}</a><span>/</span><span>${esc(city.name[locale])}</span></nav></div>
  <section class="cs-hero cs-wrap"><div><p class="cs-eyebrow">${esc(t.eyebrow)}</p><h1>${esc(p.h1)}</h1><p class="cs-lead">${esc(p.intro)}</p><div class="cs-actions">${button(cta,t.contact)}${button('#planner',t.tools,true)}</div><p class="cs-meta">${esc(city.name[locale])} · ${esc(city.region[locale])}</p></div>${figure(images[0],true)}</section>
  <nav class="cs-section-nav cs-wrap" aria-label="${esc(t.plan)}"><a href="#scenario">01 / ${esc(t.local)}</a><a href="#selection">02 / ${esc(t.selection)}</a><a href="#execution">03 / ${esc(t.execution)}</a><a href="#brief">05 / ${esc(t.answers)}</a></nav>
@@ -93,7 +94,7 @@ function renderPage({city, service, page, images, locale, assets, catalog}) {
  <section class="cs-section cs-wrap cs-faq"><div><p class="cs-eyebrow">06 / FAQ</p><h2>${esc(t.faq)}</h2></div><div>${p.faq.map(f=>`<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</div></section>
  <section class="cs-section cs-wrap cs-related"><h2>${esc(t.related)}</h2><div>${catalog.services.filter(s=>s.id!==service.id).map(s=>button(route(city,s,locale),s.label[locale],true)).join('')}</div><details class="cs-source"><summary>${esc(t.source)}</summary><p>${esc(city.name[locale])} · ${esc(city.region[locale])}. ${esc(t.population)}: ${new Intl.NumberFormat(locale==='ru'?'ru-RU':'uz-UZ',{maximumFractionDigits:1}).format(city.populationThousands)} ${esc(t.thousand)}.</p><p>${esc(t.populationNote)}</p><a href="${esc(catalog.source.population_source)}" rel="noopener">stat.uz · 01.01.2026</a></details></section>
  <section class="cs-close"><div class="cs-wrap"><p class="cs-eyebrow">MUNA MEDIA / ${esc(city.name[locale])}</p><h2>${esc(t.closeTitle)}</h2><p>${esc(t.closeText)}</p>${button(cta,t.contact,true)}</div></section></main>
- <footer class="cs-footer cs-wrap">${logo}<div><a href="tel:+998901381313">+998 90 138 13 13</a><a href="mailto:info@munamedia.me">info@munamedia.me</a></div><a href="${prefix}/services-uzbekistan">${esc(t.services)}</a></footer></body></html>\n`;
+ </body></html>\n`,locale,url);
 }
 function renderDiscovery(data, locale) {
  const {catalog,manifest} = data, t = copy[locale];
@@ -102,7 +103,8 @@ function renderDiscovery(data, locale) {
 function generate(root, dist, write) {
  const data = validateInputs(root), routes = [], assets = {};
  for (const ext of ['css','js']) {
-  const content = fs.readFileSync(path.join(__dirname,ext==='css'?'page.css':'tools.js'));
+  const raw = fs.readFileSync(path.join(__dirname,ext==='css'?'page.css':'tools.js'),'utf8');
+  const content=ext==='css'?shell.scopeCss(raw,'#main'):raw;
   assets[ext] = '/assets/city-services.'+hash(content).slice(0,16)+'.'+ext; write(assets[ext].slice(1),content);
  }
  for (const [src,bytes] of data.images) write(src.slice(1),bytes);

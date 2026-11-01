@@ -1,0 +1,32 @@
+/* The Russian pricing label must wrap inside its 174px mobile card column. */
+#influence-pricing .card .display{min-width:0;max-width:100%;overflow-wrap:anywhere}
+.seo-fallback{overflow-wrap:anywhere}
+/* Accessible skip links sit outside the content CSS scope. */
+.cs-skip,.hub-skip{position:fixed;left:16px;top:-120px;z-index:1200;background:#fff;color:#000;padding:12px 18px;border:1.5px solid #000;border-radius:12px}
+.cs-skip:focus,.hub-skip:focus{top:12px}
+/* Shared, additive shell-only repairs. Canonical foundation comes from index.html. */
+.nav .mobile-drawer-link{font-family:'Montserrat',sans-serif}
+.nav .nav-link,.nav .mobile-drawer-link{overflow-wrap:anywhere}
+.nav .burger-btn{flex-shrink:0}
+.nav .nav-inner{gap:8px}
+.nav .mobile-drawer-link.child{white-space:normal}
+.nav .nav-dropdown-link{white-space:normal}
+[data-muna-shell="footer"] .btn{font-family:'Montserrat',sans-serif;white-space:normal}
+[data-muna-shell="footer"] .container > div > div{min-width:0}
+[data-muna-shell="footer"] a{overflow-wrap:anywhere}
+.nav button:focus-visible,.nav a:focus-visible,[data-muna-shell="footer"] a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+/* Eight labels + locale + CTA must fit, not collide on small laptops. */
+@media(min-width:901px) and (max-width:1250px){.nav .nav-links{gap:2px}.nav .nav-link{padding:8px;font-size:12px}.nav .nav-inner{padding-inline:20px}.nav .btn.nav-links{padding:10px!important;font-size:12px!important}.nav .logo img{width:130px!important}}
+@media(max-width:400px){.nav .nav-inner{padding-inline:16px}.nav .nav-link{padding:8px;font-size:12px}.nav .logo img{width:125px!important}.nav .mobile-drawer{padding-inline:16px}}
+.nav a{color:var(--ink)}
+@media(max-width:760px){[data-muna-shell="footer"] .mono{line-height:1.45}.nav .btn,[data-muna-shell="footer"] .btn{line-height:1.2;justify-content:center}[data-muna-shell="footer"] .container{align-items:flex-start!important}}
+[data-page="guide"].seo-fallback{width:min(1180px,100% - 64px);max-width:none;margin:0 auto;padding:56px 0 72px}
+[data-page="guide"] h1{font-size:clamp(36px,5vw,72px);line-height:1.05;letter-spacing:-.035em}
+[data-page="guide"] h2{font-size:clamp(26px,3vw,42px);line-height:1.15;letter-spacing:-.03em}
+[data-page="guide"].seo-fallback p{font-size:18px;line-height:1.7;max-width:900px}
+[data-page="guide"] section{padding:36px 0;border-bottom:1.5px solid var(--ink)}
+[data-page="guide"] section:nth-of-type(even){background:var(--bg-2);border:1.5px solid var(--ink);border-radius:28px;padding:28px;box-shadow:var(--shadow);margin-block:32px}
+[data-page="guide"] a{color:var(--accent)}
+[data-page="guide"] a.btn{color:white}
+@media(max-width:600px){[data-page="guide"].seo-fallback{width:calc(100% - 32px);padding-top:32px}[data-page="guide"] section:nth-of-type(even){padding:20px}[data-page="guide"] .btn{white-space:normal}}
+@media(prefers-reduced-motion:reduce){.nav *{transition:none!important}}
