@@ -1,0 +1,349 @@
+{
+  "version": 1,
+  "services": {
+    "influencer-marketing": {
+      "uz": [
+        {
+          "id": "creator-product-integration",
+          "src": "/assets/city-services/creator-product-integration.ea883bb491034cf9.svg",
+          "alt": "Ijodkor mahsulotni ko'rsatayotgan tasviriy suratga olish sahnasi: shtativdagi telefon, yorug'lik va mahsulot stendi.",
+          "caption": "Mahsulot integratsiyasi: ijodkorning harakati, kadr va mahsulotning ko'rinishi birga rejalashtiriladi. Bu konseptual illyustratsiya.",
+          "width": 1200,
+          "height": 750
+        },
+        {
+          "id": "ugc-production-distribution",
+          "src": "/assets/city-services/ugc-production-distribution.6f2467797bd6c5ca.svg",
+          "alt": "Kamera va mahsulot bilan UGC tayyorlashdan bitta tayyor videoni turli ekranlarda joylashtirishgacha bo'lgan sxema.",
+          "caption": "UGC ishlab chiqarish va uni tarqatish alohida vazifalar. Tayyor faylni olish joylashtirish va reklamada foydalanish huquqini avtomatik bermaydi.",
+          "width": 1200,
+          "height": 750
+        },
+        {
+          "id": "portrait-landscape-formats",
+          "src": "/assets/city-services/portrait-landscape-formats.eed05e6166bc53df.svg",
+          "alt": "Bir xil mahsulot namoyishining vertikal telefon kadri va keng video kadri, pastda montaj yo'lagi.",
+          "caption": "Instagram uchun vertikal va YouTube uchun keng kadr tanlashda kompozitsiya hamda montaj alohida moslashtiriladi. Formatlar tasviriy ko'rsatilgan.",
+          "width": 1200,
+          "height": 750
+        },
+        {
+          "id": "audience-screening",
+          "src": "/assets/city-services/audience-screening.cfec88e9f01e35f1.svg",
+          "alt": "Auditoriya kartalari ustidagi lupa ichida odamlar va joylashuv belgisi ko'rsatilgan konseptual illyustratsiya.",
+          "caption": "Ijodkorni tanlashda auditoriya mosligi va geografiyasi tekshiriladi; obunachilar sonining o'zi yetarli mezon emas.",
+          "width": 1200,
+          "height": 750
+        },
+        {
+          "id": "rights-approval",
+          "src": "/assets/city-services/rights-approval.49f9920c3523942f.svg",
+          "alt": "Mahsulot kadri tushirilgan kelishuv varag'i, imzo, tasdiq belgisi, qulf va kalit tasvirlangan illyustratsiya.",
+          "caption": "Kontent tayyorlash, e'lon qilish va reklamada qayta ishlatish huquqlari kelishuvda alohida belgilanadi; material nashrdan oldin tasdiqlanadi.",
+          "width": 1200,
+          "height": 750
+        }
+      ],
+      "ru": [
+        {
+          "id": "creator-product-integration",
+          "src": "/assets/city-services/creator-product-integration.ea883bb491034cf9.svg",
+          "alt": "Иллюстрация съёмки интеграции: автор показывает продукт перед телефоном на штативе, рядом свет и предметный стенд.",
+          "caption": "Интеграция продукта: действие автора, композицию кадра и показ товара планируют вместе. Концептуальная иллюстрация.",
+          "width": 1200,
+          "height": 750
+        },
+        {
+          "id": "ugc-production-distribution",
+          "src": "/assets/city-services/ugc-production-distribution.6f2467797bd6c5ca.svg",
+          "alt": "Схема от предметной UGC-съёмки и готового видеоматериала к нескольким форматам размещения.",
+          "caption": "Производство UGC и его распространение — разные задачи. Получение файла само по себе не даёт прав на публикацию и рекламу.",
+          "width": 1200,
+          "height": 750
+        },
+        {
+          "id": "portrait-landscape-formats",
+          "src": "/assets/city-services/portrait-landscape-formats.eed05e6166bc53df.svg",
+          "alt": "Вертикальный кадр на телефоне и широкий видеокадр с одной сценой демонстрации продукта; внизу монтажная дорожка.",
+          "caption": "Вертикальный формат для Instagram и широкий для YouTube требуют разной композиции и монтажа. Форматы показаны условно.",
+          "width": 1200,
+          "height": 750
+        },
+        {
+          "id": "audience-screening",
+          "src": "/assets/city-services/audience-screening.cfec88e9f01e35f1.svg",
+          "alt": "Лупа над карточками аудитории выделяет людей и географическую метку; концептуальная иллюстрация проверки.",
+          "caption": "При выборе автора проверяют соответствие аудитории и её географию; одного числа подписчиков недостаточно.",
+          "width": 1200,
+          "height": 750
+        },
+        {
+          "id": "rights-approval",
+          "src": "/assets/city-services/rights-approval.49f9920c3523942f.svg",
+          "alt": "Иллюстрация согласования прав: лист с кадром продукта и подписью, отметка утверждения, замок и ключ.",
+          "caption": "Права на производство, публикацию и повторное рекламное использование фиксируют отдельно; материал утверждают до выхода.",
+          "width": 1200,
+          "height": 750
+        }
+      ]
+    },
+    "telegram-marketing": {
+      "uz": [
+        {
+          "id": "ads-channel-placement",
+          "src": "/assets/city-services/ads-channel-placement.9b24e54f29f0eb27.svg",
+          "alt": "Ikki konseptual nashr sxemasi: matn orasidagi qisqa reklama bloki va mahsulot rasmi bilan alohida kanal posti.",
+          "caption": "Telegram Ads va kanal bilan to'g'ridan-to'g'ri joylashtirish ikki xil xarid yo'li. Sxema rasmiy interfeys emas; format va shartlar alohida tekshiriladi.",
+          "width": 1200,
+          "height": 750
+        },
+        {
+          "id": "audience-geography-check",
+          "src": "/assets/city-services/audience-geography-check.f6db22dcbdf70923.svg",
+          "alt": "Shartli xarita ustida lupa, joylashuv belgilari va auditoriya kartasi; aniq shahar xaritasi emas.",
+          "caption": "Kanal auditoriyasining geografiyasi dalillar bilan tekshiriladi. Shartli xarita Telegram'da aniq shahar targetingi mavjudligini anglatmaydi.",
+          "width": 1200,
+          "height": 750
+        },
+        {
+          "id": "creative-landing-path",
+          "src": "/assets/city-services/creative-landing-path.4dc59462aca32785.svg",
+          "alt": "Mahsulotli reklama maketidan shu mahsulot aks etgan sahifaga o'tish yo'li strelka bilan ko'rsatilgan.",
+          "caption": "Reklama va o'tish sahifasidagi taklif bir-biriga mos bo'lishi kerak. Konseptual yo'l: maket, havola, sahifa va keyingi harakat.",
+          "width": 1200,
+          "height": 750
+        },
+        {
+          "id": "manual-budget-comparison",
+          "src": "/assets/city-services/manual-budget-comparison.08a4c6932ca97820.svg",
+          "alt": "Ikki budjet variantini solishtirish uchun tarozi, kalkulyator va hisob varag'i; narx yoki natija ko'rsatilmagan.",
+          "caption": "Ads va kanal takliflari bir xil valyutada, foydalanuvchi kiritgan xarajat hamda kutilayotgan ko'rishlar asosida taqqoslanadi. Bu bozor narxlari emas.",
+          "width": 1200,
+          "height": 750
+        },
+        {
+          "id": "placement-measurement-workflow",
+          "src": "/assets/city-services/placement-measurement-workflow.e60c61586503220a.svg",
+          "alt": "Belgilangan nashr sanasi, havola zanjiri va tekshiruv varag'ini bog'lovchi ish jarayoni sxemasi.",
+          "caption": "Joylashtirish sanasi, havola belgilari va hisobot tarkibi ish boshlanishidan oldin kelishiladi. Sxemada kampaniya natijalari keltirilmagan.",
+          "width": 1200,
+          "height": 750
+        }
+      ],
+      "ru": [
+        {
+          "id": "ads-channel-placement",
+          "src": "/assets/city-services/ads-channel-placement.9b24e54f29f0eb27.svg",
+          "alt": "Две условные схемы публикации: компактный рекламный блок среди текста и отдельный пост канала с изображением продукта.",
+          "caption": "Telegram Ads и прямое размещение в канале — разные способы закупки. Это не официальный интерфейс; формат и условия проверяют отдельно.",
+          "width": 1200,
+          "height": 750
+        },
+        {
+          "id": "audience-geography-check",
+          "src": "/assets/city-services/audience-geography-check.f6db22dcbdf70923.svg",
+          "alt": "Лупа, географические метки и карточка аудитории над условной картой, не изображающей конкретный город.",
+          "caption": "Географию аудитории канала проверяют по подтверждениям. Условная карта не означает доступность точного таргетинга по городу в Telegram.",
+          "width": 1200,
+          "height": 750
+        },
+        {
+          "id": "creative-landing-path",
+          "src": "/assets/city-services/creative-landing-path.4dc59462aca32785.svg",
+          "alt": "Стрелка связывает макет рекламы продукта со страницей, на которой показан тот же продукт и следующий шаг.",
+          "caption": "Предложение в рекламе и на посадочной странице должно совпадать. Концептуальный путь: макет, ссылка, страница и следующее действие.",
+          "width": 1200,
+          "height": 750
+        },
+        {
+          "id": "manual-budget-comparison",
+          "src": "/assets/city-services/manual-budget-comparison.08a4c6932ca97820.svg",
+          "alt": "Весы с двумя бюджетными вариантами, калькулятор и расчётный лист без цен и показателей результата.",
+          "caption": "Предложения Ads и каналов сравнивают в одной валюте по введённым расходам и ожидаемым просмотрам. Рыночные цены здесь не приводятся.",
+          "width": 1200,
+          "height": 750
+        },
+        {
+          "id": "placement-measurement-workflow",
+          "src": "/assets/city-services/placement-measurement-workflow.e60c61586503220a.svg",
+          "alt": "Схема рабочего процесса связывает дату публикации, цепочку ссылки и контрольный отчёт.",
+          "caption": "Дату размещения, метки ссылок и состав отчёта согласуют до запуска. Схема не содержит результатов кампании.",
+          "width": 1200,
+          "height": 750
+        }
+      ]
+    },
+    "outdoor-advertising": {
+      "uz": [
+        {
+          "id": "billboard-led-formats",
+          "src": "/assets/city-services/billboard-led-formats.8fafd594d22bf642.svg",
+          "alt": "Bir xil mahsulot g'oyasi bilan bosma billboard va pikselli LED ekran yonma-yon chizilgan.",
+          "caption": "Billboard va LED: bosma yuza hamda raqamli ekran uchun maket talablari farq qiladi. Bu formatlar konsepti, mavjud reklama joylari tasdig'i emas.",
+          "width": 1200,
+          "height": 750
+        },
+        {
+          "id": "visibility-viewing-angle",
+          "src": "/assets/city-services/visibility-viewing-angle.d47658c385a21790.svg",
+          "alt": "Yo'l, avtomobil va reklama yuzasiga ko'rish yo'nalishi yuqoridan ko'rsatilgan; daraxt bir yo'nalishni to'sadi.",
+          "caption": "Joyni baholashda ko'rish burchagi, yaqinlashish yo'nalishi va to'siqlar tekshiriladi. Sxema haqiqiy manzil yoki transport oqimi dalili emas.",
+          "width": 1200,
+          "height": 750
+        },
+        {
+          "id": "print-digital-creative",
+          "src": "/assets/city-services/print-digital-creative.eecd35d149b99d4a.svg",
+          "alt": "Chapda o'ralgan bosma plakat, o'ngda LED paneli, piksel moduli va video kadrlar ketma-ketligi.",
+          "caption": "Bosma maketda material va bosishga tayyorlash, LED roligida esa piksel o'lchami, davomiylik va kadrlar tekshiriladi. Tasvirlar konseptual.",
+          "width": 1200,
+          "height": 750
+        },
+        {
+          "id": "placement-production-components",
+          "src": "/assets/city-services/placement-production-components.127699daf36b7fab.svg",
+          "alt": "Reklama konstruksiyasining ajratilgan qatlamlari, material ruloni, yetkazish qutisi va vaqt belgisi.",
+          "caption": "Budjetda joylashtirish davri, ishlab chiqarish, montaj va logistika alohida hisoblanadi. Konstruksiya sxemasi narx yoki texnik loyiha emas.",
+          "width": 1200,
+          "height": 750
+        },
+        {
+          "id": "execution-photo-report",
+          "src": "/assets/city-services/execution-photo-report.94221fe409ca07b3.svg",
+          "alt": "Chizilgan reklama yuzasi yonida narvon va ishchi; oldinda kamera hamda shu maketning tasdiq varag'i.",
+          "caption": "Ijro jarayonida montaj holati va tasdiqlangan maket solishtiriladi; foto-hisobot tarkibi oldindan kelishiladi. Bu bajarilgan ish fotosi emas.",
+          "width": 1200,
+          "height": 750
+        }
+      ],
+      "ru": [
+        {
+          "id": "billboard-led-formats",
+          "src": "/assets/city-services/billboard-led-formats.8fafd594d22bf642.svg",
+          "alt": "Нарисованные рядом печатный билборд и пиксельный LED-экран с одной продуктовой идеей.",
+          "caption": "Билборд и LED требуют разных макетов для печатной поверхности и цифрового экрана. Это концепция форматов, не подтверждение доступных мест.",
+          "width": 1200,
+          "height": 750
+        },
+        {
+          "id": "visibility-viewing-angle",
+          "src": "/assets/city-services/visibility-viewing-angle.d47658c385a21790.svg",
+          "alt": "Условный вид сверху: дорога, автомобиль, направление взгляда на щит и дерево, перекрывающее одну линию обзора.",
+          "caption": "При оценке места проверяют угол обзора, направление подхода и препятствия. Схема не доказывает реальный адрес или транспортный поток.",
+          "width": 1200,
+          "height": 750
+        },
+        {
+          "id": "print-digital-creative",
+          "src": "/assets/city-services/print-digital-creative.eecd35d149b99d4a.svg",
+          "alt": "Слева печатный плакат в рулоне, справа LED-панель, пиксельный модуль и последовательность видеокадров.",
+          "caption": "Для печати проверяют материал и подготовку файла, для LED-ролика — пиксельный размер, длительность и кадры. Изображения концептуальные.",
+          "width": 1200,
+          "height": 750
+        },
+        {
+          "id": "placement-production-components",
+          "src": "/assets/city-services/placement-production-components.127699daf36b7fab.svg",
+          "alt": "Разнесённые слои рекламной конструкции, рулон материала, транспортная коробка и часы.",
+          "caption": "В бюджете отдельно считают период размещения, производство, монтаж и логистику. Схема конструкции не является ценой или техническим проектом.",
+          "width": 1200,
+          "height": 750
+        },
+        {
+          "id": "execution-photo-report",
+          "src": "/assets/city-services/execution-photo-report.94221fe409ca07b3.svg",
+          "alt": "Нарисованный щит, лестница и монтажник; на переднем плане камера и лист проверки с тем же макетом.",
+          "caption": "При выполнении сверяют монтаж и утверждённый макет; состав фотоотчёта согласуют заранее. Это не фотография выполненного размещения.",
+          "width": 1200,
+          "height": 750
+        }
+      ]
+    }
+  },
+  "hub": {
+    "uz": [
+      {
+        "id": "creator-product-integration",
+        "src": "/assets/city-services/creator-product-integration.ea883bb491034cf9.svg",
+        "alt": "Ijodkor mahsulotni ko'rsatayotgan tasviriy suratga olish sahnasi: shtativdagi telefon, yorug'lik va mahsulot stendi.",
+        "caption": "Mahsulot integratsiyasi: ijodkorning harakati, kadr va mahsulotning ko'rinishi birga rejalashtiriladi. Bu konseptual illyustratsiya.",
+        "width": 1200,
+        "height": 750
+      },
+      {
+        "id": "ads-channel-placement",
+        "src": "/assets/city-services/ads-channel-placement.9b24e54f29f0eb27.svg",
+        "alt": "Ikki konseptual nashr sxemasi: matn orasidagi qisqa reklama bloki va mahsulot rasmi bilan alohida kanal posti.",
+        "caption": "Telegram Ads va kanal bilan to'g'ridan-to'g'ri joylashtirish ikki xil xarid yo'li. Sxema rasmiy interfeys emas; format va shartlar alohida tekshiriladi.",
+        "width": 1200,
+        "height": 750
+      },
+      {
+        "id": "billboard-led-formats",
+        "src": "/assets/city-services/billboard-led-formats.8fafd594d22bf642.svg",
+        "alt": "Bir xil mahsulot g'oyasi bilan bosma billboard va pikselli LED ekran yonma-yon chizilgan.",
+        "caption": "Billboard va LED: bosma yuza hamda raqamli ekran uchun maket talablari farq qiladi. Bu formatlar konsepti, mavjud reklama joylari tasdig'i emas.",
+        "width": 1200,
+        "height": 750
+      },
+      {
+        "id": "audience-screening",
+        "src": "/assets/city-services/audience-screening.cfec88e9f01e35f1.svg",
+        "alt": "Auditoriya kartalari ustidagi lupa ichida odamlar va joylashuv belgisi ko'rsatilgan konseptual illyustratsiya.",
+        "caption": "Ijodkorni tanlashda auditoriya mosligi va geografiyasi tekshiriladi; obunachilar sonining o'zi yetarli mezon emas.",
+        "width": 1200,
+        "height": 750
+      },
+      {
+        "id": "print-digital-creative",
+        "src": "/assets/city-services/print-digital-creative.eecd35d149b99d4a.svg",
+        "alt": "Chapda o'ralgan bosma plakat, o'ngda LED paneli, piksel moduli va video kadrlar ketma-ketligi.",
+        "caption": "Bosma maketda material va bosishga tayyorlash, LED roligida esa piksel o'lchami, davomiylik va kadrlar tekshiriladi. Tasvirlar konseptual.",
+        "width": 1200,
+        "height": 750
+      }
+    ],
+    "ru": [
+      {
+        "id": "creator-product-integration",
+        "src": "/assets/city-services/creator-product-integration.ea883bb491034cf9.svg",
+        "alt": "Иллюстрация съёмки интеграции: автор показывает продукт перед телефоном на штативе, рядом свет и предметный стенд.",
+        "caption": "Интеграция продукта: действие автора, композицию кадра и показ товара планируют вместе. Концептуальная иллюстрация.",
+        "width": 1200,
+        "height": 750
+      },
+      {
+        "id": "ads-channel-placement",
+        "src": "/assets/city-services/ads-channel-placement.9b24e54f29f0eb27.svg",
+        "alt": "Две условные схемы публикации: компактный рекламный блок среди текста и отдельный пост канала с изображением продукта.",
+        "caption": "Telegram Ads и прямое размещение в канале — разные способы закупки. Это не официальный интерфейс; формат и условия проверяют отдельно.",
+        "width": 1200,
+        "height": 750
+      },
+      {
+        "id": "billboard-led-formats",
+        "src": "/assets/city-services/billboard-led-formats.8fafd594d22bf642.svg",
+        "alt": "Нарисованные рядом печатный билборд и пиксельный LED-экран с одной продуктовой идеей.",
+        "caption": "Билборд и LED требуют разных макетов для печатной поверхности и цифрового экрана. Это концепция форматов, не подтверждение доступных мест.",
+        "width": 1200,
+        "height": 750
+      },
+      {
+        "id": "audience-screening",
+        "src": "/assets/city-services/audience-screening.cfec88e9f01e35f1.svg",
+        "alt": "Лупа над карточками аудитории выделяет людей и географическую метку; концептуальная иллюстрация проверки.",
+        "caption": "При выборе автора проверяют соответствие аудитории и её географию; одного числа подписчиков недостаточно.",
+        "width": 1200,
+        "height": 750
+      },
+      {
+        "id": "print-digital-creative",
+        "src": "/assets/city-services/print-digital-creative.eecd35d149b99d4a.svg",
+        "alt": "Слева печатный плакат в рулоне, справа LED-панель, пиксельный модуль и последовательность видеокадров.",
+        "caption": "Для печати проверяют материал и подготовку файла, для LED-ролика — пиксельный размер, длительность и кадры. Изображения концептуальные.",
+        "width": 1200,
+        "height": 750
+      }
+    ]
+  }
+}

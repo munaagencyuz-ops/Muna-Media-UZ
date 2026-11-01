@@ -1,0 +1,2442 @@
+{
+  "version": 1,
+  "serviceId": "influencer-marketing",
+  "pages": [
+    {
+      "cityId": "toshkent",
+      "locales": {
+        "uz": {
+          "title": "Toshkentda influencer marketing va UGC | Muna Media",
+          "description": "Toshkent uchun bloger tanlash, UGC, Instagram va YouTube integratsiyalarini rejalang. Auditoriya, ssenariy, foydalanish huquqlari va natijani o'lchash mezonlari.",
+          "h1": "Toshkentda influencer marketing",
+          "intro": "Bloger bilan ishlashdan oldin qaysi vazifani hal qilishingizni aniqlang: xizmatni tushuntirish, murojaat olish yoki brend uchun video tayyorlash. Toshkentga qaratilgan kampaniyada Muna Media bilan muallif tanlash, UGC ishlab chiqarish, Instagram va YouTube integratsiyalari bo'yicha ish tarkibini muhokama qilishingiz mumkin. Mualliflar mavjudligi va hamkorlik shartlari so'rov asosida tekshiriladi.",
+          "localContext": {
+            "heading": "Toshkent shahri va Toshkent viloyatini ajrating",
+            "text": "Topshiriqda Toshkent shahri nazarda tutilganmi yoki xizmat Toshkent viloyatida ham ko'rsatiladimi, yozing. Tasvirga olish joyi bilan tomoshabin yashaydigan joy bir xil mezon emas. Muallif Toshkentda video olishi uning barcha obunachilari shu yerda ekanini bildirmaydi. Geografiyani mavjud statistika va xizmat hududi bilan solishtiring."
+          },
+          "scenario": {
+            "heading": "Reja misoli: xizmatga yozilish yo'lini ko'rsatish",
+            "text": "Taklif etilayotgan reja misolida Toshkentda ishlaydigan xizmat brendi ilova orqali buyurtma qabul qilmoqchi. Bir muallif Instagram videosida xizmatni tanlashdan buyurtmani tasdiqlashgacha bo'lgan yo'lni ko'rsatadi. YouTube uchun esa tez-tez beriladigan savollar asosida batafsil tushuntirish rejalashtiriladi. Shaxsiy ma'lumotlar o'rniga namoyish uchun tayyorlangan hisob ishlatiladi. Videoni tayyorlash va muallif sahifasida chiqarish alohida ish sifatida belgilanadi.",
+            "questions": [
+              "Ilovada qaysi harakat maqsad: ro'yxatdan o'tishmi yoki tasdiqlangan buyurtmami?",
+              "Xizmat faqat Toshkent shahridami yoki viloyat uchun ham alohida shartlar bormi?",
+              "Namoyish hisobini kim tayyorlaydi va qaysi ekranlarni ko'rsatish mumkin?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Buyurtma yo'lini tushuntirish",
+              "check": "Muallifdan ilovadagi amallarni chalkashtirmasdan ko'rsatgan ish namunasini so'rang. Ovozsiz tomoshada matn tushunarlimi, tekshiring.",
+              "why": "Chiroyli kadrning o'zi xizmatga qanday yozilishni tushuntirmaydi."
+            },
+            {
+              "criterion": "Murojaat manbasini ajratish",
+              "check": "Har bir muallif uchun alohida belgilangan havola ishlatish imkonini va buyurtma holatini tekshirish usulini kelishing.",
+              "why": "Havolani bosish bilan yakunlangan buyurtmani bir natija deb hisoblamaysiz."
+            },
+            {
+              "criterion": "Instagram yoki YouTube",
+              "check": "Qisqa namoyish uchun Instagram, batafsil tushuntirish uchun YouTube formatini solishtiring. Muallifning o'xshash mavzudagi ishlarini ko'ring.",
+              "why": "Format mahsulotni tushuntirishga xizmat qilishi kerak, faqat obunachilar soniga emas."
+            },
+            {
+              "criterion": "UGC va nashr",
+              "check": "Muallif uslubidagi UGC videoni tayyorlash, uning sahifasida chiqarish va brend reklamasi uchun ishlatishni alohida belgilang.",
+              "why": "Video faylini olish uni istalgan joyda ishlatish huquqini anglatmaydi."
+            },
+            {
+              "criterion": "Auditoriya va o'lchov",
+              "check": "Muallifdan mavjud auditoriya geografiyasi va tegishli nashrlar statistikasini so'rang. Ma'lumot sanasi va manbasini yozib qo'ying.",
+              "why": "Taxminiy ko'rishlar shahar aholisiga yoki takrorlanmaydigan qamrovga teng emas."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Vazifa va saralash",
+              "deliverable": "Maqsad, auditoriya, muallif nomzodlari va har bir nomzodni tekshirish uchun savollar.",
+              "approval": "Siz ustuvor maqsadni, geografiyani va saralash mezonlarini tasdiqlaysiz."
+            },
+            {
+              "stage": "Ssenariy va shartlar",
+              "deliverable": "Kadrlar rejasi, aytiladigan fikrlar, topshiriladigan fayllar hamda nashr va foydalanish shartlari ro'yxati.",
+              "approval": "Tasvirga olishdan oldin faktlar, muddatlar, tuzatishlar tartibi va huquqlar kelishiladi."
+            },
+            {
+              "stage": "Namoyish hisobini tekshirish",
+              "deliverable": "Shaxsiy ma'lumotsiz ekranlar va buyurtma yo'lining sinov yozuvi.",
+              "approval": "Siz xizmat hududi, ekranlar va yakuniy chaqiriqning to'g'riligini tasdiqlaysiz."
+            },
+            {
+              "stage": "Ishlab chiqarish va nashr",
+              "deliverable": "Kelishilgan video, matn, muqova va havola; nashr buyurtma qilingan bo'lsa, uning tasdig'i.",
+              "approval": "Siz yakuniy materialni tekshirasiz. Muallif sahifasida chiqarish alohida tasdiqlanadi."
+            },
+            {
+              "stage": "Hisobot va keyingi qaror",
+              "deliverable": "Kelishilgan davr bo'yicha mavjud ko'rishlar, havola o'tishlari, murojaatlar va ma'lumotdagi cheklovlar.",
+              "approval": "Taxmin va haqiqiy ko'rsatkichlar ajratiladi; keyingi sinov uchun bitta o'zgarish tanlanadi."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Ilova haqida video uchun bloger uni doim ishlatgan bo'lishi shartmi?",
+              "a": "Shaxsiy tajriba haqidagi gap faqat haqiqiy tajribaga tayansin. Muallif xizmatni birinchi marta sinayotgan bo'lsa, matn ham shuni ifodalasin. Tayyor yo'riqnomani ko'rsatish mumkin, lekin uni uzoq muddatli mijoz tavsiyasi sifatida yozish to'g'ri emas."
+            },
+            {
+              "q": "Toshkent nomini aytish mahalliy auditoriyani tasdiqlaydimi?",
+              "a": "Yo'q. Shaharni tilga olish xabarning geografiyasini tushuntiradi. Auditoriya bo'yicha qaror uchun muallif taqdim eta oladigan statistika, uning davri va tafsilotlarini tekshiring. Shahar kesimidagi ma'lumot bo'lmasa, bu cheklovni reja va hisobotda ochiq qayd eting."
+            },
+            {
+              "q": "Videoni keyin brend reklamasida ishlatish mumkinmi?",
+              "a": "Bu alohida kelishuvga bog'liq. Qaysi kanalda, qaysi hududda, qancha muddat va qanday tahrir bilan ishlatishni oldindan belgilang. Muallif tasviri, ovozi, musiqa va boshqa materiallarga tegishli shartlarni ham tekshiring. Pulli reklamada qayta foydalanish ishlab chiqarish narxiga o'z-o'zidan kirmaydi."
+            },
+            {
+              "q": "Mualliflarni faqat ko'rish narxi bo'yicha tanlash kerakmi?",
+              "a": "Yo'q. Rejalashtirgichdan siz kiritgan xarajat va taxminiy ko'rishlarni solishtirish uchun foydalaning. CPM mingta ko'rishga to'g'ri keladigan xarajatni ko'rsatadi. U sotuv sifatini yoki noyob auditoriyani o'lchamaydi. Hisobotda video tayyorlash xarajati, nashr xarajati va haqiqiy natijani alohida ko'rsating."
+            }
+          ],
+          "briefPrompts": [
+            "Toshkent shahri va viloyat bo'yicha xizmat chegaralarini yozing.",
+            "Videodan keyin kutiladigan bitta asosiy harakatni belgilang.",
+            "Ilovadagi namoyish hisobi uchun mas'ul kishini ko'rsating.",
+            "Ko'rsatish mumkin bo'lmagan ekran va ma'lumotlarni sanang.",
+            "Instagram qisqa videosi va YouTube izohining vazifalarini ajrating.",
+            "Havola o'tishi va buyurtmani qanday tekshirishingizni yozing."
+          ]
+        },
+        "ru": {
+          "title": "Инфлюенс-маркетинг в Ташкенте: блогеры и UGC | Muna Media",
+          "description": "Планирование работы с блогерами в Ташкенте: UGC, Instagram и YouTube. Отбор авторов, сценарий, права на материалы и измерение обращений.",
+          "h1": "Инфлюенс-маркетинг в Ташкенте",
+          "intro": "Сначала определите задачу автора: объяснить услугу, привести обращения или снять видео для бренда. Для кампании в Ташкенте с Muna Media можно обсудить подбор блогеров, производство UGC, интеграции в Instagram и YouTube. Состав работ зависит от цели; доступность авторов и условия сотрудничества проверяются по запросу.",
+          "localContext": {
+            "heading": "Разделите Ташкент и Ташкентскую область",
+            "text": "Укажите, нужен ли вам город Ташкент или услуга доступна также в Ташкентской области. Место съёмки и место проживания зрителя отвечают на разные вопросы. Съёмка в Ташкенте не подтверждает географию всех подписчиков автора. Сопоставляйте доступную статистику аудитории с фактической территорией обслуживания."
+          },
+          "scenario": {
+            "heading": "Пример плана: показать путь записи на услугу",
+            "text": "Предлагаемый пример планирования: сервисный бренд в Ташкенте хочет принимать заказы через приложение. Для Instagram автор показывает путь от выбора услуги до подтверждения заказа. Для YouTube можно подготовить подробный разбор частых вопросов. Вместо персональных данных в кадре используют подготовленный демонстрационный аккаунт. Создание видео и выход на странице автора закладывают отдельными работами, а переход по ссылке не приравнивают к подтверждённому заказу.",
+            "questions": [
+              "Какое действие в приложении главное: регистрация или подтверждённый заказ?",
+              "Услуга доступна только в Ташкенте или для области действуют отдельные условия?",
+              "Кто готовит демонстрационный аккаунт и какие экраны разрешено показывать?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Объяснение пути заказа",
+              "check": "Попросите пример, где автор понятно показывает действия в приложении. Проверьте, можно ли понять видео без звука по надписям.",
+              "why": "Красивый кадр сам по себе не объясняет, как записаться на услугу."
+            },
+            {
+              "criterion": "Разделение источников обращений",
+              "check": "Согласуйте возможность отдельных размеченных ссылок для авторов и способ проверки статуса заказа.",
+              "why": "Переход и завершённый заказ нельзя считать одним результатом."
+            },
+            {
+              "criterion": "Instagram или YouTube",
+              "check": "Сопоставьте короткую демонстрацию в Instagram с подробным объяснением на YouTube. Посмотрите работы автора на похожую тему.",
+              "why": "Формат должен помогать понять продукт, а не просто соответствовать числу подписчиков."
+            },
+            {
+              "criterion": "UGC и публикация",
+              "check": "Разделите создание UGC, то есть видео в авторской манере, публикацию у автора и использование в рекламе бренда.",
+              "why": "Передача видеофайла сама по себе не даёт права использовать его где угодно."
+            },
+            {
+              "criterion": "Аудитория и измерение",
+              "check": "Запросите доступную географию аудитории и статистику подходящих публикаций. Зафиксируйте источник и дату данных.",
+              "why": "Прогноз просмотров не равен населению города или охвату без повторов."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Задача и отбор",
+              "deliverable": "Цель, аудитория, кандидаты и вопросы для проверки каждого автора.",
+              "approval": "Вы подтверждаете приоритетную цель, географию и критерии отбора."
+            },
+            {
+              "stage": "Сценарий и условия",
+              "deliverable": "План кадров, тезисы, список передаваемых файлов, условия публикации и использования.",
+              "approval": "До съёмки согласуются факты, сроки, порядок правок и права."
+            },
+            {
+              "stage": "Проверка демонстрационного аккаунта",
+              "deliverable": "Экраны без персональных данных и пробная запись пути заказа.",
+              "approval": "Вы подтверждаете территорию услуги, корректность экранов и финальный призыв."
+            },
+            {
+              "stage": "Производство и публикация",
+              "deliverable": "Согласованное видео, текст, обложка и ссылка; подтверждение публикации, если она заказана.",
+              "approval": "Вы проверяете финальный материал. Выход на странице автора подтверждается отдельно."
+            },
+            {
+              "stage": "Отчёт и следующее решение",
+              "deliverable": "Доступные просмотры, переходы, обращения и ограничения данных за согласованный период.",
+              "approval": "Прогноз отделяют от факта; для следующего теста выбирают одно изменение."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Должен ли блогер давно пользоваться приложением, чтобы снять видео?",
+              "a": "Утверждения о личном опыте должны опираться на реальный опыт. Если автор пробует сервис впервые, текст должен это отражать. Можно показать инструкцию, но нельзя выдавать её за рекомендацию постоянного клиента. До съёмки отделите проверяемые функции от впечатлений автора."
+            },
+            {
+              "q": "Подтверждает ли упоминание Ташкента местную аудиторию?",
+              "a": "Нет. Название города объясняет географию предложения. Для решения об аудитории запросите доступную статистику, её период и детализацию. Если данных на уровне города нет, прямо зафиксируйте это ограничение в плане и отчёте, а не заменяйте его местом проживания блогера."
+            },
+            {
+              "q": "Можно ли потом использовать видео в рекламе бренда?",
+              "a": "Это предмет отдельного согласования. Заранее определите каналы, территорию, срок и допустимые изменения. Проверьте условия использования изображения и голоса автора, музыки и других материалов. Повторное использование в платной рекламе не входит в производство автоматически."
+            },
+            {
+              "q": "Стоит ли выбирать автора только по стоимости просмотров?",
+              "a": "Нет. Планировщик сравнивает введённые вами расходы и прогноз просмотров. CPM показывает стоимость тысячи просмотров, но не качество продаж и не уникальную аудиторию. В отчёте разделяйте стоимость производства, стоимость публикации и фактический результат. Прогноз нужен для сравнения вариантов, а не для обещания результата."
+            }
+          ],
+          "briefPrompts": [
+            "Опишите границы обслуживания в Ташкенте и области.",
+            "Выберите одно главное действие зрителя после видео.",
+            "Укажите ответственного за демонстрационный аккаунт приложения.",
+            "Перечислите экраны и данные, которые нельзя показывать.",
+            "Разделите задачи короткого Instagram-видео и разбора на YouTube.",
+            "Опишите проверку переходов и подтверждённых заказов."
+          ]
+        }
+      }
+    },
+    {
+      "cityId": "namangan",
+      "locales": {
+        "uz": {
+          "title": "Namanganda influencer marketing va blogerlar | Muna Media",
+          "description": "Namangan uchun blogerlar bilan kampaniyani rejalang: kiyimni namoyish qilish misoli, UGC, Instagram va YouTube, saralash savollari va foydalanish shartlari.",
+          "h1": "Namanganda influencer marketing",
+          "intro": "Mahsulotni tavsiya qilishdan oldin tomoshabin nimani bilishi kerakligini belgilang. Namangan uchun influencer marketing rejasida muallif tanlashni mahsulotning o'ziga, yetkazish shartlariga va xarid oldi savollariga bog'lash mumkin. Muna Media bilan UGC, Instagram yoki YouTube integratsiyasining tarkibi muhokama qilinadi; nomzod va shartlar alohida tekshiriladi.",
+          "localContext": {
+            "heading": "Namangan shahri uchun taklif chegarasi",
+            "text": "Namangan shahri va Namangan viloyatini bitta yetkazish hududi deb yozmang. Sizning do'koningiz buyurtmani qayerdan qabul qilishi va mahsulotni qayerga yuborishi muallif tanlashga ta'sir qiladi. Tasvirga olish Namanganda o'tishi shartmi yoki mahsulotni muallifga jo'natish mumkinmi, brifda alohida belgilang."
+          },
+          "scenario": {
+            "heading": "Reja misoli: kiyimga oldindan buyurtma",
+            "text": "Bu taklif etilayotgan reja misolida Namangandagi kiyim sotuvchisi oldindan buyurtma uchun video tayyorlamoqchi. Muallif kiyimning bichimi, o'lchash usuli va matoning yaqin kadrlarini ko'rsatadi. Instagram videosi qiziqish uyg'otishga, YouTube izohi esa o'lcham tanlash savollariga javob berishga xizmat qiladi. Namuna kiyimdagi ko'rinishni barcha xaridorlarga bir xil mos kelish va'dasiga aylantirmaslik kerak. Buyurtma va almashtirish shartlarini sotuvchi oldindan beradi.",
+            "questions": [
+              "Qaysi model va o'lchamlar buyurtma uchun haqiqatda taklif qilinadi?",
+              "Muallif o'lchashni ko'rsatadimi yoki kiyimni faqat tasvirga oladimi?",
+              "Namangan shahri tashqarisidagi yetkazish va almashtirish shartlari qanday farq qiladi?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Kiyimni tushunarli ko'rsatish",
+              "check": "Muallif ishlarida mato yaqin kadrlari, yorug'lik va o'lcham izohlari qanday berilganini ko'ring.",
+              "why": "Filtr va yorug'lik mahsulot rangi haqida noto'g'ri tasavvur bermasligi kerak."
+            },
+            {
+              "criterion": "Buyurtma shartlarini aniq aytish",
+              "check": "Muallif o'lcham jadvali, mavjud model va almashtirish shartlarini ssenariyga to'g'ri kiritishini tekshiring.",
+              "why": "Noaniq tavsiya sotuvchiga mos kelmaydigan buyurtmalar olib kelishi mumkin."
+            },
+            {
+              "criterion": "Instagram yoki YouTube",
+              "check": "Qisqa namoyish uchun Instagram, batafsil tushuntirish uchun YouTube formatini solishtiring. Muallifning o'xshash mavzudagi ishlarini ko'ring.",
+              "why": "Format mahsulotni tushuntirishga xizmat qilishi kerak, faqat obunachilar soniga emas."
+            },
+            {
+              "criterion": "UGC va nashr",
+              "check": "Muallif uslubidagi UGC videoni tayyorlash, uning sahifasida chiqarish va brend reklamasi uchun ishlatishni alohida belgilang.",
+              "why": "Video faylini olish uni istalgan joyda ishlatish huquqini anglatmaydi."
+            },
+            {
+              "criterion": "Auditoriya va o'lchov",
+              "check": "Muallifdan mavjud auditoriya geografiyasi va tegishli nashrlar statistikasini so'rang. Ma'lumot sanasi va manbasini yozib qo'ying.",
+              "why": "Taxminiy ko'rishlar shahar aholisiga yoki takrorlanmaydigan qamrovga teng emas."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Vazifa va saralash",
+              "deliverable": "Maqsad, auditoriya, muallif nomzodlari va har bir nomzodni tekshirish uchun savollar.",
+              "approval": "Siz ustuvor maqsadni, geografiyani va saralash mezonlarini tasdiqlaysiz."
+            },
+            {
+              "stage": "Ssenariy va shartlar",
+              "deliverable": "Kadrlar rejasi, aytiladigan fikrlar, topshiriladigan fayllar hamda nashr va foydalanish shartlari ro'yxati.",
+              "approval": "Tasvirga olishdan oldin faktlar, muddatlar, tuzatishlar tartibi va huquqlar kelishiladi."
+            },
+            {
+              "stage": "Mahsulot namunasini tayyorlash",
+              "deliverable": "Kiyim namunasi, tasdiqlangan o'lcham jadvali va kadrlar uchun rang bo'yicha ko'rsatma.",
+              "approval": "Siz model, mato tavsifi va buyurtma shartlarini suratga olishdan oldin tasdiqlaysiz."
+            },
+            {
+              "stage": "Ishlab chiqarish va nashr",
+              "deliverable": "Kelishilgan video, matn, muqova va havola; nashr buyurtma qilingan bo'lsa, uning tasdig'i.",
+              "approval": "Siz yakuniy materialni tekshirasiz. Muallif sahifasida chiqarish alohida tasdiqlanadi."
+            },
+            {
+              "stage": "Hisobot va keyingi qaror",
+              "deliverable": "Kelishilgan davr bo'yicha mavjud ko'rishlar, havola o'tishlari, murojaatlar va ma'lumotdagi cheklovlar.",
+              "approval": "Taxmin va haqiqiy ko'rsatkichlar ajratiladi; keyingi sinov uchun bitta o'zgarish tanlanadi."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Kiyim yuborilsa, bloger uni albatta sahifasida chiqaradimi?",
+              "a": "Yo'q. Namuna yuborish, video ishlab chiqarish va muallif sahifasida nashr qilish alohida kelishiladi. Brifda kiyim qaytariladimi, qanday holatda topshiriladi va tashish uchun kim mas'ul ekanini ham yozing. Mahsulot yuborilganini nashr tasdig'i deb hisoblamang."
+            },
+            {
+              "q": "Buyurtmalarni promo-kod bilan o'lchash yetarlimi?",
+              "a": "Promo-kod yordam berishi mumkin, lekin u barcha xaridlarni ko'rsatmaydi. Kod ishlatilmagan buyurtmalar, bekor qilish va almashtirishlar bo'lishi mumkin. Kelishilgan davrda kod, belgilangan havola va sotuvchi qaydlarini alohida ko'ring. Faqat tushgan so'rovni yakunlangan sotuv sifatida sanamang."
+            },
+            {
+              "q": "Videoni keyin brend reklamasida ishlatish mumkinmi?",
+              "a": "Bu alohida kelishuvga bog'liq. Qaysi kanalda, qaysi hududda, qancha muddat va qanday tahrir bilan ishlatishni oldindan belgilang. Muallif tasviri, ovozi, musiqa va boshqa materiallarga tegishli shartlarni ham tekshiring. Pulli reklamada qayta foydalanish ishlab chiqarish narxiga o'z-o'zidan kirmaydi."
+            },
+            {
+              "q": "Mualliflarni faqat ko'rish narxi bo'yicha tanlash kerakmi?",
+              "a": "Yo'q. Rejalashtirgichdan siz kiritgan xarajat va taxminiy ko'rishlarni solishtirish uchun foydalaning. CPM mingta ko'rishga to'g'ri keladigan xarajatni ko'rsatadi. U sotuv sifatini yoki noyob auditoriyani o'lchamaydi. Hisobotda video tayyorlash xarajati, nashr xarajati va haqiqiy natijani alohida ko'rsating."
+            }
+          ],
+          "briefPrompts": [
+            "Targ'ib qilinadigan kiyim modeli va o'lchamlarini yozing.",
+            "Namuna kiyimni jo'natish va qaytarish tartibini belgilang.",
+            "Mato va rang haqida tasdiqlangan tavsifni yuboring.",
+            "Oldindan buyurtma va almashtirish shartlarini tushuntiring.",
+            "Namangan shahri va viloyatiga yetkazish farqini ko'rsating.",
+            "Kod, havola va bekor qilingan buyurtmalar hisobini kelishing."
+          ]
+        },
+        "ru": {
+          "title": "Инфлюенс-маркетинг в Намангане: блогеры и UGC | Muna Media",
+          "description": "Работа с блогерами для Намангана: пример кампании одежды по предзаказу, UGC, Instagram и YouTube. Критерии отбора, бриф и права на видео.",
+          "h1": "Инфлюенс-маркетинг в Намангане",
+          "intro": "До рекомендации продукта определите, что зрителю нужно знать для выбора. В плане инфлюенс-маркетинга для Намангана отбор автора можно связать с самим товаром, доставкой и вопросами перед покупкой. С Muna Media можно обсудить производство UGC, интеграцию в Instagram или YouTube. Кандидатов и условия сотрудничества проверяют отдельно.",
+          "localContext": {
+            "heading": "Границы предложения для Намангана",
+            "text": "Не объединяйте город Наманган и Наманганскую область в одну зону доставки без проверки. На выбор автора влияет то, откуда магазин принимает заказы и куда отправляет товар. Отдельно укажите, нужна ли съёмка в Намангане или образец можно переслать автору. География производства не заменяет проверку аудитории."
+          },
+          "scenario": {
+            "heading": "Пример плана: одежда по предзаказу",
+            "text": "В предлагаемом примере планирования продавец одежды в Намангане готовит видео для предзаказа. Автор показывает посадку, способ измерения и ткань крупным планом. Instagram-видео знакомит с моделью, а разбор на YouTube отвечает на вопросы о размере. Посадку образца на одном человеке не превращают в обещание одинакового результата для всех. Условия заказа и обмена продавец предоставляет до подготовки текста, а не после выхода ролика.",
+            "questions": [
+              "Какие модели и размеры действительно доступны для предзаказа?",
+              "Автор показывает замеры или только снимает внешний вид одежды?",
+              "Чем отличаются доставка и обмен для адресов вне города Намангана?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Показ одежды без искажений",
+              "check": "Посмотрите, как автор снимает фактуру, работает со светом и поясняет размер в своих видео.",
+              "why": "Фильтры и освещение не должны создавать ложное представление о цвете товара."
+            },
+            {
+              "criterion": "Точность условий заказа",
+              "check": "Проверьте, может ли автор понятно включить в сценарий таблицу размеров, доступные модели и условия обмена.",
+              "why": "Неясная рекомендация может привести заказы, которые продавец не сможет выполнить."
+            },
+            {
+              "criterion": "Instagram или YouTube",
+              "check": "Сопоставьте короткую демонстрацию в Instagram с подробным объяснением на YouTube. Посмотрите работы автора на похожую тему.",
+              "why": "Формат должен помогать понять продукт, а не просто соответствовать числу подписчиков."
+            },
+            {
+              "criterion": "UGC и публикация",
+              "check": "Разделите создание UGC, то есть видео в авторской манере, публикацию у автора и использование в рекламе бренда.",
+              "why": "Передача видеофайла сама по себе не даёт права использовать его где угодно."
+            },
+            {
+              "criterion": "Аудитория и измерение",
+              "check": "Запросите доступную географию аудитории и статистику подходящих публикаций. Зафиксируйте источник и дату данных.",
+              "why": "Прогноз просмотров не равен населению города или охвату без повторов."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Задача и отбор",
+              "deliverable": "Цель, аудитория, кандидаты и вопросы для проверки каждого автора.",
+              "approval": "Вы подтверждаете приоритетную цель, географию и критерии отбора."
+            },
+            {
+              "stage": "Сценарий и условия",
+              "deliverable": "План кадров, тезисы, список передаваемых файлов, условия публикации и использования.",
+              "approval": "До съёмки согласуются факты, сроки, порядок правок и права."
+            },
+            {
+              "stage": "Подготовка образца",
+              "deliverable": "Образец одежды, подтверждённая таблица размеров и требования к передаче цвета.",
+              "approval": "До съёмки вы подтверждаете модель, описание ткани и условия заказа."
+            },
+            {
+              "stage": "Производство и публикация",
+              "deliverable": "Согласованное видео, текст, обложка и ссылка; подтверждение публикации, если она заказана.",
+              "approval": "Вы проверяете финальный материал. Выход на странице автора подтверждается отдельно."
+            },
+            {
+              "stage": "Отчёт и следующее решение",
+              "deliverable": "Доступные просмотры, переходы, обращения и ограничения данных за согласованный период.",
+              "approval": "Прогноз отделяют от факта; для следующего теста выбирают одно изменение."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Отправка одежды означает, что блогер обязательно сделает публикацию?",
+              "a": "Нет. Передачу образца, производство видео и публикацию на странице автора согласуют отдельно. В брифе также определяют возврат одежды, её состояние при передаче и ответственность за перевозку. Факт отправки товара не считается подтверждением будущего размещения."
+            },
+            {
+              "q": "Достаточно ли промокода для оценки заказов?",
+              "a": "Промокод полезен, но не охватывает все покупки. Возможны заказы без кода, отмены и обмены. За согласованный период отдельно смотрите код, размеченную ссылку и записи продавца. Поступивший вопрос о размере нельзя считать завершённой продажей, даже если человек назвал блогера."
+            },
+            {
+              "q": "Можно ли потом использовать видео в рекламе бренда?",
+              "a": "Это предмет отдельного согласования. Заранее определите каналы, территорию, срок и допустимые изменения. Проверьте условия использования изображения и голоса автора, музыки и других материалов. Повторное использование в платной рекламе не входит в производство автоматически."
+            },
+            {
+              "q": "Стоит ли выбирать автора только по стоимости просмотров?",
+              "a": "Нет. Планировщик сравнивает введённые вами расходы и прогноз просмотров. CPM показывает стоимость тысячи просмотров, но не качество продаж и не уникальную аудиторию. В отчёте разделяйте стоимость производства, стоимость публикации и фактический результат. Прогноз нужен для сравнения вариантов, а не для обещания результата."
+            }
+          ],
+          "briefPrompts": [
+            "Перечислите модели и размеры для продвижения.",
+            "Опишите отправку и возврат образца одежды.",
+            "Передайте подтверждённое описание ткани и цвета.",
+            "Уточните условия предзаказа и обмена.",
+            "Разделите доставку по городу Намангану и области.",
+            "Согласуйте учёт кодов, переходов и отменённых заказов."
+          ]
+        }
+      }
+    },
+    {
+      "cityId": "samarqand",
+      "locales": {
+        "uz": {
+          "title": "Samarqandda influencer marketing va UGC | Muna Media",
+          "description": "Samarqand uchun bloger kampaniyasi: mehmonxona tanlashga oid reja misoli, UGC, Instagram va YouTube, tasvirga olish brifi va bron so'rovlarini o'lchash.",
+          "h1": "Samarqandda influencer marketing",
+          "intro": "Muallifning tavsiyasi tomoshabinning amaliy savollariga javob bersin: taklifga nima kiradi, qayerga murojaat qilish kerak va qaysi shartlar o'zgarishi mumkin. Samarqand uchun Muna Media bilan bloger tanlash, UGC ishlab chiqarish va Instagram yoki YouTube integratsiyasi tarkibini kelishish mumkin. Muallif, joy va nashr shartlari oldindan tekshiriladi.",
+          "localContext": {
+            "heading": "Tasvirga olish shahri va xaridor geografiyasi",
+            "text": "Samarqanddagi obyekt haqida video boshqa shahardagi tomoshabinga ham mo'ljallanishi mumkin. Shuning uchun Samarqand shahri ichidagi suratga olish manzilini auditoriya geografiyasidan alohida yozing. Samarqand viloyatidagi obyektni shahar ichida deb ko'rsatmang. Manzil va xizmat tarkibini buyurtmachi tasdiqlagan ma'lumotdan oling."
+          },
+          "scenario": {
+            "heading": "Reja misoli: mehmonxonani bron qilishdan oldingi savollar",
+            "text": "Taklif etilayotgan reja misolida Samarqanddagi mehmonxona xonani tanlashga yordam beradigan muallif videosini tayyorlaydi. Kadrlar rejasida xona turi, kirish yo'li, buyurtmaga kiradigan xizmatlar va bron uchun murojaat usuli bo'ladi. Instagram qisqa tanishtirishga, YouTube esa xona turlarini izohlashga xizmat qilishi mumkin. Mehmonlar shaxsiy hayoti kadrlarda ochilmasin. Namoyish qilingan xona barcha sanalarda mavjud degan taassurot bermaslik kerak.",
+            "questions": [
+              "Qaysi xona turi suratga olinadi va aynan nimalar taklifga kiradi?",
+              "Video shahar aholisi uchunmi yoki boshqa joydan keladigan mijoz uchunmi?",
+              "Bron mavjudligi va o'zgaradigan shartlarni tomoshabin qayerda tekshiradi?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Xonani xolis ko'rsatish",
+              "check": "Muallif joyni keng burchak, yaqin kadr va izoh bilan qanday ko'rsatishini ko'ring. Ko'rsatilmaydigan hududlarni belgilang.",
+              "why": "Faqat bezak kadrlaridan xona tarkibi va foydalanish shartlari bilinmaydi."
+            },
+            {
+              "criterion": "Bron yo'lini tushuntirish",
+              "check": "Muallif xona turi va mavjud sanalarni tekshirish yo'lini bir-biridan ajratib ayta oladimi, so'rang.",
+              "why": "Video qiziqish uyg'otishi mumkin, lekin bo'sh xona tasdig'ini almashtirmaydi."
+            },
+            {
+              "criterion": "Instagram yoki YouTube",
+              "check": "Qisqa namoyish uchun Instagram, batafsil tushuntirish uchun YouTube formatini solishtiring. Muallifning o'xshash mavzudagi ishlarini ko'ring.",
+              "why": "Format mahsulotni tushuntirishga xizmat qilishi kerak, faqat obunachilar soniga emas."
+            },
+            {
+              "criterion": "UGC va nashr",
+              "check": "Muallif uslubidagi UGC videoni tayyorlash, uning sahifasida chiqarish va brend reklamasi uchun ishlatishni alohida belgilang.",
+              "why": "Video faylini olish uni istalgan joyda ishlatish huquqini anglatmaydi."
+            },
+            {
+              "criterion": "Auditoriya va o'lchov",
+              "check": "Muallifdan mavjud auditoriya geografiyasi va tegishli nashrlar statistikasini so'rang. Ma'lumot sanasi va manbasini yozib qo'ying.",
+              "why": "Taxminiy ko'rishlar shahar aholisiga yoki takrorlanmaydigan qamrovga teng emas."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Vazifa va saralash",
+              "deliverable": "Maqsad, auditoriya, muallif nomzodlari va har bir nomzodni tekshirish uchun savollar.",
+              "approval": "Siz ustuvor maqsadni, geografiyani va saralash mezonlarini tasdiqlaysiz."
+            },
+            {
+              "stage": "Ssenariy va shartlar",
+              "deliverable": "Kadrlar rejasi, aytiladigan fikrlar, topshiriladigan fayllar hamda nashr va foydalanish shartlari ro'yxati.",
+              "approval": "Tasvirga olishdan oldin faktlar, muddatlar, tuzatishlar tartibi va huquqlar kelishiladi."
+            },
+            {
+              "stage": "Obyekt va kadrlarni kelishish",
+              "deliverable": "Suratga olinadigan xona, ochiq hududlar va ko'rsatilmaydigan odamlar bo'yicha kadrlar rejasi.",
+              "approval": "Siz xona tavsifi, kiradigan xizmatlar va bron uchun havolani tasdiqlaysiz."
+            },
+            {
+              "stage": "Ishlab chiqarish va nashr",
+              "deliverable": "Kelishilgan video, matn, muqova va havola; nashr buyurtma qilingan bo'lsa, uning tasdig'i.",
+              "approval": "Siz yakuniy materialni tekshirasiz. Muallif sahifasida chiqarish alohida tasdiqlanadi."
+            },
+            {
+              "stage": "Hisobot va keyingi qaror",
+              "deliverable": "Kelishilgan davr bo'yicha mavjud ko'rishlar, havola o'tishlari, murojaatlar va ma'lumotdagi cheklovlar.",
+              "approval": "Taxmin va haqiqiy ko'rsatkichlar ajratiladi; keyingi sinov uchun bitta o'zgarish tanlanadi."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Mehmonxona videosi uchun muallifning Samarqandda yashashi shartmi?",
+              "a": "Yo'q. Vazifa suratga olish bo'lsa, joyga kelish va ishlab chiqarish shartlari muhim. Vazifa nashr orqali mijoz topish bo'lsa, muallif auditoriyasi qaysi geografiyadan ekani ham tekshiriladi. Yashash manzili auditoriya tarkibini isbotlamaydi; ikki mezonni alohida baholang."
+            },
+            {
+              "q": "Bron so'rovlarini qanday ajratish mumkin?",
+              "a": "Belgilangan havola yoki murojaat shaklida manba savolidan foydalanish mumkin. Mehmonxona so'rov, tasdiqlangan bron va bekor qilingan bronni alohida qayd etadi. Muallifdan olinadigan platforma statistikasi mehmonxonaning bron qaydlari bilan aynan bir ko'rsatkich emas. Hisobot davri oldindan kelishiladi."
+            },
+            {
+              "q": "Videoni keyin brend reklamasida ishlatish mumkinmi?",
+              "a": "Bu alohida kelishuvga bog'liq. Qaysi kanalda, qaysi hududda, qancha muddat va qanday tahrir bilan ishlatishni oldindan belgilang. Muallif tasviri, ovozi, musiqa va boshqa materiallarga tegishli shartlarni ham tekshiring. Pulli reklamada qayta foydalanish ishlab chiqarish narxiga o'z-o'zidan kirmaydi."
+            },
+            {
+              "q": "Mualliflarni faqat ko'rish narxi bo'yicha tanlash kerakmi?",
+              "a": "Yo'q. Rejalashtirgichdan siz kiritgan xarajat va taxminiy ko'rishlarni solishtirish uchun foydalaning. CPM mingta ko'rishga to'g'ri keladigan xarajatni ko'rsatadi. U sotuv sifatini yoki noyob auditoriyani o'lchamaydi. Hisobotda video tayyorlash xarajati, nashr xarajati va haqiqiy natijani alohida ko'rsating."
+            }
+          ],
+          "briefPrompts": [
+            "Obyektning shahar yoki viloyatdagi aniq manzilini yozing.",
+            "Suratga olinadigan xona turi va xizmat tarkibini ko'rsating.",
+            "Kadrga tushishi mumkin bo'lmagan odam va hududlarni belgilang.",
+            "Mehmon uchun bronni tekshirish yo'lini yuboring.",
+            "Auditoriya qayerdan kelishi kerakligini taxminsiz tushuntiring.",
+            "Bron so'rovi, tasdiq va bekor qilish hisobini ajrating."
+          ]
+        },
+        "ru": {
+          "title": "Инфлюенс-маркетинг в Самарканде: блогеры и UGC | Muna Media",
+          "description": "Кампания с блогерами для Самарканда: план видео об отеле, UGC, Instagram и YouTube. Бриф на съёмку, отбор авторов и оценка запросов на бронь.",
+          "h1": "Инфлюенс-маркетинг в Самарканде",
+          "intro": "Рекомендация автора должна отвечать на практические вопросы зрителя: что входит в предложение, куда обратиться и какие условия могут измениться. Для Самарканда с Muna Media можно согласовать подбор блогеров, производство UGC и интеграцию в Instagram или YouTube. Авторов, площадку съёмки и условия публикации проверяют до запуска.",
+          "localContext": {
+            "heading": "Разделите город съёмки и географию покупателя",
+            "text": "Видео об объекте в Самарканде может предназначаться зрителям из других городов. Поэтому адрес съёмки в городе укажите отдельно от географии аудитории. Объект в Самаркандской области не следует описывать как расположенный в городе. Адрес и состав услуги берите из подтверждённых заказчиком сведений, а не из предположений автора."
+          },
+          "scenario": {
+            "heading": "Пример плана: вопросы перед бронированием отеля",
+            "text": "В предлагаемом примере планирования отель в Самарканде готовит авторское видео, которое помогает выбрать номер. В план кадров включают категорию номера, путь к входу, состав предложения и способ запроса брони. Instagram может дать короткое знакомство, YouTube позволяет подробнее разобрать категории. В кадре не раскрывают частную жизнь гостей. Показ конкретного номера не должен создавать впечатление, что он доступен на любые даты или что все услуги входят в любой тариф.",
+            "questions": [
+              "Какую категорию номера снимаем и что именно входит в предложение?",
+              "Видео адресовано жителям города или клиентам, приезжающим из других мест?",
+              "Где зритель проверит наличие номеров и актуальные условия бронирования?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Понятный показ номера",
+              "check": "Посмотрите, как автор сочетает общий план, детали и пояснения. Отметьте зоны, которые нельзя снимать.",
+              "why": "Одних красивых деталей недостаточно, чтобы понять состав номера и условия проживания."
+            },
+            {
+              "criterion": "Объяснение пути брони",
+              "check": "Уточните, умеет ли автор разделять описание категории номера и проверку доступности на нужные даты.",
+              "why": "Видео вызывает интерес, но не заменяет подтверждение свободного номера."
+            },
+            {
+              "criterion": "Instagram или YouTube",
+              "check": "Сопоставьте короткую демонстрацию в Instagram с подробным объяснением на YouTube. Посмотрите работы автора на похожую тему.",
+              "why": "Формат должен помогать понять продукт, а не просто соответствовать числу подписчиков."
+            },
+            {
+              "criterion": "UGC и публикация",
+              "check": "Разделите создание UGC, то есть видео в авторской манере, публикацию у автора и использование в рекламе бренда.",
+              "why": "Передача видеофайла сама по себе не даёт права использовать его где угодно."
+            },
+            {
+              "criterion": "Аудитория и измерение",
+              "check": "Запросите доступную географию аудитории и статистику подходящих публикаций. Зафиксируйте источник и дату данных.",
+              "why": "Прогноз просмотров не равен населению города или охвату без повторов."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Задача и отбор",
+              "deliverable": "Цель, аудитория, кандидаты и вопросы для проверки каждого автора.",
+              "approval": "Вы подтверждаете приоритетную цель, географию и критерии отбора."
+            },
+            {
+              "stage": "Сценарий и условия",
+              "deliverable": "План кадров, тезисы, список передаваемых файлов, условия публикации и использования.",
+              "approval": "До съёмки согласуются факты, сроки, порядок правок и права."
+            },
+            {
+              "stage": "Согласование объекта и кадров",
+              "deliverable": "План съёмки номера, открытых зон и ограничений на показ людей.",
+              "approval": "Вы подтверждаете описание номера, включённые услуги и ссылку для запроса брони."
+            },
+            {
+              "stage": "Производство и публикация",
+              "deliverable": "Согласованное видео, текст, обложка и ссылка; подтверждение публикации, если она заказана.",
+              "approval": "Вы проверяете финальный материал. Выход на странице автора подтверждается отдельно."
+            },
+            {
+              "stage": "Отчёт и следующее решение",
+              "deliverable": "Доступные просмотры, переходы, обращения и ограничения данных за согласованный период.",
+              "approval": "Прогноз отделяют от факта; для следующего теста выбирают одно изменение."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Нужно ли автору отельного видео жить в Самарканде?",
+              "a": "Не обязательно. Для съёмки важны возможность приехать и условия производства. Для привлечения клиентов через публикацию также проверяют географию аудитории. Место проживания автора не доказывает состав подписчиков. Оценивайте съёмку на объекте и будущую публикацию как две отдельные задачи."
+            },
+            {
+              "q": "Как выделить запросы на бронь от блогера?",
+              "a": "Можно использовать размеченную ссылку или вопрос об источнике в обращении. Отель отдельно учитывает запрос, подтверждённую бронь и отмену. Статистика платформы, которую предоставляет автор, не совпадает по смыслу с журналом бронирований. Период сбора и правила сопоставления данных согласуют заранее."
+            },
+            {
+              "q": "Можно ли потом использовать видео в рекламе бренда?",
+              "a": "Это предмет отдельного согласования. Заранее определите каналы, территорию, срок и допустимые изменения. Проверьте условия использования изображения и голоса автора, музыки и других материалов. Повторное использование в платной рекламе не входит в производство автоматически."
+            },
+            {
+              "q": "Стоит ли выбирать автора только по стоимости просмотров?",
+              "a": "Нет. Планировщик сравнивает введённые вами расходы и прогноз просмотров. CPM показывает стоимость тысячи просмотров, но не качество продаж и не уникальную аудиторию. В отчёте разделяйте стоимость производства, стоимость публикации и фактический результат. Прогноз нужен для сравнения вариантов, а не для обещания результата."
+            }
+          ],
+          "briefPrompts": [
+            "Укажите точный адрес объекта и принадлежность к городу или области.",
+            "Опишите категорию номера и включённые услуги.",
+            "Отметьте людей и зоны, которые нельзя показывать.",
+            "Передайте зрителю способ проверки бронирования.",
+            "Опишите нужную географию аудитории без предположений о подписчиках.",
+            "Разделите учёт запросов, подтверждений и отмен брони."
+          ]
+        }
+      }
+    },
+    {
+      "cityId": "andijon",
+      "locales": {
+        "uz": {
+          "title": "Andijonda influencer marketing va blogerlar | Muna Media",
+          "description": "Andijon uchun bloger, UGC, Instagram va YouTube kampaniyasini rejalang. Maishiy texnika namoyishi misoli, tekshirish savollari, brif va natija mezonlari.",
+          "h1": "Andijonda influencer marketing",
+          "intro": "Murakkab mahsulot uchun muallifdan shunchaki maqtov emas, tushunarli namoyish so'rang. Andijon uchun influencer marketing rejasida xaridor savollari, tasvirga olish sharoiti va tekshirilgan mahsulot tavsifi birga ko'rib chiqiladi. Muna Media bilan bloger tanlash, UGC tayyorlash va Instagram yoki YouTube nashri tarkibini muhokama qilishingiz mumkin. Nomzodlar va shartlar oldindan tekshiriladi.",
+          "localContext": {
+            "heading": "Andijonda sotuv va xizmat hududini aniqlang",
+            "text": "Andijon shahri uchun reklama berilsa, sotuv, olib ketish va keyingi xizmat qayerda mavjudligini alohida yozing. Andijon viloyatining barcha manzillariga bir xil shartlarni avtomatik qo'llamang. Mahsulotni tasvirga olish joyi savdo hududini tasdiqlamaydi. Muallif auditoriyasining mavjud geografik ma'lumotini aynan siz xizmat ko'rsatadigan hudud bilan solishtiring."
+          },
+          "scenario": {
+            "heading": "Reja misoli: maishiy texnikaning bir vazifasini ko'rsatish",
+            "text": "Taklif etilayotgan reja misolida Andijondagi sotuvchi oshxona texnikasini tushuntiradigan video buyurtma qiladi. Muallif bitta vazifani bajarib ko'rsatadi, komplekt tarkibini ochadi va foydalanish bo'yicha savollar beradi. Instagram uchun qisqa namoyish, YouTube uchun boshqaruv va parvarish izohi ko'rib chiqiladi. Texnik ma'lumotni sotuvchi yoki vakolatli mutaxassis tasdiqlaydi. Sahnalashtirilgan sinovni mustaqil texnik ekspertiza yoki barcha sharoitlarda bir xil natija va'dasi sifatida bermang.",
+            "questions": [
+              "Qaysi model va uning qaysi vazifasi kamerada tekshiriladi?",
+              "Foydalanish bo'yicha izohlarni kim tasdiqlaydi va namoyishni kim nazorat qiladi?",
+              "Xariddan keyingi xizmat Andijon shahrining qaysi hududi uchun mavjud?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Namoyishdagi aniqlik",
+              "check": "Muallif mahsulotni qanday ishlatishini tushuntira oladimi, tekshiring. Kesilgan kadrlar muhim amallarni yashirmasin.",
+              "why": "Tomoshabin montaj effektini texnikaning haqiqiy xususiyati deb qabul qilmasligi kerak."
+            },
+            {
+              "criterion": "Texnik fikrlarni tekshirish",
+              "check": "Ssenariydagi quvvat, komplekt va foydalanish haqidagi har bir da'voni mahsulot hujjati bilan solishtiring.",
+              "why": "Muallifning shaxsiy taassuroti mahsulot tavsifini almashtirmaydi."
+            },
+            {
+              "criterion": "Instagram yoki YouTube",
+              "check": "Qisqa namoyish uchun Instagram, batafsil tushuntirish uchun YouTube formatini solishtiring. Muallifning o'xshash mavzudagi ishlarini ko'ring.",
+              "why": "Format mahsulotni tushuntirishga xizmat qilishi kerak, faqat obunachilar soniga emas."
+            },
+            {
+              "criterion": "UGC va nashr",
+              "check": "Muallif uslubidagi UGC videoni tayyorlash, uning sahifasida chiqarish va brend reklamasi uchun ishlatishni alohida belgilang.",
+              "why": "Video faylini olish uni istalgan joyda ishlatish huquqini anglatmaydi."
+            },
+            {
+              "criterion": "Auditoriya va o'lchov",
+              "check": "Muallifdan mavjud auditoriya geografiyasi va tegishli nashrlar statistikasini so'rang. Ma'lumot sanasi va manbasini yozib qo'ying.",
+              "why": "Taxminiy ko'rishlar shahar aholisiga yoki takrorlanmaydigan qamrovga teng emas."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Vazifa va saralash",
+              "deliverable": "Maqsad, auditoriya, muallif nomzodlari va har bir nomzodni tekshirish uchun savollar.",
+              "approval": "Siz ustuvor maqsadni, geografiyani va saralash mezonlarini tasdiqlaysiz."
+            },
+            {
+              "stage": "Ssenariy va shartlar",
+              "deliverable": "Kadrlar rejasi, aytiladigan fikrlar, topshiriladigan fayllar hamda nashr va foydalanish shartlari ro'yxati.",
+              "approval": "Tasvirga olishdan oldin faktlar, muddatlar, tuzatishlar tartibi va huquqlar kelishiladi."
+            },
+            {
+              "stage": "Namoyish sharoitini tekshirish",
+              "deliverable": "Model nomi, kadrlar ketma-ketligi, ishlatiladigan materiallar va mas'ul mutaxassis ro'yxati.",
+              "approval": "Siz mahsulot tavsifi va namoyish tartibini suratga olishdan oldin tasdiqlaysiz."
+            },
+            {
+              "stage": "Ishlab chiqarish va nashr",
+              "deliverable": "Kelishilgan video, matn, muqova va havola; nashr buyurtma qilingan bo'lsa, uning tasdig'i.",
+              "approval": "Siz yakuniy materialni tekshirasiz. Muallif sahifasida chiqarish alohida tasdiqlanadi."
+            },
+            {
+              "stage": "Hisobot va keyingi qaror",
+              "deliverable": "Kelishilgan davr bo'yicha mavjud ko'rishlar, havola o'tishlari, murojaatlar va ma'lumotdagi cheklovlar.",
+              "approval": "Taxmin va haqiqiy ko'rsatkichlar ajratiladi; keyingi sinov uchun bitta o'zgarish tanlanadi."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Bloger videoda texnikaning barcha imkoniyatini aytishi kerakmi?",
+              "a": "Bitta videoga barcha xususiyatni tiqishtirish shart emas. Xaridorning asosiy savoliga javob beradigan vazifani tanlang, qolgan ma'lumot uchun tasdiqlangan tavsifga yo'naltiring. Qisqa video bilan batafsil YouTube izohi bir-birini takrorlamasdan to'ldirishi mumkin. Har biriga alohida kadrlar rejasi yoziladi."
+            },
+            {
+              "q": "Xavfsizlik bo'yicha ko'rsatmani muallifning o'zi yozadimi?",
+              "a": "Muallif mahsulot uchun tasdiqlanmagan yo'riqnoma yaratmasin. Namoyish mahsulot hujjati va buyurtmachi tayinlagan mutaxassis bilan kelishiladi. Kadrda ko'rsatiladigan amallar, aytiladigan cheklovlar va ko'rsatilmaydigan tajribalarni oldindan belgilang. Bloger tavsiyasini mutaxassis xulosasi deb taqdim etmang."
+            },
+            {
+              "q": "Videoni keyin brend reklamasida ishlatish mumkinmi?",
+              "a": "Bu alohida kelishuvga bog'liq. Qaysi kanalda, qaysi hududda, qancha muddat va qanday tahrir bilan ishlatishni oldindan belgilang. Muallif tasviri, ovozi, musiqa va boshqa materiallarga tegishli shartlarni ham tekshiring. Pulli reklamada qayta foydalanish ishlab chiqarish narxiga o'z-o'zidan kirmaydi."
+            },
+            {
+              "q": "Mualliflarni faqat ko'rish narxi bo'yicha tanlash kerakmi?",
+              "a": "Yo'q. Rejalashtirgichdan siz kiritgan xarajat va taxminiy ko'rishlarni solishtirish uchun foydalaning. CPM mingta ko'rishga to'g'ri keladigan xarajatni ko'rsatadi. U sotuv sifatini yoki noyob auditoriyani o'lchamaydi. Hisobotda video tayyorlash xarajati, nashr xarajati va haqiqiy natijani alohida ko'rsating."
+            }
+          ],
+          "briefPrompts": [
+            "Texnikaning aniq modeli va komplektini yozing.",
+            "Ko'rsatiladigan bitta asosiy vazifani tanlang.",
+            "Faktlarni tekshiradigan mahsulot mutaxassisini belgilang.",
+            "Namoyish uchun joy va sharoitni tushuntiring.",
+            "Andijon shahri va viloyati uchun sotuv hamda xizmat shartlarini ajrating.",
+            "Savol, xarid so'rovi va yakunlangan sotuvni qanday sanashingizni yozing."
+          ]
+        },
+        "ru": {
+          "title": "Инфлюенс-маркетинг в Андижане: блогеры и UGC | Muna Media",
+          "description": "План работы с блогерами для Андижана: демонстрация бытовой техники, UGC, Instagram и YouTube. Проверка авторов, сценарий и оценка обращений.",
+          "h1": "Инфлюенс-маркетинг в Андижане",
+          "intro": "Для сложного товара просите у автора не общую похвалу, а понятную демонстрацию. В плане инфлюенс-маркетинга для Андижана вместе рассматривают вопросы покупателя, условия съёмки и проверенное описание продукта. С Muna Media можно обсудить подбор блогеров, производство UGC и публикацию в Instagram или YouTube. Кандидатов и условия проверяют заранее.",
+          "localContext": {
+            "heading": "Уточните территорию продажи и обслуживания",
+            "text": "Для рекламы в городе Андижане отдельно укажите, где доступны покупка, самовывоз и последующее обслуживание. Не переносите эти условия автоматически на всю Андижанскую область. Место съёмки не подтверждает зону продаж. Доступную географию аудитории автора нужно сопоставить с территорией, которую действительно обслуживает продавец."
+          },
+          "scenario": {
+            "heading": "Пример плана: одна функция бытовой техники",
+            "text": "В предлагаемом примере планирования продавец в Андижане заказывает видео о кухонной технике. Автор выполняет одну задачу, показывает комплектацию и задаёт вопросы об использовании. Для Instagram рассматривают короткую демонстрацию, для YouTube готовят объяснение управления и ухода. Технические сведения подтверждает продавец или назначенный специалист. Постановочный тест не выдают за независимую техническую экспертизу и не используют как обещание одинакового результата в любых условиях.",
+            "questions": [
+              "Какую модель и какую функцию покажем на камеру?",
+              "Кто подтверждает пояснения об использовании и контролирует демонстрацию?",
+              "На какой территории Андижана доступно обслуживание после покупки?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Точность демонстрации",
+              "check": "Проверьте, умеет ли автор объяснять работу устройства. Монтаж не должен скрывать важные действия.",
+              "why": "Зритель не должен принять эффект монтажа за реальную характеристику техники."
+            },
+            {
+              "criterion": "Проверка технических утверждений",
+              "check": "Сопоставьте слова о мощности, комплектации и использовании с документацией конкретной модели.",
+              "why": "Личное впечатление автора не заменяет описание товара."
+            },
+            {
+              "criterion": "Instagram или YouTube",
+              "check": "Сопоставьте короткую демонстрацию в Instagram с подробным объяснением на YouTube. Посмотрите работы автора на похожую тему.",
+              "why": "Формат должен помогать понять продукт, а не просто соответствовать числу подписчиков."
+            },
+            {
+              "criterion": "UGC и публикация",
+              "check": "Разделите создание UGC, то есть видео в авторской манере, публикацию у автора и использование в рекламе бренда.",
+              "why": "Передача видеофайла сама по себе не даёт права использовать его где угодно."
+            },
+            {
+              "criterion": "Аудитория и измерение",
+              "check": "Запросите доступную географию аудитории и статистику подходящих публикаций. Зафиксируйте источник и дату данных.",
+              "why": "Прогноз просмотров не равен населению города или охвату без повторов."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Задача и отбор",
+              "deliverable": "Цель, аудитория, кандидаты и вопросы для проверки каждого автора.",
+              "approval": "Вы подтверждаете приоритетную цель, географию и критерии отбора."
+            },
+            {
+              "stage": "Сценарий и условия",
+              "deliverable": "План кадров, тезисы, список передаваемых файлов, условия публикации и использования.",
+              "approval": "До съёмки согласуются факты, сроки, порядок правок и права."
+            },
+            {
+              "stage": "Проверка условий демонстрации",
+              "deliverable": "Модель, последовательность кадров, используемые материалы и ответственный специалист.",
+              "approval": "До съёмки вы подтверждаете характеристики товара и порядок показа."
+            },
+            {
+              "stage": "Производство и публикация",
+              "deliverable": "Согласованное видео, текст, обложка и ссылка; подтверждение публикации, если она заказана.",
+              "approval": "Вы проверяете финальный материал. Выход на странице автора подтверждается отдельно."
+            },
+            {
+              "stage": "Отчёт и следующее решение",
+              "deliverable": "Доступные просмотры, переходы, обращения и ограничения данных за согласованный период.",
+              "approval": "Прогноз отделяют от факта; для следующего теста выбирают одно изменение."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Нужно ли перечислять в ролике все возможности техники?",
+              "a": "Не обязательно. Выберите функцию, которая отвечает на главный вопрос покупателя, а за остальными данными направьте к подтверждённому описанию. Короткое видео и подробный разбор на YouTube могут дополнять друг друга без повторов. Для каждого формата нужен отдельный план кадров, а не механическое сокращение одного текста."
+            },
+            {
+              "q": "Может ли автор сам написать инструкцию по безопасному использованию?",
+              "a": "Не следует создавать неподтверждённую инструкцию к товару. Демонстрацию сверяют с документацией и специалистом заказчика. Заранее определяют допустимые действия в кадре, ограничения в тексте и опыты, которые проводить не будут. Рекомендацию блогера не представляют как заключение технического эксперта."
+            },
+            {
+              "q": "Можно ли потом использовать видео в рекламе бренда?",
+              "a": "Это предмет отдельного согласования. Заранее определите каналы, территорию, срок и допустимые изменения. Проверьте условия использования изображения и голоса автора, музыки и других материалов. Повторное использование в платной рекламе не входит в производство автоматически."
+            },
+            {
+              "q": "Стоит ли выбирать автора только по стоимости просмотров?",
+              "a": "Нет. Планировщик сравнивает введённые вами расходы и прогноз просмотров. CPM показывает стоимость тысячи просмотров, но не качество продаж и не уникальную аудиторию. В отчёте разделяйте стоимость производства, стоимость публикации и фактический результат. Прогноз нужен для сравнения вариантов, а не для обещания результата."
+            }
+          ],
+          "briefPrompts": [
+            "Укажите точную модель техники и комплектацию.",
+            "Выберите одну основную функцию для показа.",
+            "Назначьте специалиста для проверки продуктовых фактов.",
+            "Опишите место и условия демонстрации.",
+            "Разделите продажу и обслуживание по Андижану и области.",
+            "Опишите учёт вопросов, запросов на покупку и завершённых продаж."
+          ]
+        }
+      }
+    },
+    {
+      "cityId": "nukus",
+      "locales": {
+        "uz": {
+          "title": "Nukusda influencer marketing va UGC | Muna Media",
+          "description": "Nukus uchun blogerlar bilan ta'lim loyihasini rejalash misoli. UGC, Instagram va YouTube, nutq tili, muallif saralash va murojaatlarni o'lchash savollari.",
+          "h1": "Nukusda influencer marketing",
+          "intro": "Ta'lim yoki tushuntirish talab qiladigan xizmatda muallifning savol berish usuli ham muhim. Nukus uchun Muna Media bilan bloger tanlash, UGC va Instagram yoki YouTube integratsiyasini rejalashtirish mumkin. Avval mazmun, til va kutiladigan harakatni belgilang; keyin nomzodning mavzuni tushuntirish qobiliyatini tekshiring. Mualliflar va ish shartlari so'rov asosida aniqlanadi.",
+          "localContext": {
+            "heading": "Nukus va Qoraqalpog'iston bo'yicha vazifani aniqlang",
+            "text": "Nukus shahri uchun kampaniya bilan butun Qoraqalpog'iston Respublikasiga qaratilgan kampaniya bir xil topshiriq emas. Oflayn xizmat manzili va masofaviy xizmat imkoniyatini alohida yozing. Muallif yoki auditoriya tilini geografiyadan kelib chiqib taxmin qilmang. Nutq, subtitr va savollarga javob berish tili sizning mijozlaringiz ehtiyojiga qarab tanlanadi."
+          },
+          "scenario": {
+            "heading": "Reja misoli: dars qanday o'tishini tushuntirish",
+            "text": "Taklif etilayotgan reja misolida Nukusdagi o'quv loyihasi kirish darsining tartibini tanishtirmoqchi. Muallif o'qituvchiga kimlar qatnashishi, dasturga nimalar kirishi va darsga qanday tayyorlanish haqida savol beradi. Instagramda qisqa savol-javob, YouTubeda dars tuzilishi haqidagi batafsil suhbat rejalashtiriladi. Namoyish uchun tayyorlangan mashg'ulot o'quvchining haqiqiy natijasi sifatida berilmaydi. Til va subtitr alohida kelishiladi, kurs esa bilim yoki daromad natijasini kafolatlamaydi.",
+            "questions": [
+              "Mashg'ulot oflayn Nukusdami yoki masofadan qatnashish ham mumkinmi?",
+              "Nutq va subtitr uchun qaysi tillar kerak, ularni kim tekshiradi?",
+              "Muallif dars tuzilishini ko'rsatadimi yoki o'zining haqiqiy tajribasini aytadimi?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Savol berish va tushuntirish",
+              "check": "Muallifning suhbatlarida murakkab mavzu qanday ochilganini ko'ring. O'qituvchiga beriladigan savollarni oldindan so'rang.",
+              "why": "Ravon suhbat dastur va qatnashish shartlarini quruq maqtovdan yaxshiroq tushuntiradi."
+            },
+            {
+              "criterion": "Til va subtitr sifati",
+              "check": "Kerakli tilda nutq namunasi hamda subtitrni tekshirish tartibini kelishing. Tarjima uchun mas'ul kishini belgilang.",
+              "why": "Tilni shahar nomiga qarab tanlash tomoshabinning haqiqiy ehtiyojini hisobga olmaydi."
+            },
+            {
+              "criterion": "Instagram yoki YouTube",
+              "check": "Qisqa namoyish uchun Instagram, batafsil tushuntirish uchun YouTube formatini solishtiring. Muallifning o'xshash mavzudagi ishlarini ko'ring.",
+              "why": "Format mahsulotni tushuntirishga xizmat qilishi kerak, faqat obunachilar soniga emas."
+            },
+            {
+              "criterion": "UGC va nashr",
+              "check": "Muallif uslubidagi UGC videoni tayyorlash, uning sahifasida chiqarish va brend reklamasi uchun ishlatishni alohida belgilang.",
+              "why": "Video faylini olish uni istalgan joyda ishlatish huquqini anglatmaydi."
+            },
+            {
+              "criterion": "Auditoriya va o'lchov",
+              "check": "Muallifdan mavjud auditoriya geografiyasi va tegishli nashrlar statistikasini so'rang. Ma'lumot sanasi va manbasini yozib qo'ying.",
+              "why": "Taxminiy ko'rishlar shahar aholisiga yoki takrorlanmaydigan qamrovga teng emas."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Vazifa va saralash",
+              "deliverable": "Maqsad, auditoriya, muallif nomzodlari va har bir nomzodni tekshirish uchun savollar.",
+              "approval": "Siz ustuvor maqsadni, geografiyani va saralash mezonlarini tasdiqlaysiz."
+            },
+            {
+              "stage": "Ssenariy va shartlar",
+              "deliverable": "Kadrlar rejasi, aytiladigan fikrlar, topshiriladigan fayllar hamda nashr va foydalanish shartlari ro'yxati.",
+              "approval": "Tasvirga olishdan oldin faktlar, muddatlar, tuzatishlar tartibi va huquqlar kelishiladi."
+            },
+            {
+              "stage": "Ta'lim mazmunini tekshirish",
+              "deliverable": "O'qituvchi savollari, dars namoyishi va kelishilgan til hamda subtitr matni.",
+              "approval": "Siz dastur tavsifi va natija haqida aytish mumkin bo'lgan fikrlarni tasdiqlaysiz."
+            },
+            {
+              "stage": "Ishlab chiqarish va nashr",
+              "deliverable": "Kelishilgan video, matn, muqova va havola; nashr buyurtma qilingan bo'lsa, uning tasdig'i.",
+              "approval": "Siz yakuniy materialni tekshirasiz. Muallif sahifasida chiqarish alohida tasdiqlanadi."
+            },
+            {
+              "stage": "Hisobot va keyingi qaror",
+              "deliverable": "Kelishilgan davr bo'yicha mavjud ko'rishlar, havola o'tishlari, murojaatlar va ma'lumotdagi cheklovlar.",
+              "approval": "Taxmin va haqiqiy ko'rsatkichlar ajratiladi; keyingi sinov uchun bitta o'zgarish tanlanadi."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Nukus kampaniyasida bir nechta tilda video kerakmi?",
+              "a": "Bu auditoriya va xizmatning qo'llab-quvvatlash tiliga bog'liq. Avval mijoz qaysi tilda ma'lumot olishi va savol bera olishini aniqlang. Zarur bo'lsa, alohida nutq versiyasi yoki subtitr rejalashtiriladi. Har bir versiyaning mazmunini tilni biladigan mas'ul kishi tekshiradi."
+            },
+            {
+              "q": "Sinov darsini haqiqiy o'quvchi hikoyasi sifatida berish mumkinmi?",
+              "a": "Tayyorlangan namoyish darsi bilan haqiqiy tajriba farqlanishi kerak. Muallif dasturda qatnashmagan bo'lsa, uni bitiruvchi sifatida gapirtirmang. Kadrga tushadigan odamlar va foydalanish shartlarini oldindan kelishing. Natija haqidagi da'volar o'rniga dastur, qatnashish shartlari va tekshiriladigan mazmunni ko'rsating."
+            },
+            {
+              "q": "Videoni keyin brend reklamasida ishlatish mumkinmi?",
+              "a": "Bu alohida kelishuvga bog'liq. Qaysi kanalda, qaysi hududda, qancha muddat va qanday tahrir bilan ishlatishni oldindan belgilang. Muallif tasviri, ovozi, musiqa va boshqa materiallarga tegishli shartlarni ham tekshiring. Pulli reklamada qayta foydalanish ishlab chiqarish narxiga o'z-o'zidan kirmaydi."
+            },
+            {
+              "q": "Mualliflarni faqat ko'rish narxi bo'yicha tanlash kerakmi?",
+              "a": "Yo'q. Rejalashtirgichdan siz kiritgan xarajat va taxminiy ko'rishlarni solishtirish uchun foydalaning. CPM mingta ko'rishga to'g'ri keladigan xarajatni ko'rsatadi. U sotuv sifatini yoki noyob auditoriyani o'lchamaydi. Hisobotda video tayyorlash xarajati, nashr xarajati va haqiqiy natijani alohida ko'rsating."
+            }
+          ],
+          "briefPrompts": [
+            "Nukusdagi dars manzili yoki masofaviy formatni yozing.",
+            "Nutq, subtitr va murojaatlarga javob tili kerakligini belgilang.",
+            "Dastur tarkibi va qatnashish shartlarini yuboring.",
+            "O'qituvchiga beriladigan asosiy savollarni sanang.",
+            "Namoyish darsi bilan haqiqiy tajriba chegarasini yozing.",
+            "Murojaat va darsga haqiqiy yozilishni alohida hisoblang."
+          ]
+        },
+        "ru": {
+          "title": "Инфлюенс-маркетинг в Нукусе: блогеры и UGC | Muna Media",
+          "description": "План работы с блогерами для Нукуса: пример образовательного проекта, UGC, Instagram и YouTube. Выбор языка, проверка авторов и оценка обращений.",
+          "h1": "Инфлюенс-маркетинг в Нукусе",
+          "intro": "Для образовательной услуги важна не только подача автора, но и его умение задавать вопросы. Для Нукуса с Muna Media можно спланировать подбор блогеров, UGC и интеграцию в Instagram или YouTube. Сначала определите содержание, язык и целевое действие, затем проверяйте, как кандидат объясняет тему. Доступность авторов и условия работ уточняют по запросу.",
+          "localContext": {
+            "heading": "Разделите Нукус и Республику Каракалпакстан",
+            "text": "Кампания для города Нукуса и предложение для всей Республики Каракалпакстан требуют разного задания. Отдельно укажите адрес очной услуги и возможность дистанционного участия. Не выводите язык автора или аудитории из географии. Язык речи, субтитров и ответов на обращения выбирают по потребностям ваших клиентов, а не по названию города."
+          },
+          "scenario": {
+            "heading": "Пример плана: объяснить устройство занятия",
+            "text": "В предлагаемом примере планирования учебный проект в Нукусе знакомит с вводным занятием. Автор спрашивает преподавателя, кому подходит программа, что в неё входит и как подготовиться. Для Instagram планируют короткие вопросы и ответы, для YouTube возможен подробный разговор о структуре урока. Подготовленную демонстрацию не выдают за реальный результат ученика. Язык и субтитры согласуют отдельно; объяснение курса не превращают в гарантию знаний, трудоустройства или дохода.",
+            "questions": [
+              "Занятие проходит очно в Нукусе или доступно дистанционное участие?",
+              "Какие языки нужны для речи и субтитров и кто их проверит?",
+              "Автор показывает устройство урока или рассказывает о собственном реальном опыте?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Вопросы и объяснение темы",
+              "check": "Посмотрите, как автор раскрывает сложные темы в беседах. Заранее запросите вопросы преподавателю.",
+              "why": "Понятный разговор объясняет программу и условия участия лучше общей похвалы."
+            },
+            {
+              "criterion": "Язык и качество субтитров",
+              "check": "Согласуйте образец речи на нужном языке, проверку субтитров и ответственного за перевод.",
+              "why": "Выбор языка по одному названию города не учитывает потребности зрителя."
+            },
+            {
+              "criterion": "Instagram или YouTube",
+              "check": "Сопоставьте короткую демонстрацию в Instagram с подробным объяснением на YouTube. Посмотрите работы автора на похожую тему.",
+              "why": "Формат должен помогать понять продукт, а не просто соответствовать числу подписчиков."
+            },
+            {
+              "criterion": "UGC и публикация",
+              "check": "Разделите создание UGC, то есть видео в авторской манере, публикацию у автора и использование в рекламе бренда.",
+              "why": "Передача видеофайла сама по себе не даёт права использовать его где угодно."
+            },
+            {
+              "criterion": "Аудитория и измерение",
+              "check": "Запросите доступную географию аудитории и статистику подходящих публикаций. Зафиксируйте источник и дату данных.",
+              "why": "Прогноз просмотров не равен населению города или охвату без повторов."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Задача и отбор",
+              "deliverable": "Цель, аудитория, кандидаты и вопросы для проверки каждого автора.",
+              "approval": "Вы подтверждаете приоритетную цель, географию и критерии отбора."
+            },
+            {
+              "stage": "Сценарий и условия",
+              "deliverable": "План кадров, тезисы, список передаваемых файлов, условия публикации и использования.",
+              "approval": "До съёмки согласуются факты, сроки, порядок правок и права."
+            },
+            {
+              "stage": "Проверка учебного содержания",
+              "deliverable": "Вопросы преподавателю, демонстрация занятия и текст согласованных языковых версий.",
+              "approval": "Вы подтверждаете описание программы и допустимые формулировки о результатах."
+            },
+            {
+              "stage": "Производство и публикация",
+              "deliverable": "Согласованное видео, текст, обложка и ссылка; подтверждение публикации, если она заказана.",
+              "approval": "Вы проверяете финальный материал. Выход на странице автора подтверждается отдельно."
+            },
+            {
+              "stage": "Отчёт и следующее решение",
+              "deliverable": "Доступные просмотры, переходы, обращения и ограничения данных за согласованный период.",
+              "approval": "Прогноз отделяют от факта; для следующего теста выбирают одно изменение."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Нужны ли для кампании в Нукусе видео на нескольких языках?",
+              "a": "Это зависит от аудитории и языка поддержки услуги. Сначала выясните, на каком языке клиент получает информацию и может задать вопрос. При необходимости запланируйте отдельную озвучку или субтитры. Содержание каждой версии проверяет ответственный человек, который владеет соответствующим языком."
+            },
+            {
+              "q": "Можно ли показать пробный урок как историю настоящего ученика?",
+              "a": "Подготовленную демонстрацию нужно отличать от реального опыта. Если автор не проходил программу, не представляйте его выпускником. Заранее согласуйте участие людей в кадре и условия использования материалов. Вместо неподтверждённых результатов покажите программу, требования к участию и проверяемое содержание занятий."
+            },
+            {
+              "q": "Можно ли потом использовать видео в рекламе бренда?",
+              "a": "Это предмет отдельного согласования. Заранее определите каналы, территорию, срок и допустимые изменения. Проверьте условия использования изображения и голоса автора, музыки и других материалов. Повторное использование в платной рекламе не входит в производство автоматически."
+            },
+            {
+              "q": "Стоит ли выбирать автора только по стоимости просмотров?",
+              "a": "Нет. Планировщик сравнивает введённые вами расходы и прогноз просмотров. CPM показывает стоимость тысячи просмотров, но не качество продаж и не уникальную аудиторию. В отчёте разделяйте стоимость производства, стоимость публикации и фактический результат. Прогноз нужен для сравнения вариантов, а не для обещания результата."
+            }
+          ],
+          "briefPrompts": [
+            "Укажите адрес занятия в Нукусе или дистанционный формат.",
+            "Определите языки речи, субтитров и ответов на обращения.",
+            "Передайте состав программы и условия участия.",
+            "Перечислите ключевые вопросы преподавателю.",
+            "Разделите демонстрацию урока и реальный опыт автора.",
+            "Опишите отдельный учёт обращений и подтверждённых записей на занятие."
+          ]
+        }
+      }
+    },
+    {
+      "cityId": "fargona",
+      "locales": {
+        "uz": {
+          "title": "Farg'onada influencer marketing va blogerlar | Muna Media",
+          "description": "Farg'ona uchun UGC, Instagram va YouTube kampaniyasini rejalang. Taomga oldindan buyurtma misoli, muallif tanlash, tasvirga olish va murojaat hisobini kelishish.",
+          "h1": "Farg'onada influencer marketing",
+          "intro": "Video qiziqish uyg'otishi bilan birga buyurtma berish yo'lini ham tushuntirsin. Farg'ona uchun Muna Media bilan bloger tanlash, UGC ishlab chiqarish va Instagram yoki YouTube integratsiyasini rejalashtirish mumkin. Formatni taklif, xizmat hududi va mijozning keyingi harakatiga qarab tanlang. Mualliflar, nashr sanalari va hamkorlik shartlari alohida tekshiriladi.",
+          "localContext": {
+            "heading": "Farg'ona shahri boshqa shaharlar o'rnini bosmaydi",
+            "text": "Farg'ona, Qo'qon va Marg'ilon katalogda alohida shaharlardir. Farg'ona shahri uchun olib ketish manzili yoki yetkazish hududini belgilash butun Farg'ona viloyatini qamrab olish degani emas. Buyurtma qayerda bajarilishini aniq yozing. Muallifning yaqin joyda suratga olishi ham uning auditoriyasi shu xizmat hududida ekanini tasdiqlamaydi."
+          },
+          "scenario": {
+            "heading": "Reja misoli: taomni oldindan buyurtma qilib olib ketish",
+            "text": "Taklif etilayotgan reja misolida Farg'onadagi ovqatlanish joyi oldindan buyurtma qilib olib ketish xizmatini tushuntirmoqchi. Muallif taom tanlash, tarkibni aniqlash, buyurtmani tasdiqlash va olib ketish jarayonini ko'rsatadi. Instagramda qisqa yo'l-yo'riq, YouTubeda menyu va tayyorlash haqidagi suhbat ko'rib chiqiladi. Suratga olish uchun ajratilgan taom va vaqt kelishiladi. Kadrdagi xizmat tezligini har bir buyurtma uchun qat'iy va'da qilib bermang.",
+            "questions": [
+              "Qaysi taomlar oldindan buyurtma uchun mavjud va tarkibni kim tasdiqlaydi?",
+              "Tomoshabin Farg'onadagi qaysi manzildan buyurtmasini olib ketadi?",
+              "Muallif suratga olish uchun tayyorlangan jarayonni qanday tushuntiradi?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Taom va tarkibni tushuntirish",
+              "check": "Muallifning taom ko'rsatish uslubini va tarkib haqidagi savollarini ko'ring. Tasdiqlanmagan sog'liq va'dalarini chiqarib tashlang.",
+              "why": "Ishtaha uyg'otadigan video mahsulot haqida noto'g'ri xulosa bermasligi kerak."
+            },
+            {
+              "criterion": "Olib ketish tartibi",
+              "check": "Buyurtma tasdig'i, manzil va tayyor bo'lganini bilish usuli ssenariyda bormi, tekshiring.",
+              "why": "Tomoshabin keyingi qadamni bilmasa, video faqat tomosha bo'lib qoladi."
+            },
+            {
+              "criterion": "Instagram yoki YouTube",
+              "check": "Qisqa namoyish uchun Instagram, batafsil tushuntirish uchun YouTube formatini solishtiring. Muallifning o'xshash mavzudagi ishlarini ko'ring.",
+              "why": "Format mahsulotni tushuntirishga xizmat qilishi kerak, faqat obunachilar soniga emas."
+            },
+            {
+              "criterion": "UGC va nashr",
+              "check": "Muallif uslubidagi UGC videoni tayyorlash, uning sahifasida chiqarish va brend reklamasi uchun ishlatishni alohida belgilang.",
+              "why": "Video faylini olish uni istalgan joyda ishlatish huquqini anglatmaydi."
+            },
+            {
+              "criterion": "Auditoriya va o'lchov",
+              "check": "Muallifdan mavjud auditoriya geografiyasi va tegishli nashrlar statistikasini so'rang. Ma'lumot sanasi va manbasini yozib qo'ying.",
+              "why": "Taxminiy ko'rishlar shahar aholisiga yoki takrorlanmaydigan qamrovga teng emas."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Vazifa va saralash",
+              "deliverable": "Maqsad, auditoriya, muallif nomzodlari va har bir nomzodni tekshirish uchun savollar.",
+              "approval": "Siz ustuvor maqsadni, geografiyani va saralash mezonlarini tasdiqlaysiz."
+            },
+            {
+              "stage": "Ssenariy va shartlar",
+              "deliverable": "Kadrlar rejasi, aytiladigan fikrlar, topshiriladigan fayllar hamda nashr va foydalanish shartlari ro'yxati.",
+              "approval": "Tasvirga olishdan oldin faktlar, muddatlar, tuzatishlar tartibi va huquqlar kelishiladi."
+            },
+            {
+              "stage": "Menyu va jarayonni tayyorlash",
+              "deliverable": "Tasdiqlangan taomlar ro'yxati, tarkib izohi va olib ketish yo'lining kadrlar rejasi.",
+              "approval": "Siz suratga olish vaqti, manzil va buyurtma haqidagi barcha gaplarni tekshirasiz."
+            },
+            {
+              "stage": "Ishlab chiqarish va nashr",
+              "deliverable": "Kelishilgan video, matn, muqova va havola; nashr buyurtma qilingan bo'lsa, uning tasdig'i.",
+              "approval": "Siz yakuniy materialni tekshirasiz. Muallif sahifasida chiqarish alohida tasdiqlanadi."
+            },
+            {
+              "stage": "Hisobot va keyingi qaror",
+              "deliverable": "Kelishilgan davr bo'yicha mavjud ko'rishlar, havola o'tishlari, murojaatlar va ma'lumotdagi cheklovlar.",
+              "approval": "Taxmin va haqiqiy ko'rsatkichlar ajratiladi; keyingi sinov uchun bitta o'zgarish tanlanadi."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Bloger videoda taomni albatta maqtashi kerakmi?",
+              "a": "Muallifning shaxsiy taassurotini majburan yozib bermang. Mahsulot tarkibi va buyurtma shartlari tekshiriladigan faktlardir, ta'm haqidagi baho esa muallifga tegishli. Oldindan qaysi faktlar aytilishi va qaysi joylarda muallif o'z fikrini bildirishini kelishing. Sahnalashtirilgan lavhani tasodifiy tashrif deb ko'rsatmang."
+            },
+            {
+              "q": "Ko'p murojaat kelsa, buyurtma olishni qanday boshqarish kerak?",
+              "a": "Video chiqishidan oldin so'rovlarga javob beradigan kishini va buyurtmani tasdiqlash tartibini belgilang. Taklif qilinayotgan taom tugasa yoki olib ketish sharti o'zgarsa, yangilanish qayerda berilishini kelishing. Murojaatlar sonini bajarilgan buyurtmalar bilan aralashtirmang; qabul qilinmagan so'rovlarni ham qayd eting."
+            },
+            {
+              "q": "Videoni keyin brend reklamasida ishlatish mumkinmi?",
+              "a": "Bu alohida kelishuvga bog'liq. Qaysi kanalda, qaysi hududda, qancha muddat va qanday tahrir bilan ishlatishni oldindan belgilang. Muallif tasviri, ovozi, musiqa va boshqa materiallarga tegishli shartlarni ham tekshiring. Pulli reklamada qayta foydalanish ishlab chiqarish narxiga o'z-o'zidan kirmaydi."
+            },
+            {
+              "q": "Mualliflarni faqat ko'rish narxi bo'yicha tanlash kerakmi?",
+              "a": "Yo'q. Rejalashtirgichdan siz kiritgan xarajat va taxminiy ko'rishlarni solishtirish uchun foydalaning. CPM mingta ko'rishga to'g'ri keladigan xarajatni ko'rsatadi. U sotuv sifatini yoki noyob auditoriyani o'lchamaydi. Hisobotda video tayyorlash xarajati, nashr xarajati va haqiqiy natijani alohida ko'rsating."
+            }
+          ],
+          "briefPrompts": [
+            "Farg'onadagi olib ketish manzili va xizmat hududini yozing.",
+            "Videoga kiradigan taomlar va tasdiqlangan tarkibni yuboring.",
+            "Buyurtmani tasdiqlaydigan mas'ul kishini belgilang.",
+            "Suratga olish uchun ajratiladigan vaqt va taomni kelishing.",
+            "Taklif o'zgarsa, qayerda yangilanish berilishini yozing.",
+            "Murojaat, qabul qilingan va bajarilgan buyurtmalarni ajrating."
+          ]
+        },
+        "ru": {
+          "title": "Инфлюенс-маркетинг в Фергане: блогеры и UGC | Muna Media",
+          "description": "UGC, Instagram и YouTube для кампании в Фергане. Пример предзаказа еды с самовывозом, критерии выбора блогеров, бриф на съёмку и учёт обращений.",
+          "h1": "Инфлюенс-маркетинг в Фергане",
+          "intro": "Видео должно не только заинтересовать, но и объяснить способ заказа. Для Ферганы с Muna Media можно спланировать подбор блогеров, производство UGC и интеграцию в Instagram или YouTube. Выбирайте формат по предложению, территории обслуживания и следующему действию клиента. Доступность авторов, даты публикаций и условия сотрудничества проверяют отдельно.",
+          "localContext": {
+            "heading": "Фергана не заменяет другие города области",
+            "text": "Фергана, Коканд и Маргилан указаны в каталоге как отдельные города. Адрес самовывоза или зона доставки в Фергане не означают обслуживание всей Ферганской области. Укажите, где именно можно выполнить заказ. Съёмка рядом с заведением также не доказывает, что аудитория автора живёт в зоне его обслуживания."
+          },
+          "scenario": {
+            "heading": "Пример плана: предзаказ еды с самовывозом",
+            "text": "В предлагаемом примере планирования заведение в Фергане объясняет предзаказ с самовывозом. Автор показывает выбор блюда, уточнение состава, подтверждение заказа и получение. Для Instagram рассматривают короткую инструкцию, для YouTube возможен разговор о меню и приготовлении. Еду и время для съёмки согласуют заранее. Скорость обслуживания в подготовленном кадре не превращают в твёрдое обещание для каждого заказа, а демонстрационный процесс не выдают за случайный визит.",
+            "questions": [
+              "Какие блюда доступны для предзаказа и кто подтверждает их состав?",
+              "По какому адресу в Фергане зритель сможет забрать заказ?",
+              "Как автор объяснит, что процесс подготовлен для съёмки?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Показ блюда и состава",
+              "check": "Посмотрите манеру съёмки еды и вопросы автора о составе. Исключите неподтверждённые обещания пользы для здоровья.",
+              "why": "Аппетитное видео не должно создавать ложных выводов о продукте."
+            },
+            {
+              "criterion": "Порядок самовывоза",
+              "check": "Проверьте наличие в сценарии подтверждения заказа, адреса и способа узнать о готовности.",
+              "why": "Если зритель не понимает следующий шаг, интерес может остаться только просмотром."
+            },
+            {
+              "criterion": "Instagram или YouTube",
+              "check": "Сопоставьте короткую демонстрацию в Instagram с подробным объяснением на YouTube. Посмотрите работы автора на похожую тему.",
+              "why": "Формат должен помогать понять продукт, а не просто соответствовать числу подписчиков."
+            },
+            {
+              "criterion": "UGC и публикация",
+              "check": "Разделите создание UGC, то есть видео в авторской манере, публикацию у автора и использование в рекламе бренда.",
+              "why": "Передача видеофайла сама по себе не даёт права использовать его где угодно."
+            },
+            {
+              "criterion": "Аудитория и измерение",
+              "check": "Запросите доступную географию аудитории и статистику подходящих публикаций. Зафиксируйте источник и дату данных.",
+              "why": "Прогноз просмотров не равен населению города или охвату без повторов."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Задача и отбор",
+              "deliverable": "Цель, аудитория, кандидаты и вопросы для проверки каждого автора.",
+              "approval": "Вы подтверждаете приоритетную цель, географию и критерии отбора."
+            },
+            {
+              "stage": "Сценарий и условия",
+              "deliverable": "План кадров, тезисы, список передаваемых файлов, условия публикации и использования.",
+              "approval": "До съёмки согласуются факты, сроки, порядок правок и права."
+            },
+            {
+              "stage": "Подготовка меню и процесса",
+              "deliverable": "Список подтверждённых блюд, пояснение состава и план кадров пути самовывоза.",
+              "approval": "Вы проверяете время съёмки, адрес и все формулировки о заказе."
+            },
+            {
+              "stage": "Производство и публикация",
+              "deliverable": "Согласованное видео, текст, обложка и ссылка; подтверждение публикации, если она заказана.",
+              "approval": "Вы проверяете финальный материал. Выход на странице автора подтверждается отдельно."
+            },
+            {
+              "stage": "Отчёт и следующее решение",
+              "deliverable": "Доступные просмотры, переходы, обращения и ограничения данных за согласованный период.",
+              "approval": "Прогноз отделяют от факта; для следующего теста выбирают одно изменение."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Должен ли блогер обязательно хвалить блюдо?",
+              "a": "Не следует предписывать автору личное впечатление. Состав и условия заказа относятся к проверяемым фактам, оценка вкуса принадлежит автору. Согласуйте, какие сведения нужно сообщить и где автор выражает собственное мнение. Постановочную съёмку не представляйте как спонтанный отзыв обычного посетителя."
+            },
+            {
+              "q": "Как подготовиться к обращениям после публикации?",
+              "a": "До выхода видео назначьте ответственного за ответы и порядок подтверждения заказа. Решите, где появится обновление, если блюдо закончится или изменятся условия самовывоза. Не смешивайте число обращений с выполненными заказами. Запросы, которые заведение не смогло принять, также полезно учитывать при разборе кампании."
+            },
+            {
+              "q": "Можно ли потом использовать видео в рекламе бренда?",
+              "a": "Это предмет отдельного согласования. Заранее определите каналы, территорию, срок и допустимые изменения. Проверьте условия использования изображения и голоса автора, музыки и других материалов. Повторное использование в платной рекламе не входит в производство автоматически."
+            },
+            {
+              "q": "Стоит ли выбирать автора только по стоимости просмотров?",
+              "a": "Нет. Планировщик сравнивает введённые вами расходы и прогноз просмотров. CPM показывает стоимость тысячи просмотров, но не качество продаж и не уникальную аудиторию. В отчёте разделяйте стоимость производства, стоимость публикации и фактический результат. Прогноз нужен для сравнения вариантов, а не для обещания результата."
+            }
+          ],
+          "briefPrompts": [
+            "Укажите адрес самовывоза в Фергане и территорию услуги.",
+            "Передайте список блюд для видео и подтверждённый состав.",
+            "Назначьте ответственного за подтверждение заказов.",
+            "Согласуйте время съёмки и выделяемую для неё еду.",
+            "Опишите, где сообщать об изменении предложения.",
+            "Разделите обращения, принятые и выполненные заказы."
+          ]
+        }
+      }
+    },
+    {
+      "cityId": "qoqon",
+      "locales": {
+        "uz": {
+          "title": "Qo'qonda influencer marketing va UGC | Muna Media",
+          "description": "Qo'qon uchun blogerlar bilan ishlash: buyurtma mebeli bo'yicha reja misoli, UGC, Instagram va YouTube. O'lchov, ssenariy va murojaat sifatini tekshirish.",
+          "h1": "Qo'qonda influencer marketing",
+          "intro": "Buyurtma asosida tayyorlanadigan mahsulotda tayyor natijadan oldingi qarorlarni ham ko'rsatish foydali. Qo'qon uchun Muna Media bilan bloger tanlash, UGC tayyorlash va Instagram yoki YouTube integratsiyasi bo'yicha reja tuzish mumkin. Muallif vazifasi mijozni jarayon bilan tanishtirishmi yoki tayyor mahsulotni ko'rsatishmi, oldindan belgilang. Ijrochi va shartlar alohida tekshiriladi.",
+          "localContext": {
+            "heading": "Qo'qon uchun o'lchov va ishlab chiqarish geografiyasi",
+            "text": "Qo'qon Farg'ona viloyatidagi alohida shahar. Kampaniya brifida Qo'qondagi mijoz manzili, ishlab chiqarish joyi va yetkazish hududini bir-biridan ajrating. Farg'ona yoki Marg'ilondagi xizmat shartlari Qo'qonga ham mos deb taxmin qilmang. Muallifni joyga olib kelish kerakmi yoki ustaxona materialidan foydalanish mumkinmi, alohida kelishing."
+          },
+          "scenario": {
+            "heading": "Reja misoli: buyurtma mebelida o'lchovdan eskizgacha",
+            "text": "Taklif etilayotgan reja misolida Qo'qondagi mebel buyurtmasi uchun muallif o'lchov va eskiz tayyorlash jarayonini tushuntiradi. Instagramda mijoz tayyorlashi kerak bo'lgan ma'lumotlar, YouTubeda esa mutaxassis bilan material va joylashuv tanlovi muhokama qilinadi. Namoyish uchun tayyorlangan xona yoki chizma ishlatilishi mumkin. U haqiqiy mijozning tugallangan loyihasi deb taqdim etilmaydi. Ko'rsatilgan eskiz yakuniy texnik o'lchov va alohida hisob-kitobning o'rnini bosmaydi.",
+            "questions": [
+              "Mijoz murojaatdan oldin xona o'lchovi, surat yoki qaysi ma'lumotni yuborishi kerak?",
+              "Muallif ko'rsatadigan eskiz namoyish uchunmi yoki ruxsat berilgan haqiqiy loyihami?",
+              "Qo'qonda o'lchovga borish, yetkazish va o'rnatish qaysi shartlarda muhokama qilinadi?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Jarayonni ko'rsata olish",
+              "check": "Muallifning bosqichma-bosqich izohlariga qarang. Tayyor mahsulot kadrlari bilan cheklanib qolmasin.",
+              "why": "Buyurtma mebelida xaridor qaysi ma'lumotni avval berishini bilishi kerak."
+            },
+            {
+              "criterion": "O'lchov va material aniqligi",
+              "check": "Chizma, material nomlari va mutaxassis fikri ssenariyga qanday kirishini tekshiring. Mijoz ma'lumotlarini yashiring.",
+              "why": "Ilhomlantiruvchi video noto'g'ri texnik ko'rsatmaga aylanmasin."
+            },
+            {
+              "criterion": "Instagram yoki YouTube",
+              "check": "Qisqa namoyish uchun Instagram, batafsil tushuntirish uchun YouTube formatini solishtiring. Muallifning o'xshash mavzudagi ishlarini ko'ring.",
+              "why": "Format mahsulotni tushuntirishga xizmat qilishi kerak, faqat obunachilar soniga emas."
+            },
+            {
+              "criterion": "UGC va nashr",
+              "check": "Muallif uslubidagi UGC videoni tayyorlash, uning sahifasida chiqarish va brend reklamasi uchun ishlatishni alohida belgilang.",
+              "why": "Video faylini olish uni istalgan joyda ishlatish huquqini anglatmaydi."
+            },
+            {
+              "criterion": "Auditoriya va o'lchov",
+              "check": "Muallifdan mavjud auditoriya geografiyasi va tegishli nashrlar statistikasini so'rang. Ma'lumot sanasi va manbasini yozib qo'ying.",
+              "why": "Taxminiy ko'rishlar shahar aholisiga yoki takrorlanmaydigan qamrovga teng emas."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Vazifa va saralash",
+              "deliverable": "Maqsad, auditoriya, muallif nomzodlari va har bir nomzodni tekshirish uchun savollar.",
+              "approval": "Siz ustuvor maqsadni, geografiyani va saralash mezonlarini tasdiqlaysiz."
+            },
+            {
+              "stage": "Ssenariy va shartlar",
+              "deliverable": "Kadrlar rejasi, aytiladigan fikrlar, topshiriladigan fayllar hamda nashr va foydalanish shartlari ro'yxati.",
+              "approval": "Tasvirga olishdan oldin faktlar, muddatlar, tuzatishlar tartibi va huquqlar kelishiladi."
+            },
+            {
+              "stage": "Namoyish loyihasini tayyorlash",
+              "deliverable": "Shaxsiy ma'lumotsiz chizma, material namunalari va mutaxassisga beriladigan savollar.",
+              "approval": "Siz ko'rsatiladigan bosqichlar va mijozdan so'raladigan ma'lumotni tasdiqlaysiz."
+            },
+            {
+              "stage": "Ishlab chiqarish va nashr",
+              "deliverable": "Kelishilgan video, matn, muqova va havola; nashr buyurtma qilingan bo'lsa, uning tasdig'i.",
+              "approval": "Siz yakuniy materialni tekshirasiz. Muallif sahifasida chiqarish alohida tasdiqlanadi."
+            },
+            {
+              "stage": "Hisobot va keyingi qaror",
+              "deliverable": "Kelishilgan davr bo'yicha mavjud ko'rishlar, havola o'tishlari, murojaatlar va ma'lumotdagi cheklovlar.",
+              "approval": "Taxmin va haqiqiy ko'rsatkichlar ajratiladi; keyingi sinov uchun bitta o'zgarish tanlanadi."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Video ko'rgan mijozga darhol yakuniy narx aytish kerakmi?",
+              "a": "Narxni taxminiy videodagi xonadan chiqarish to'g'ri emas. Murojaatda qanday ma'lumot yig'ilishi va hisob-kitob kim tomonidan tayyorlanishini belgilang. Muallif tayyor narx va'dasi o'rniga keyingi qadamni tushuntirsin. O'lchov, material va xizmat tarkibi aniqlanmaguncha bitta videoni barcha buyurtmaga tenglashtirmang."
+            },
+            {
+              "q": "Ustaxona videosi uchun albatta muallif sahifasida nashr kerakmi?",
+              "a": "Agar vazifa brendga tushuntiruvchi material tayyorlash bo'lsa, faqat ishlab chiqarishni muhokama qilish mumkin. Brend kanalida foydalanish shartlari baribir kelishiladi. Muallif sahifasida nashr esa alohida vazifa bo'lib, uning auditoriyasi va joylashtirish shartlarini tekshirishni talab qiladi."
+            },
+            {
+              "q": "Videoni keyin brend reklamasida ishlatish mumkinmi?",
+              "a": "Bu alohida kelishuvga bog'liq. Qaysi kanalda, qaysi hududda, qancha muddat va qanday tahrir bilan ishlatishni oldindan belgilang. Muallif tasviri, ovozi, musiqa va boshqa materiallarga tegishli shartlarni ham tekshiring. Pulli reklamada qayta foydalanish ishlab chiqarish narxiga o'z-o'zidan kirmaydi."
+            },
+            {
+              "q": "Mualliflarni faqat ko'rish narxi bo'yicha tanlash kerakmi?",
+              "a": "Yo'q. Rejalashtirgichdan siz kiritgan xarajat va taxminiy ko'rishlarni solishtirish uchun foydalaning. CPM mingta ko'rishga to'g'ri keladigan xarajatni ko'rsatadi. U sotuv sifatini yoki noyob auditoriyani o'lchamaydi. Hisobotda video tayyorlash xarajati, nashr xarajati va haqiqiy natijani alohida ko'rsating."
+            }
+          ],
+          "briefPrompts": [
+            "Qo'qondagi o'lchov va yetkazish hududini yozing.",
+            "Mijozdan birinchi murojaatda kerak bo'ladigan ma'lumotni sanang.",
+            "Namoyish uchun chizma yoki mahsulot namunasini tanlang.",
+            "Texnik izohlarni tasdiqlaydigan mutaxassisni belgilang.",
+            "Haqiqiy loyiha ko'rsatilsa, foydalanish shartlarini tekshiring.",
+            "Murojaat va to'liq ma'lumotli buyurtma so'rovini ajrating."
+          ]
+        },
+        "ru": {
+          "title": "Инфлюенс-маркетинг в Коканде: блогеры и UGC | Muna Media",
+          "description": "Кампания с блогерами для Коканда: пример мебели на заказ, UGC, Instagram и YouTube. Проверка сценария, вопросы о замере и оценка качества обращений.",
+          "h1": "Инфлюенс-маркетинг в Коканде",
+          "intro": "Для товара на заказ полезно показать решения, которые предшествуют готовому результату. Для Коканда с Muna Media можно спланировать подбор блогеров, производство UGC и интеграцию в Instagram или YouTube. Заранее определите, должен ли автор познакомить клиента с процессом или показать готовый продукт. Исполнителей и условия сотрудничества проверяют отдельно.",
+          "localContext": {
+            "heading": "География замера и производства для Коканда",
+            "text": "Коканд является отдельным городом Ферганской области. В брифе разделите адрес клиента в Коканде, место производства и территорию доставки. Не предполагайте, что условия услуги в Фергане или Маргилане автоматически действуют и здесь. Отдельно согласуйте, нужен ли выезд автора или можно работать с подготовленными материалами мастерской."
+          },
+          "scenario": {
+            "heading": "Пример плана: от замера до эскиза мебели",
+            "text": "В предлагаемом примере планирования автор объясняет путь заказа мебели для клиента в Коканде: от исходных размеров до эскиза. Instagram-видео показывает, какие сведения нужно подготовить, а разговор на YouTube раскрывает выбор материалов и компоновки со специалистом. Можно использовать демонстрационное помещение или чертёж. Его не выдают за завершённый проект реального клиента. Показанный эскиз не заменяет окончательный технический замер и индивидуальный расчёт заказа.",
+            "questions": [
+              "Какие размеры, фотографии и другие сведения клиент должен передать при обращении?",
+              "Эскиз подготовлен для демонстрации или это реальный проект с согласованным использованием?",
+              "На каких условиях обсуждаются выезд на замер, доставка и монтаж в Коканде?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Показ последовательности работ",
+              "check": "Посмотрите, умеет ли автор объяснять этапы, а не только снимать готовый предмет.",
+              "why": "Покупателю мебели на заказ нужно понять, какие сведения подготовить сначала."
+            },
+            {
+              "criterion": "Точность замера и материалов",
+              "check": "Проверьте, как в сценарий войдут чертёж, названия материалов и объяснение специалиста. Скройте данные клиента.",
+              "why": "Вдохновляющее видео не должно превращаться в неверную техническую инструкцию."
+            },
+            {
+              "criterion": "Instagram или YouTube",
+              "check": "Сопоставьте короткую демонстрацию в Instagram с подробным объяснением на YouTube. Посмотрите работы автора на похожую тему.",
+              "why": "Формат должен помогать понять продукт, а не просто соответствовать числу подписчиков."
+            },
+            {
+              "criterion": "UGC и публикация",
+              "check": "Разделите создание UGC, то есть видео в авторской манере, публикацию у автора и использование в рекламе бренда.",
+              "why": "Передача видеофайла сама по себе не даёт права использовать его где угодно."
+            },
+            {
+              "criterion": "Аудитория и измерение",
+              "check": "Запросите доступную географию аудитории и статистику подходящих публикаций. Зафиксируйте источник и дату данных.",
+              "why": "Прогноз просмотров не равен населению города или охвату без повторов."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Задача и отбор",
+              "deliverable": "Цель, аудитория, кандидаты и вопросы для проверки каждого автора.",
+              "approval": "Вы подтверждаете приоритетную цель, географию и критерии отбора."
+            },
+            {
+              "stage": "Сценарий и условия",
+              "deliverable": "План кадров, тезисы, список передаваемых файлов, условия публикации и использования.",
+              "approval": "До съёмки согласуются факты, сроки, порядок правок и права."
+            },
+            {
+              "stage": "Подготовка демонстрационного проекта",
+              "deliverable": "Чертёж без персональных данных, образцы материалов и вопросы специалисту.",
+              "approval": "Вы подтверждаете показанные этапы и список сведений, которые запрашиваются у клиента."
+            },
+            {
+              "stage": "Производство и публикация",
+              "deliverable": "Согласованное видео, текст, обложка и ссылка; подтверждение публикации, если она заказана.",
+              "approval": "Вы проверяете финальный материал. Выход на странице автора подтверждается отдельно."
+            },
+            {
+              "stage": "Отчёт и следующее решение",
+              "deliverable": "Доступные просмотры, переходы, обращения и ограничения данных за согласованный период.",
+              "approval": "Прогноз отделяют от факта; для следующего теста выбирают одно изменение."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Нужно ли сразу называть итоговую цену каждому зрителю?",
+              "a": "Нельзя выводить цену заказа из комнаты, показанной в демонстрационном видео. Определите, какие сведения собирают при обращении и кто готовит расчёт. Пусть автор объясняет следующий шаг, а не обещает готовую цену. До уточнения замера, материала и состава работ ролик не заменяет индивидуальное предложение."
+            },
+            {
+              "q": "Для видео о мастерской обязательно нужна публикация у автора?",
+              "a": "Если задача состоит в подготовке объясняющего материала для бренда, можно обсудить только производство. Условия использования на каналах бренда всё равно согласуют. Публикация на странице автора является отдельной задачей: для неё проверяют аудиторию и условия размещения, а не только качество съёмки."
+            },
+            {
+              "q": "Можно ли потом использовать видео в рекламе бренда?",
+              "a": "Это предмет отдельного согласования. Заранее определите каналы, территорию, срок и допустимые изменения. Проверьте условия использования изображения и голоса автора, музыки и других материалов. Повторное использование в платной рекламе не входит в производство автоматически."
+            },
+            {
+              "q": "Стоит ли выбирать автора только по стоимости просмотров?",
+              "a": "Нет. Планировщик сравнивает введённые вами расходы и прогноз просмотров. CPM показывает стоимость тысячи просмотров, но не качество продаж и не уникальную аудиторию. В отчёте разделяйте стоимость производства, стоимость публикации и фактический результат. Прогноз нужен для сравнения вариантов, а не для обещания результата."
+            }
+          ],
+          "briefPrompts": [
+            "Опишите территорию замера и доставки в Коканде.",
+            "Перечислите сведения для первого обращения клиента.",
+            "Выберите демонстрационный чертёж или образец изделия.",
+            "Назначьте специалиста для проверки технических пояснений.",
+            "Проверьте условия использования реального проекта, если он попадёт в кадр.",
+            "Разделите обычное обращение и запрос с полными исходными данными."
+          ]
+        }
+      }
+    },
+    {
+      "cityId": "qarshi",
+      "locales": {
+        "uz": {
+          "title": "Qarshida influencer marketing va blogerlar | Muna Media",
+          "description": "Qarshi uchun bloger kampaniyasi: avtoservis jarayoni bo'yicha reja misoli, UGC, Instagram va YouTube. Muallif tanlash, suratga olish va yozilish hisobi.",
+          "h1": "Qarshida influencer marketing",
+          "intro": "Xizmatni tanlashda mijozga ish qanday qabul qilinishi va natija qanday tushuntirilishi ham muhim. Qarshi uchun Muna Media bilan bloger tanlash, UGC va Instagram yoki YouTube integratsiyasi rejasini muhokama qilish mumkin. Videoda jarayonni ko'rsatish bilan mutaxassis xulosasini bir-biridan ajrating. Mualliflar, tasvirga olish sharoiti va nashr shartlari oldindan tekshiriladi.",
+          "localContext": {
+            "heading": "Qarshi shahri uchun xizmatga yozilish",
+            "text": "Qarshi shahri va Qashqadaryo viloyati bo'yicha murojaatlarni bitta manzil bilan cheklamang. Servisga mijoz keladimi yoki ko'chma xizmat bormi, brifda yozing. Suratga olish manzili, qabul manzili va xizmat hududi bir xil bo'lmasligi mumkin. Muallif auditoriyasini shu taklifga mos tekshiring, butun viloyatga xizmat bor deb taxmin qilmang."
+          },
+          "scenario": {
+            "heading": "Reja misoli: avtoservisda qabul jarayoni",
+            "text": "Taklif etilayotgan reja misolida Qarshidagi avtoservis avtomobilni qabul qilish va tekshiruv natijasini tushuntirish jarayonini ko'rsatmoqchi. Muallif ustaga qanday ma'lumot kerakligini, ish hajmi qachon kelishilishini va mijozga qanday izoh berilishini so'raydi. Instagram qisqa tanishtirishga, YouTube suhbatga mos bo'lishi mumkin. Muallif texnik tashxis qo'ymaydi. Davlat raqami, hujjat va boshqa mijozlarning ma'lumotlari kadrga kirishi oldindan cheklanadi.",
+            "questions": [
+              "Videoda qabul, tekshiruvni tushuntirish yoki bajarilgan ishning qaysi qismi ko'rsatiladi?",
+              "Texnik fikrlarni kim tasdiqlaydi va qaysi amallar suratga olinmaydi?",
+              "Qarshidagi servisga yozilish tasdiqmi yoki faqat dastlabki so'rovmi?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Muallif va mutaxassis roli",
+              "check": "Muallif savol beradigan, mutaxassis esa texnik xulosani aytadigan ssenariyni ko'rib chiqing.",
+              "why": "Reklama videosi muallifning malakasiz tashxisi sifatida ko'rinmasin."
+            },
+            {
+              "criterion": "Mijoz ma'lumotlari",
+              "check": "Avtomobil raqami, hujjatlar va ustaxonadagi boshqa buyurtmalarni ko'rsatmaslik rejasini so'rang.",
+              "why": "Asosiy xizmatni tushuntirish uchun begona mijoz ma'lumotini ochish shart emas."
+            },
+            {
+              "criterion": "Instagram yoki YouTube",
+              "check": "Qisqa namoyish uchun Instagram, batafsil tushuntirish uchun YouTube formatini solishtiring. Muallifning o'xshash mavzudagi ishlarini ko'ring.",
+              "why": "Format mahsulotni tushuntirishga xizmat qilishi kerak, faqat obunachilar soniga emas."
+            },
+            {
+              "criterion": "UGC va nashr",
+              "check": "Muallif uslubidagi UGC videoni tayyorlash, uning sahifasida chiqarish va brend reklamasi uchun ishlatishni alohida belgilang.",
+              "why": "Video faylini olish uni istalgan joyda ishlatish huquqini anglatmaydi."
+            },
+            {
+              "criterion": "Auditoriya va o'lchov",
+              "check": "Muallifdan mavjud auditoriya geografiyasi va tegishli nashrlar statistikasini so'rang. Ma'lumot sanasi va manbasini yozib qo'ying.",
+              "why": "Taxminiy ko'rishlar shahar aholisiga yoki takrorlanmaydigan qamrovga teng emas."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Vazifa va saralash",
+              "deliverable": "Maqsad, auditoriya, muallif nomzodlari va har bir nomzodni tekshirish uchun savollar.",
+              "approval": "Siz ustuvor maqsadni, geografiyani va saralash mezonlarini tasdiqlaysiz."
+            },
+            {
+              "stage": "Ssenariy va shartlar",
+              "deliverable": "Kadrlar rejasi, aytiladigan fikrlar, topshiriladigan fayllar hamda nashr va foydalanish shartlari ro'yxati.",
+              "approval": "Tasvirga olishdan oldin faktlar, muddatlar, tuzatishlar tartibi va huquqlar kelishiladi."
+            },
+            {
+              "stage": "Servisdagi kadrlarni kelishish",
+              "deliverable": "Namoyish avtomobili, mutaxassis savollari va shaxsiy ma'lumotlardan tozalangan kadrlar rejasi.",
+              "approval": "Siz jarayon tavsifi, qabul shartlari va texnik gaplarni mutaxassis bilan tekshirasiz."
+            },
+            {
+              "stage": "Ishlab chiqarish va nashr",
+              "deliverable": "Kelishilgan video, matn, muqova va havola; nashr buyurtma qilingan bo'lsa, uning tasdig'i.",
+              "approval": "Siz yakuniy materialni tekshirasiz. Muallif sahifasida chiqarish alohida tasdiqlanadi."
+            },
+            {
+              "stage": "Hisobot va keyingi qaror",
+              "deliverable": "Kelishilgan davr bo'yicha mavjud ko'rishlar, havola o'tishlari, murojaatlar va ma'lumotdagi cheklovlar.",
+              "approval": "Taxmin va haqiqiy ko'rsatkichlar ajratiladi; keyingi sinov uchun bitta o'zgarish tanlanadi."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Bloger ta'mirdan keyin avtomobilni sinab ko'rishi kerakmi?",
+              "a": "Bu har bir topshiriqning majburiy qismi emas. Xizmatni qabul va tushuntirish jarayoni orqali ham ko'rsatish mumkin. Sinov rejalashtirilsa, joy, mas'ullar va suratga olish shartlari alohida kelishiladi. Muallifning taassurotini texnik holat yoki xavfsizlik haqida mutaxassis xulosasi sifatida bermang."
+            },
+            {
+              "q": "Yozilish so'rovi kampaniyaning yakuniy natijasimi?",
+              "a": "Avval maqsadni aniqlang. Murojaat yig'ish uchun yozilish so'rovi kuzatilishi mumkin, lekin u bajarilgan servis ishiga teng emas. Qabul tasdig'i, kelmagan mijoz va yakunlangan ishni ajrating. Shaxsiy ma'lumotlarni ommaga chiqarmasdan, hisobot uchun kerakli umumlashtirilgan hisobni kelishing."
+            },
+            {
+              "q": "Videoni keyin brend reklamasida ishlatish mumkinmi?",
+              "a": "Bu alohida kelishuvga bog'liq. Qaysi kanalda, qaysi hududda, qancha muddat va qanday tahrir bilan ishlatishni oldindan belgilang. Muallif tasviri, ovozi, musiqa va boshqa materiallarga tegishli shartlarni ham tekshiring. Pulli reklamada qayta foydalanish ishlab chiqarish narxiga o'z-o'zidan kirmaydi."
+            },
+            {
+              "q": "Mualliflarni faqat ko'rish narxi bo'yicha tanlash kerakmi?",
+              "a": "Yo'q. Rejalashtirgichdan siz kiritgan xarajat va taxminiy ko'rishlarni solishtirish uchun foydalaning. CPM mingta ko'rishga to'g'ri keladigan xarajatni ko'rsatadi. U sotuv sifatini yoki noyob auditoriyani o'lchamaydi. Hisobotda video tayyorlash xarajati, nashr xarajati va haqiqiy natijani alohida ko'rsating."
+            }
+          ],
+          "briefPrompts": [
+            "Qarshidagi qabul manzili va xizmat turini yozing.",
+            "Videoda ko'rsatiladigan qabul bosqichlarini tanlang.",
+            "Texnik gaplarni tasdiqlaydigan ustani belgilang.",
+            "Ko'rsatilmaydigan raqam, hujjat va mijozlarni sanang.",
+            "So'rov va tasdiqlangan yozilish o'rtasidagi farqni tushuntiring.",
+            "Qabul tasdig'i va bajarilgan ish hisobini alohida kelishing."
+          ]
+        },
+        "ru": {
+          "title": "Инфлюенс-маркетинг в Карши: блогеры и UGC | Muna Media",
+          "description": "План работы с блогерами для Карши: пример приёмки в автосервисе, UGC, Instagram и YouTube. Отбор авторов, съёмочный бриф и учёт записей.",
+          "h1": "Инфлюенс-маркетинг в Карши",
+          "intro": "При выборе услуги клиенту важно понимать, как принимают заказ и объясняют результат. Для Карши с Muna Media можно обсудить подбор блогеров, UGC и интеграцию в Instagram или YouTube. Разделяйте показ процесса и заключение специалиста. Доступность авторов, условия съёмки и публикации проверяют до подготовки материалов.",
+          "localContext": {
+            "heading": "Запись на услугу в городе Карши",
+            "text": "Разделите обращения из города Карши и Кашкадарьинской области. Укажите, приезжает ли клиент в сервис или предусмотрено выездное обслуживание. Адрес съёмки, адрес приёма и территория услуги могут различаться. Проверяйте аудиторию автора относительно конкретного предложения, не подразумевая обслуживание всей области без подтверждения заказчика."
+          },
+          "scenario": {
+            "heading": "Пример плана: приём автомобиля в сервис",
+            "text": "В предлагаемом примере планирования автосервис в Карши показывает приём автомобиля и объяснение результатов проверки. Автор спрашивает мастера, какие сведения нужны, когда согласуют объём работ и что сообщают клиенту. Instagram подходит для короткого знакомства, YouTube можно рассмотреть для разговора со специалистом. Автор не ставит технический диагноз. До съёмки ограничивают показ номерных знаков, документов и информации о других заказах в мастерской.",
+            "questions": [
+              "Какую часть показываем: приём, объяснение проверки или выполненные работы?",
+              "Кто подтверждает технические утверждения и какие действия не будут снимать?",
+              "Запись в сервис в Карши означает подтверждённый приём или предварительный запрос?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Роли автора и специалиста",
+              "check": "Рассмотрите сценарий, где автор задаёт вопросы, а технические выводы сообщает мастер.",
+              "why": "Рекламное видео не должно выглядеть как непрофессиональная диагностика самим блогером."
+            },
+            {
+              "criterion": "Данные клиентов",
+              "check": "Запросите план исключения номеров машин, документов и сведений о других заказах в мастерской.",
+              "why": "Для объяснения услуги не требуется раскрывать информацию о посторонних клиентах."
+            },
+            {
+              "criterion": "Instagram или YouTube",
+              "check": "Сопоставьте короткую демонстрацию в Instagram с подробным объяснением на YouTube. Посмотрите работы автора на похожую тему.",
+              "why": "Формат должен помогать понять продукт, а не просто соответствовать числу подписчиков."
+            },
+            {
+              "criterion": "UGC и публикация",
+              "check": "Разделите создание UGC, то есть видео в авторской манере, публикацию у автора и использование в рекламе бренда.",
+              "why": "Передача видеофайла сама по себе не даёт права использовать его где угодно."
+            },
+            {
+              "criterion": "Аудитория и измерение",
+              "check": "Запросите доступную географию аудитории и статистику подходящих публикаций. Зафиксируйте источник и дату данных.",
+              "why": "Прогноз просмотров не равен населению города или охвату без повторов."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Задача и отбор",
+              "deliverable": "Цель, аудитория, кандидаты и вопросы для проверки каждого автора.",
+              "approval": "Вы подтверждаете приоритетную цель, географию и критерии отбора."
+            },
+            {
+              "stage": "Сценарий и условия",
+              "deliverable": "План кадров, тезисы, список передаваемых файлов, условия публикации и использования.",
+              "approval": "До съёмки согласуются факты, сроки, порядок правок и права."
+            },
+            {
+              "stage": "Согласование съёмки в сервисе",
+              "deliverable": "Автомобиль для демонстрации, вопросы мастеру и план кадров без персональных данных.",
+              "approval": "Вы проверяете описание процесса, условия приёма и технические слова со специалистом."
+            },
+            {
+              "stage": "Производство и публикация",
+              "deliverable": "Согласованное видео, текст, обложка и ссылка; подтверждение публикации, если она заказана.",
+              "approval": "Вы проверяете финальный материал. Выход на странице автора подтверждается отдельно."
+            },
+            {
+              "stage": "Отчёт и следующее решение",
+              "deliverable": "Доступные просмотры, переходы, обращения и ограничения данных за согласованный период.",
+              "approval": "Прогноз отделяют от факта; для следующего теста выбирают одно изменение."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Обязательно ли блогеру испытывать автомобиль после ремонта?",
+              "a": "Нет, это не обязательная часть каждого задания. Услугу можно объяснить через приём и консультацию. Если испытание планируется, отдельно согласуйте место, ответственных и условия съёмки. Впечатление автора не представляют как экспертное заключение о техническом состоянии или безопасности автомобиля."
+            },
+            {
+              "q": "Запрос на запись считается итоговым результатом кампании?",
+              "a": "Сначала определите цель. Для сбора обращений можно отслеживать запросы на запись, но они не равны выполненным работам. Разделяйте подтверждённый приём, неявку и завершённый заказ. Для отчёта согласуйте необходимый обобщённый учёт, не раскрывая публике персональные данные клиентов или подробности их ремонта."
+            },
+            {
+              "q": "Можно ли потом использовать видео в рекламе бренда?",
+              "a": "Это предмет отдельного согласования. Заранее определите каналы, территорию, срок и допустимые изменения. Проверьте условия использования изображения и голоса автора, музыки и других материалов. Повторное использование в платной рекламе не входит в производство автоматически."
+            },
+            {
+              "q": "Стоит ли выбирать автора только по стоимости просмотров?",
+              "a": "Нет. Планировщик сравнивает введённые вами расходы и прогноз просмотров. CPM показывает стоимость тысячи просмотров, но не качество продаж и не уникальную аудиторию. В отчёте разделяйте стоимость производства, стоимость публикации и фактический результат. Прогноз нужен для сравнения вариантов, а не для обещания результата."
+            }
+          ],
+          "briefPrompts": [
+            "Укажите адрес приёма в Карши и вид услуги.",
+            "Выберите этапы приёмки для видео.",
+            "Назначьте мастера для проверки технических утверждений.",
+            "Перечислите номера, документы и клиентов, которых нельзя показывать.",
+            "Объясните разницу между запросом и подтверждённой записью.",
+            "Согласуйте отдельный учёт подтверждений и выполненных работ."
+          ]
+        }
+      }
+    },
+    {
+      "cityId": "buxoro",
+      "locales": {
+        "uz": {
+          "title": "Buxoroda influencer marketing va UGC | Muna Media",
+          "description": "Buxoro uchun blogerlar kampaniyasini rejalang: sovg'a to'plamini ochish misoli, UGC, Instagram va YouTube. Tarkib, nashr huquqlari va buyurtma hisobi.",
+          "h1": "Buxoroda influencer marketing",
+          "intro": "Sovg'a yoki to'plam reklamasida chiroyli qutidan tashqari uning tarkibi va buyurtma shartlari ham ko'rinsin. Buxoro uchun Muna Media bilan bloger tanlash, UGC tayyorlash hamda Instagram yoki YouTube integratsiyasi tarkibini muhokama qilishingiz mumkin. Avval mahsulot, keyin muallif va format tanlanadi. Nomzodlar va hamkorlik shartlari so'rov asosida tekshiriladi.",
+          "localContext": {
+            "heading": "Buxorodagi mahsulot va yetkazish manzili",
+            "text": "Buxoro shahrida tayyorlangan yoki suratga olingan to'plam butun Buxoro viloyatiga bir xil shartda yetkaziladi degani emas. Brifda yig'ish joyi, olib ketish va yetkazish hududini ajrating. Shahar nomining o'zi mahsulotning kelib chiqishi yoki mahalliy tayyorlanganini isbotlamaydi. Bunday tavsiflar uchun sotuvchi tasdiqlagan ma'lumot kerak."
+          },
+          "scenario": {
+            "heading": "Reja misoli: sovg'a to'plamini ochib ko'rsatish",
+            "text": "Taklif etilayotgan reja misolida Buxorodagi sotuvchi sovg'a to'plamini tanlashga yordam beradigan video tayyorlaydi. Muallif qutini ochadi, har bir buyumni va shaxsiylashtirish imkonini ko'rsatadi. Instagramda qisqa ochish videosi, YouTubeda esa variantlar va buyurtma tartibi bo'yicha izoh rejalashtirilishi mumkin. Kadr uchun tayyorlangan maxsus to'plamni standart buyurtma deb ko'rsatmang. Qutidagi buyum almashtirilsa, nashr matni va buyurtma sahifasini moslashtirish tartibi kelishiladi.",
+            "questions": [
+              "Ko'rsatiladigan quti standart to'plammi yoki alohida tayyorlangan namunami?",
+              "Ism yoki tabrik qo'shish imkonini kim va qaysi shartlarda tasdiqlaydi?",
+              "Buxoro shahri tashqarisiga yetkazishda qadoq va tarkib bo'yicha nima o'zgaradi?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Tarkibni to'liq ko'rsatish",
+              "check": "Muallif buyumlarni ochib, o'lchami va komplektdagi o'rnini aniq ko'rsata oladimi, tekshiring.",
+              "why": "Faqat qutining tashqi ko'rinishi mijoz nimaga buyurtma berishini tushuntirmaydi."
+            },
+            {
+              "criterion": "Maxsus va standart variant",
+              "check": "Ssenariyda qo'shimcha bezak va shaxsiylashtirish asosiy to'plamdan ajratilganini ko'ring.",
+              "why": "Namoyish uchun qo'shilgan buyum odatiy buyurtmaga kiradi degan taassurot tug'ilmasin."
+            },
+            {
+              "criterion": "Instagram yoki YouTube",
+              "check": "Qisqa namoyish uchun Instagram, batafsil tushuntirish uchun YouTube formatini solishtiring. Muallifning o'xshash mavzudagi ishlarini ko'ring.",
+              "why": "Format mahsulotni tushuntirishga xizmat qilishi kerak, faqat obunachilar soniga emas."
+            },
+            {
+              "criterion": "UGC va nashr",
+              "check": "Muallif uslubidagi UGC videoni tayyorlash, uning sahifasida chiqarish va brend reklamasi uchun ishlatishni alohida belgilang.",
+              "why": "Video faylini olish uni istalgan joyda ishlatish huquqini anglatmaydi."
+            },
+            {
+              "criterion": "Auditoriya va o'lchov",
+              "check": "Muallifdan mavjud auditoriya geografiyasi va tegishli nashrlar statistikasini so'rang. Ma'lumot sanasi va manbasini yozib qo'ying.",
+              "why": "Taxminiy ko'rishlar shahar aholisiga yoki takrorlanmaydigan qamrovga teng emas."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Vazifa va saralash",
+              "deliverable": "Maqsad, auditoriya, muallif nomzodlari va har bir nomzodni tekshirish uchun savollar.",
+              "approval": "Siz ustuvor maqsadni, geografiyani va saralash mezonlarini tasdiqlaysiz."
+            },
+            {
+              "stage": "Ssenariy va shartlar",
+              "deliverable": "Kadrlar rejasi, aytiladigan fikrlar, topshiriladigan fayllar hamda nashr va foydalanish shartlari ro'yxati.",
+              "approval": "Tasvirga olishdan oldin faktlar, muddatlar, tuzatishlar tartibi va huquqlar kelishiladi."
+            },
+            {
+              "stage": "To'plam tarkibini tasdiqlash",
+              "deliverable": "Buyumlar ro'yxati, namunadagi qo'shimchalar va qutini ochish kadrlar ketma-ketligi.",
+              "approval": "Siz standart tarkib, almashtirish ehtimoli va shaxsiylashtirish haqidagi gaplarni tasdiqlaysiz."
+            },
+            {
+              "stage": "Ishlab chiqarish va nashr",
+              "deliverable": "Kelishilgan video, matn, muqova va havola; nashr buyurtma qilingan bo'lsa, uning tasdig'i.",
+              "approval": "Siz yakuniy materialni tekshirasiz. Muallif sahifasida chiqarish alohida tasdiqlanadi."
+            },
+            {
+              "stage": "Hisobot va keyingi qaror",
+              "deliverable": "Kelishilgan davr bo'yicha mavjud ko'rishlar, havola o'tishlari, murojaatlar va ma'lumotdagi cheklovlar.",
+              "approval": "Taxmin va haqiqiy ko'rsatkichlar ajratiladi; keyingi sinov uchun bitta o'zgarish tanlanadi."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Bloger sovg'ani o'ziga kelgan tasodifiy jo'natma deb ko'rsatishi mumkinmi?",
+              "a": "Buyurtma asosidagi namoyishni tasodifiy taassurot sifatida sahnalashtirmang. Muallifning haqiqiy reaksiyasi bilan sotuvchi tasdiqlagan faktlarni ajrating. Quti ko'rsatilishi, ochilishi va undagi buyumlar haqida qanday gapirilishi oldindan kelishiladi. Nashr shakli va hamkorlik shartlarini alohida tekshiring."
+            },
+            {
+              "q": "Tarkib keyin o'zgarsa, eski video bilan nima qilinadi?",
+              "a": "Buyurtma sahifasida amaldagi tarkib aniq ko'rsatilishi kerak. Ssenariy bosqichida almashtirishlar kimga xabar qilinishi va video yoki izohni yangilash mumkinligini kelishing. Muallifdan nashrni istalgan payt bepul o'zgartirishni kutmang. Tahrir va qayta suratga olish shartlari alohida belgilanadi."
+            },
+            {
+              "q": "Videoni keyin brend reklamasida ishlatish mumkinmi?",
+              "a": "Bu alohida kelishuvga bog'liq. Qaysi kanalda, qaysi hududda, qancha muddat va qanday tahrir bilan ishlatishni oldindan belgilang. Muallif tasviri, ovozi, musiqa va boshqa materiallarga tegishli shartlarni ham tekshiring. Pulli reklamada qayta foydalanish ishlab chiqarish narxiga o'z-o'zidan kirmaydi."
+            },
+            {
+              "q": "Mualliflarni faqat ko'rish narxi bo'yicha tanlash kerakmi?",
+              "a": "Yo'q. Rejalashtirgichdan siz kiritgan xarajat va taxminiy ko'rishlarni solishtirish uchun foydalaning. CPM mingta ko'rishga to'g'ri keladigan xarajatni ko'rsatadi. U sotuv sifatini yoki noyob auditoriyani o'lchamaydi. Hisobotda video tayyorlash xarajati, nashr xarajati va haqiqiy natijani alohida ko'rsating."
+            }
+          ],
+          "briefPrompts": [
+            "Buxorodagi yig'ish, olib ketish va yetkazish joylarini ajrating.",
+            "Standart sovg'a to'plamining aniq tarkibini yuboring.",
+            "Namoyish qutisiga qo'shilgan maxsus buyumlarni belgilang.",
+            "Shaxsiylashtirish imkoniyati va uning shartlarini tushuntiring.",
+            "Tarkib almashtirilsa, matnni yangilash mas'ulini ko'rsating.",
+            "Buyurtma so'rovi va topshirilgan to'plamni alohida sanang."
+          ]
+        },
+        "ru": {
+          "title": "Инфлюенс-маркетинг в Бухаре: блогеры и UGC | Muna Media",
+          "description": "План кампании с блогерами для Бухары: распаковка подарочного набора, UGC, Instagram и YouTube. Проверка состава, права на видео и учёт заказов.",
+          "h1": "Инфлюенс-маркетинг в Бухаре",
+          "intro": "В рекламе подарочного набора важны не только красивая коробка, но и её состав и условия заказа. Для Бухары с Muna Media можно обсудить подбор блогеров, производство UGC и интеграцию в Instagram или YouTube. Сначала определяют продукт, затем автора и формат. Кандидатов и условия сотрудничества проверяют по запросу.",
+          "localContext": {
+            "heading": "Место сборки и адрес доставки в Бухаре",
+            "text": "Набор, собранный или снятый в городе Бухаре, не обязательно доставляется по всей Бухарской области на одинаковых условиях. Разделите место сборки, самовывоз и зону доставки. Само название города не подтверждает происхождение товара или местное производство. Для таких описаний нужны сведения, которые продавец может подтвердить, а не предположения автора."
+          },
+          "scenario": {
+            "heading": "Пример плана: распаковка подарочного набора",
+            "text": "В предлагаемом примере планирования продавец в Бухаре готовит видео, помогающее выбрать подарочный набор. Автор открывает коробку, показывает каждый предмет и возможность персонализации. Для Instagram планируют короткую распаковку, для YouTube можно рассмотреть разбор вариантов и порядка заказа. Специально подготовленный образец не выдают за стандартную комплектацию. Если предмет в наборе заменяют, заранее нужен порядок обновления текста публикации и страницы заказа.",
+            "questions": [
+              "В кадре стандартный набор или специально подготовленный образец?",
+              "Кто и на каких условиях подтверждает добавление имени или поздравления?",
+              "Что меняется в упаковке и составе при доставке за пределы города Бухары?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Полный показ состава",
+              "check": "Проверьте, умеет ли автор показать предметы, их размер и место в комплекте, а не только внешний вид коробки.",
+              "why": "Покупателю нужно понять, что именно он заказывает."
+            },
+            {
+              "criterion": "Специальный и стандартный варианты",
+              "check": "Посмотрите, отделяет ли сценарий дополнительный декор и персонализацию от основного набора.",
+              "why": "Добавленный для съёмки предмет не должен выглядеть частью любого заказа."
+            },
+            {
+              "criterion": "Instagram или YouTube",
+              "check": "Сопоставьте короткую демонстрацию в Instagram с подробным объяснением на YouTube. Посмотрите работы автора на похожую тему.",
+              "why": "Формат должен помогать понять продукт, а не просто соответствовать числу подписчиков."
+            },
+            {
+              "criterion": "UGC и публикация",
+              "check": "Разделите создание UGC, то есть видео в авторской манере, публикацию у автора и использование в рекламе бренда.",
+              "why": "Передача видеофайла сама по себе не даёт права использовать его где угодно."
+            },
+            {
+              "criterion": "Аудитория и измерение",
+              "check": "Запросите доступную географию аудитории и статистику подходящих публикаций. Зафиксируйте источник и дату данных.",
+              "why": "Прогноз просмотров не равен населению города или охвату без повторов."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Задача и отбор",
+              "deliverable": "Цель, аудитория, кандидаты и вопросы для проверки каждого автора.",
+              "approval": "Вы подтверждаете приоритетную цель, географию и критерии отбора."
+            },
+            {
+              "stage": "Сценарий и условия",
+              "deliverable": "План кадров, тезисы, список передаваемых файлов, условия публикации и использования.",
+              "approval": "До съёмки согласуются факты, сроки, порядок правок и права."
+            },
+            {
+              "stage": "Подтверждение состава набора",
+              "deliverable": "Перечень предметов, дополнения в образце и последовательность кадров распаковки.",
+              "approval": "Вы подтверждаете стандартный состав, возможные замены и слова о персонализации."
+            },
+            {
+              "stage": "Производство и публикация",
+              "deliverable": "Согласованное видео, текст, обложка и ссылка; подтверждение публикации, если она заказана.",
+              "approval": "Вы проверяете финальный материал. Выход на странице автора подтверждается отдельно."
+            },
+            {
+              "stage": "Отчёт и следующее решение",
+              "deliverable": "Доступные просмотры, переходы, обращения и ограничения данных за согласованный период.",
+              "approval": "Прогноз отделяют от факта; для следующего теста выбирают одно изменение."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Можно ли представить подарок как неожиданную посылку блогеру?",
+              "a": "Не стоит выдавать заказанную демонстрацию за случайное впечатление. Разделяйте реальную реакцию автора и факты, которые подтверждает продавец. Заранее согласуйте показ коробки, распаковку и описание предметов. Форму публикации и условия сотрудничества проверяют отдельно, а личный опыт не придумывают для убедительности."
+            },
+            {
+              "q": "Что делать со старым видео, если состав набора изменится?",
+              "a": "На странице заказа должен быть ясно указан актуальный состав. Ещё при подготовке сценария согласуйте, кому сообщают о замене и можно ли обновить видео или подпись. Не предполагайте, что автор обязан менять публикацию в любой момент бесплатно. Условия правок и пересъёмки определяют отдельно."
+            },
+            {
+              "q": "Можно ли потом использовать видео в рекламе бренда?",
+              "a": "Это предмет отдельного согласования. Заранее определите каналы, территорию, срок и допустимые изменения. Проверьте условия использования изображения и голоса автора, музыки и других материалов. Повторное использование в платной рекламе не входит в производство автоматически."
+            },
+            {
+              "q": "Стоит ли выбирать автора только по стоимости просмотров?",
+              "a": "Нет. Планировщик сравнивает введённые вами расходы и прогноз просмотров. CPM показывает стоимость тысячи просмотров, но не качество продаж и не уникальную аудиторию. В отчёте разделяйте стоимость производства, стоимость публикации и фактический результат. Прогноз нужен для сравнения вариантов, а не для обещания результата."
+            }
+          ],
+          "briefPrompts": [
+            "Разделите места сборки, самовывоза и доставки в Бухаре.",
+            "Передайте точный состав стандартного подарочного набора.",
+            "Отметьте предметы, добавленные только для демонстрационного образца.",
+            "Объясните возможности и условия персонализации.",
+            "Назначьте ответственного за обновление текста при замене состава.",
+            "Отдельно считайте запросы на заказ и переданные наборы."
+          ]
+        }
+      }
+    },
+    {
+      "cityId": "margilon",
+      "locales": {
+        "uz": {
+          "title": "Marg'ilonda influencer marketing va UGC | Muna Media",
+          "description": "Marg'ilon uchun blogerlar bilan mahsulot katalogi rejasini tuzing. Mato namunalari misoli, UGC, Instagram va YouTube, rang, tarkib va foydalanish huquqlari.",
+          "h1": "Marg'ilonda influencer marketing",
+          "intro": "Mahsulotni kamera orqali tanlaydigan mijozga ko'rinishdan tashqari solishtirish mezonlari ham kerak. Marg'ilon uchun Muna Media bilan bloger tanlash, UGC tayyorlash va Instagram yoki YouTube integratsiyasini muhokama qilish mumkin. Muallifga mahsulotning tasdiqlangan tavsifi va namoyish vazifasini bering. Nomzodlar, tasvirga olish imkoniyati va nashr shartlari so'rov asosida tekshiriladi.",
+          "localContext": {
+            "heading": "Marg'ilon mahsuloti haqida aniq tavsif bering",
+            "text": "Marg'ilon Farg'ona viloyatidagi alohida shahar; bu sahifa Farg'ona yoki Qo'qondagi manzilni almashtirmaydi. Mahsulot shu yerda sotilishi uning aynan shu yerda ishlab chiqarilganini tasdiqlamaydi. Kelib chiqish, tarkib va tayyorlash usuli haqida faqat tekshirilgan ma'lumot bering. Suratga olish joyi va yetkazish hududini ham alohida belgilang."
+          },
+          "scenario": {
+            "heading": "Reja misoli: mato namunalarini solishtirish",
+            "text": "Taklif etilayotgan reja misolida Marg'ilondagi sotuvchi mato namunalaridan video katalog tayyorlamoqchi. Muallif bir xil yorug'likda to'qima, naqsh va matoning tushishini ko'rsatadi. Instagramda namuna bilan tanishish, YouTubeda esa tarkib va parvarish bo'yicha mutaxassis izohi rejalashtiriladi. Kamera rangni qanday uzatayotgani tekshiriladi. Mahsulot haqida kelib chiqish yoki qo'l mehnati bilan bog'liq tasdiqlanmagan gaplar qo'shilmaydi. Muallif nashri va brend katalogida foydalanish uchun alohida shartlar kelishiladi.",
+            "questions": [
+              "Qaysi namuna kodlari videoda ko'rsatiladi va ularni buyurtmada qanday ajratish mumkin?",
+              "Tarkib, kelib chiqish va parvarish ma'lumotini kim tasdiqlaydi?",
+              "Rang tanlash uchun video yetarlimi yoki mijozga jismoniy namuna kerakmi?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Bir xil sharoitda solishtirish",
+              "check": "Muallif barcha namunani bir xil yorug'lik va fon bilan ko'rsata oladimi, sinov kadrida tekshiring.",
+              "why": "Kadr sharoiti o'zgarishi matolar o'rtasidagi farqni noto'g'ri ko'rsatishi mumkin."
+            },
+            {
+              "criterion": "Katalog uchun foydalanish",
+              "check": "Namuna kodi, kadr nisbati va alohida qisqa parchalar kerakligini oldindan yozing. Qayta tahrir huquqini kelishing.",
+              "why": "Muallif sahifasi uchun tayyorlangan bitta video katalog vazifasiga to'liq mos kelmasligi mumkin."
+            },
+            {
+              "criterion": "Instagram yoki YouTube",
+              "check": "Qisqa namoyish uchun Instagram, batafsil tushuntirish uchun YouTube formatini solishtiring. Muallifning o'xshash mavzudagi ishlarini ko'ring.",
+              "why": "Format mahsulotni tushuntirishga xizmat qilishi kerak, faqat obunachilar soniga emas."
+            },
+            {
+              "criterion": "UGC va nashr",
+              "check": "Muallif uslubidagi UGC videoni tayyorlash, uning sahifasida chiqarish va brend reklamasi uchun ishlatishni alohida belgilang.",
+              "why": "Video faylini olish uni istalgan joyda ishlatish huquqini anglatmaydi."
+            },
+            {
+              "criterion": "Auditoriya va o'lchov",
+              "check": "Muallifdan mavjud auditoriya geografiyasi va tegishli nashrlar statistikasini so'rang. Ma'lumot sanasi va manbasini yozib qo'ying.",
+              "why": "Taxminiy ko'rishlar shahar aholisiga yoki takrorlanmaydigan qamrovga teng emas."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Vazifa va saralash",
+              "deliverable": "Maqsad, auditoriya, muallif nomzodlari va har bir nomzodni tekshirish uchun savollar.",
+              "approval": "Siz ustuvor maqsadni, geografiyani va saralash mezonlarini tasdiqlaysiz."
+            },
+            {
+              "stage": "Ssenariy va shartlar",
+              "deliverable": "Kadrlar rejasi, aytiladigan fikrlar, topshiriladigan fayllar hamda nashr va foydalanish shartlari ro'yxati.",
+              "approval": "Tasvirga olishdan oldin faktlar, muddatlar, tuzatishlar tartibi va huquqlar kelishiladi."
+            },
+            {
+              "stage": "Namuna va tavsifni moslashtirish",
+              "deliverable": "Kodlangan mato namunalari, tasdiqlangan tarkib va rangni tekshirish uchun sinov kadri.",
+              "approval": "Siz namuna kodlari, yorug'lik va aytiladigan mahsulot tavsifini tasdiqlaysiz."
+            },
+            {
+              "stage": "Ishlab chiqarish va nashr",
+              "deliverable": "Kelishilgan video, matn, muqova va havola; nashr buyurtma qilingan bo'lsa, uning tasdig'i.",
+              "approval": "Siz yakuniy materialni tekshirasiz. Muallif sahifasida chiqarish alohida tasdiqlanadi."
+            },
+            {
+              "stage": "Hisobot va keyingi qaror",
+              "deliverable": "Kelishilgan davr bo'yicha mavjud ko'rishlar, havola o'tishlari, murojaatlar va ma'lumotdagi cheklovlar.",
+              "approval": "Taxmin va haqiqiy ko'rsatkichlar ajratiladi; keyingi sinov uchun bitta o'zgarish tanlanadi."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Videoga qarab matoning aniq rangini va'da qilish mumkinmi?",
+              "a": "Ekran va yorug'lik ko'rinishga ta'sir qilishi mumkin. Avval sinov kadrini namuna bilan solishtiring, keskin filtr ishlatmang. Mijozga rangni tanlash uchun qo'shimcha surat yoki jismoniy namuna kerak bo'lsa, buyurtma yo'lida buni tushuntiring. Video barcha ekranlarda mutlaq bir xil rangni kafolatlamaydi."
+            },
+            {
+              "q": "Mahsulotni Marg'ilonniki deb atash uchun savdo manzili yetarlimi?",
+              "a": "Yo'q. Savdo manzili bilan kelib chiqish bir xil ma'lumot emas. Qayerda ishlab chiqarilgani, tarkibi va tayyorlash usuli bo'yicha buyurtmachi tasdiqlay oladigan tavsifdan foydalaning. Muallifga shahar nomidan kelib chiqib mahsulot tarixi yoki ishlab chiqarish usulini to'qib berishni topshirmang."
+            },
+            {
+              "q": "Videoni keyin brend reklamasida ishlatish mumkinmi?",
+              "a": "Bu alohida kelishuvga bog'liq. Qaysi kanalda, qaysi hududda, qancha muddat va qanday tahrir bilan ishlatishni oldindan belgilang. Muallif tasviri, ovozi, musiqa va boshqa materiallarga tegishli shartlarni ham tekshiring. Pulli reklamada qayta foydalanish ishlab chiqarish narxiga o'z-o'zidan kirmaydi."
+            },
+            {
+              "q": "Mualliflarni faqat ko'rish narxi bo'yicha tanlash kerakmi?",
+              "a": "Yo'q. Rejalashtirgichdan siz kiritgan xarajat va taxminiy ko'rishlarni solishtirish uchun foydalaning. CPM mingta ko'rishga to'g'ri keladigan xarajatni ko'rsatadi. U sotuv sifatini yoki noyob auditoriyani o'lchamaydi. Hisobotda video tayyorlash xarajati, nashr xarajati va haqiqiy natijani alohida ko'rsating."
+            }
+          ],
+          "briefPrompts": [
+            "Marg'ilondagi savdo yoki suratga olish joyini ko'rsating.",
+            "Namuna kodlari va videoga kiradigan variantlarni yuboring.",
+            "Tarkib va kelib chiqishning tasdiqlangan tavsifini yozing.",
+            "Rangni tekshirish va namuna ko'rish tartibini belgilang.",
+            "Brend katalogi uchun kerakli kadr shakllarini sanang.",
+            "Namuna so'rovi va buyurtma natijasini alohida kuzating."
+          ]
+        },
+        "ru": {
+          "title": "Инфлюенс-маркетинг в Маргилане: блогеры и UGC | Muna Media",
+          "description": "План видеокаталога с блогерами для Маргилана: образцы ткани, UGC, Instagram и YouTube. Проверка цвета, состава, описаний и прав использования.",
+          "h1": "Инфлюенс-маркетинг в Маргилане",
+          "intro": "Покупателю, который выбирает товар через камеру, нужны не только красивые кадры, но и критерии сравнения. Для Маргилана с Muna Media можно обсудить подбор блогеров, производство UGC и интеграцию в Instagram или YouTube. Передайте автору подтверждённое описание продукта и задачу показа. Кандидатов, возможность съёмки и условия публикации проверяют по запросу.",
+          "localContext": {
+            "heading": "Точно описывайте продукт и его происхождение",
+            "text": "Маргилан является отдельным городом Ферганской области; эта страница не заменяет адрес в Фергане или Коканде. Продажа товара в Маргилане не подтверждает его производство именно здесь. Для происхождения, состава и способа изготовления нужны проверенные сведения. Место съёмки и территорию доставки также указывают отдельно, без предположений о местной аудитории."
+          },
+          "scenario": {
+            "heading": "Пример плана: сравнение образцов ткани",
+            "text": "В предлагаемом примере планирования продавец в Маргилане готовит видеокаталог образцов ткани. Автор при одинаковом освещении показывает фактуру, рисунок и драпировку. Для Instagram планируют знакомство с образцом, для YouTube рассматривают пояснения специалиста о составе и уходе. Передачу цвета проверяют на пробном кадре. Неподтверждённые утверждения о происхождении или ручной работе не добавляют. Публикацию автора и использование видео в каталоге бренда согласуют как отдельные задачи.",
+            "questions": [
+              "Какие артикулы показываем и как отличить их при заказе?",
+              "Кто подтверждает состав, происхождение и сведения об уходе?",
+              "Достаточно ли видео для выбора цвета или покупателю нужен физический образец?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Сравнение в одинаковых условиях",
+              "check": "На пробном кадре проверьте, может ли автор снять все образцы с одинаковым светом и фоном.",
+              "why": "Смена условий съёмки способна исказить различия между тканями."
+            },
+            {
+              "criterion": "Использование в каталоге",
+              "check": "Заранее укажите артикулы, пропорции кадров и отдельные короткие фрагменты. Согласуйте право повторного монтажа.",
+              "why": "Один ролик для страницы автора может не подходить для товарного каталога."
+            },
+            {
+              "criterion": "Instagram или YouTube",
+              "check": "Сопоставьте короткую демонстрацию в Instagram с подробным объяснением на YouTube. Посмотрите работы автора на похожую тему.",
+              "why": "Формат должен помогать понять продукт, а не просто соответствовать числу подписчиков."
+            },
+            {
+              "criterion": "UGC и публикация",
+              "check": "Разделите создание UGC, то есть видео в авторской манере, публикацию у автора и использование в рекламе бренда.",
+              "why": "Передача видеофайла сама по себе не даёт права использовать его где угодно."
+            },
+            {
+              "criterion": "Аудитория и измерение",
+              "check": "Запросите доступную географию аудитории и статистику подходящих публикаций. Зафиксируйте источник и дату данных.",
+              "why": "Прогноз просмотров не равен населению города или охвату без повторов."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Задача и отбор",
+              "deliverable": "Цель, аудитория, кандидаты и вопросы для проверки каждого автора.",
+              "approval": "Вы подтверждаете приоритетную цель, географию и критерии отбора."
+            },
+            {
+              "stage": "Сценарий и условия",
+              "deliverable": "План кадров, тезисы, список передаваемых файлов, условия публикации и использования.",
+              "approval": "До съёмки согласуются факты, сроки, порядок правок и права."
+            },
+            {
+              "stage": "Сверка образцов и описаний",
+              "deliverable": "Образцы с артикулами, подтверждённый состав и пробный кадр для проверки цвета.",
+              "approval": "Вы подтверждаете артикулы, освещение и формулировки о товаре."
+            },
+            {
+              "stage": "Производство и публикация",
+              "deliverable": "Согласованное видео, текст, обложка и ссылка; подтверждение публикации, если она заказана.",
+              "approval": "Вы проверяете финальный материал. Выход на странице автора подтверждается отдельно."
+            },
+            {
+              "stage": "Отчёт и следующее решение",
+              "deliverable": "Доступные просмотры, переходы, обращения и ограничения данных за согласованный период.",
+              "approval": "Прогноз отделяют от факта; для следующего теста выбирают одно изменение."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Можно ли обещать точный цвет ткани по видео?",
+              "a": "На вид влияют экран и освещение. Сначала сопоставьте пробный кадр с образцом, не используйте сильные фильтры. Если для выбора нужен дополнительный снимок или физический образец, объясните этот шаг в порядке заказа. Видео не гарантирует абсолютно одинаковый цвет на всех устройствах зрителей."
+            },
+            {
+              "q": "Достаточно ли адреса продажи, чтобы назвать товар маргиланским?",
+              "a": "Нет. Адрес продажи и происхождение товара являются разными сведениями. Используйте описание места производства, состава и способа изготовления, которое заказчик может подтвердить. Не поручайте автору придумывать историю продукта или технологию производства, исходя только из названия города в рекламном задании."
+            },
+            {
+              "q": "Можно ли потом использовать видео в рекламе бренда?",
+              "a": "Это предмет отдельного согласования. Заранее определите каналы, территорию, срок и допустимые изменения. Проверьте условия использования изображения и голоса автора, музыки и других материалов. Повторное использование в платной рекламе не входит в производство автоматически."
+            },
+            {
+              "q": "Стоит ли выбирать автора только по стоимости просмотров?",
+              "a": "Нет. Планировщик сравнивает введённые вами расходы и прогноз просмотров. CPM показывает стоимость тысячи просмотров, но не качество продаж и не уникальную аудиторию. В отчёте разделяйте стоимость производства, стоимость публикации и фактический результат. Прогноз нужен для сравнения вариантов, а не для обещания результата."
+            }
+          ],
+          "briefPrompts": [
+            "Укажите место продажи или съёмки в Маргилане.",
+            "Передайте артикулы и варианты для показа.",
+            "Запишите подтверждённое описание состава и происхождения.",
+            "Определите проверку цвета и порядок просмотра образца.",
+            "Перечислите нужные форматы кадров для каталога бренда.",
+            "Раздельно отслеживайте запрос образца и итоговый заказ."
+          ]
+        }
+      }
+    },
+    {
+      "cityId": "termiz",
+      "locales": {
+        "uz": {
+          "title": "Termizda influencer marketing va blogerlar | Muna Media",
+          "description": "Termiz uchun blogerlar bilan gul buyurtmasi rejasini tuzing. UGC, Instagram va YouTube, qadoq, yetkazish, oluvchi maxfiyligi va natija mezonlari.",
+          "h1": "Termizda influencer marketing",
+          "intro": "Yetkazib beriladigan sovg'a haqida videoda mahsulot bilan birga buyurtma jarayoni ham muhim. Termiz uchun Muna Media bilan bloger tanlash, UGC va Instagram yoki YouTube integratsiyasini rejalashtirish mumkin. Kimga ko'rsatilishi, qanday harakat kutilishi va qaysi ma'lumot kadrga kirmasligini oldindan yozing. Mualliflar va hamkorlik shartlari alohida tekshiriladi.",
+          "localContext": {
+            "heading": "Termizdagi yetkazish hududini yozing",
+            "text": "Termiz shahri va Surxondaryo viloyati uchun yetkazish shartlarini tenglashtirmang. Qabul qilinadigan manzillar, olib ketish imkoniyati va xizmat tarkibini sotuvchi aniqlaydi. Bloger yashaydigan joy uning auditoriyasi yoki yetkazish hududini tasdiqlamaydi. Kampaniyaning geografiyasi mahsulot qayerda tayyorlanishi va buyurtma qayerda bajarilishiga mos yozilishi kerak."
+          },
+          "scenario": {
+            "heading": "Reja misoli: guldastani tanlash va topshirish",
+            "text": "Taklif etilayotgan reja misolida Termizdagi gul sotuvchisi masofadan guldasta buyurtma qilish tartibini ko'rsatmoqchi. Muallif namuna tanlash, tarkibni tasdiqlash, tabrik matni va qadoqni kelishish bosqichlarini ko'rsatadi. Instagramda qisqa jarayon, YouTubeda florist bilan variantlar haqida suhbat rejalashtirilishi mumkin. Yetkazish sahnasi namoyish uchun tayyorlanadi. Haqiqiy oluvchining manzili yoki kutilmagan sovg'aga reaksiyasini ruxsatsiz kadrga olishga tayanmang.",
+            "questions": [
+              "Guldasta tarkibi aynan takrorlanadimi yoki almashtirishlar oldindan tasdiqlanadimi?",
+              "Yetkazish sahnasi tayyorlangan namoyishmi yoki foydalanish sharti kelishilgan haqiqiy buyurtmami?",
+              "Termizda yetkazish manzili va oluvchiga bog'lanish ma'lumoti kimda qoladi?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Mahsulot va almashtirish izohi",
+              "check": "Muallif namuna, haqiqiy tarkib va almashtirishni tasdiqlash tartibini aniq ayta oladimi, tekshiring.",
+              "why": "Kadrdagi bitta guldasta barcha buyurtmada aynan bir xil bo'ladi degan taassurot bermasin."
+            },
+            {
+              "criterion": "Oluvchi maxfiyligi",
+              "check": "Manzil, telefon va tabrik matnini yashiradigan kadrlar rejasi hamda ishtirokchilar bilan kelishuvni so'rang.",
+              "why": "Mahsulot jarayonini ko'rsatish uchun shaxsiy sovg'a tafsilotini ochish zarur emas."
+            },
+            {
+              "criterion": "Instagram yoki YouTube",
+              "check": "Qisqa namoyish uchun Instagram, batafsil tushuntirish uchun YouTube formatini solishtiring. Muallifning o'xshash mavzudagi ishlarini ko'ring.",
+              "why": "Format mahsulotni tushuntirishga xizmat qilishi kerak, faqat obunachilar soniga emas."
+            },
+            {
+              "criterion": "UGC va nashr",
+              "check": "Muallif uslubidagi UGC videoni tayyorlash, uning sahifasida chiqarish va brend reklamasi uchun ishlatishni alohida belgilang.",
+              "why": "Video faylini olish uni istalgan joyda ishlatish huquqini anglatmaydi."
+            },
+            {
+              "criterion": "Auditoriya va o'lchov",
+              "check": "Muallifdan mavjud auditoriya geografiyasi va tegishli nashrlar statistikasini so'rang. Ma'lumot sanasi va manbasini yozib qo'ying.",
+              "why": "Taxminiy ko'rishlar shahar aholisiga yoki takrorlanmaydigan qamrovga teng emas."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Vazifa va saralash",
+              "deliverable": "Maqsad, auditoriya, muallif nomzodlari va har bir nomzodni tekshirish uchun savollar.",
+              "approval": "Siz ustuvor maqsadni, geografiyani va saralash mezonlarini tasdiqlaysiz."
+            },
+            {
+              "stage": "Ssenariy va shartlar",
+              "deliverable": "Kadrlar rejasi, aytiladigan fikrlar, topshiriladigan fayllar hamda nashr va foydalanish shartlari ro'yxati.",
+              "approval": "Tasvirga olishdan oldin faktlar, muddatlar, tuzatishlar tartibi va huquqlar kelishiladi."
+            },
+            {
+              "stage": "Namoyish buyurtmasini tayyorlash",
+              "deliverable": "Guldasta namunasi, qadoq va oluvchi ma'lumotlarisiz topshirish sahnasi rejasi.",
+              "approval": "Siz tarkibni, almashtirish haqidagi izohni va kadrga kiradigan ma'lumotni tasdiqlaysiz."
+            },
+            {
+              "stage": "Ishlab chiqarish va nashr",
+              "deliverable": "Kelishilgan video, matn, muqova va havola; nashr buyurtma qilingan bo'lsa, uning tasdig'i.",
+              "approval": "Siz yakuniy materialni tekshirasiz. Muallif sahifasida chiqarish alohida tasdiqlanadi."
+            },
+            {
+              "stage": "Hisobot va keyingi qaror",
+              "deliverable": "Kelishilgan davr bo'yicha mavjud ko'rishlar, havola o'tishlari, murojaatlar va ma'lumotdagi cheklovlar.",
+              "approval": "Taxmin va haqiqiy ko'rsatkichlar ajratiladi; keyingi sinov uchun bitta o'zgarish tanlanadi."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Haqiqiy oluvchining reaksiyasini ko'rsatish shartmi?",
+              "a": "Yo'q. Mahsulot va buyurtma tartibini namoyish sahnasi bilan ham tushuntirish mumkin. Odam qatnashadigan bo'lsa, tasvirga olish va keyingi foydalanish shartlarini oldindan kelishing. Tayyorlangan reaksiyani tasodifiy topshirish deb bermang. Manzil va tabrik matni kabi shaxsiy tafsilotlarni kadrdan chiqarish mumkin."
+            },
+            {
+              "q": "Yetkazish tezligini videoda qanday aytish kerak?",
+              "a": "Faqat sotuvchi tasdiqlagan amaldagi shartlardan foydalaning. Video olingan jarayonni har bir manzil uchun o'zgarmas muddat deb talqin qilmang. Tomoshabin buyurtma paytida manzil va kerakli vaqtni qanday kelishishini tushuntiring. Hisobotda so'rov, tasdiqlangan buyurtma va topshirilgan guldastani alohida qayd eting."
+            },
+            {
+              "q": "Videoni keyin brend reklamasida ishlatish mumkinmi?",
+              "a": "Bu alohida kelishuvga bog'liq. Qaysi kanalda, qaysi hududda, qancha muddat va qanday tahrir bilan ishlatishni oldindan belgilang. Muallif tasviri, ovozi, musiqa va boshqa materiallarga tegishli shartlarni ham tekshiring. Pulli reklamada qayta foydalanish ishlab chiqarish narxiga o'z-o'zidan kirmaydi."
+            },
+            {
+              "q": "Mualliflarni faqat ko'rish narxi bo'yicha tanlash kerakmi?",
+              "a": "Yo'q. Rejalashtirgichdan siz kiritgan xarajat va taxminiy ko'rishlarni solishtirish uchun foydalaning. CPM mingta ko'rishga to'g'ri keladigan xarajatni ko'rsatadi. U sotuv sifatini yoki noyob auditoriyani o'lchamaydi. Hisobotda video tayyorlash xarajati, nashr xarajati va haqiqiy natijani alohida ko'rsating."
+            }
+          ],
+          "briefPrompts": [
+            "Termizdagi qabul qilinadigan yetkazish hududini yozing.",
+            "Guldasta namunasi va almashtirish tartibini tasdiqlang.",
+            "Qadoq va tabrik bo'yicha variantlarni ko'rsating.",
+            "Namoyish topshirishida qatnashadigan odamlarni kelishing.",
+            "Telefon, manzil va tabrik matni kadrdan chiqarilishini belgilang.",
+            "So'rov, tasdiq va topshirilgan buyurtma hisobini ajrating."
+          ]
+        },
+        "ru": {
+          "title": "Инфлюенс-маркетинг в Термезе: блогеры и UGC | Muna Media",
+          "description": "План кампании с блогерами для Термеза: заказ букета, UGC, Instagram и YouTube. Упаковка, доставка, приватность получателя и критерии результата.",
+          "h1": "Инфлюенс-маркетинг в Термезе",
+          "intro": "В видео о подарке с доставкой важен не только товар, но и порядок заказа. Для Термеза с Muna Media можно спланировать подбор блогеров, UGC и интеграцию в Instagram или YouTube. Заранее запишите аудиторию, нужное действие и сведения, которые не должны попасть в кадр. Авторов и условия сотрудничества проверяют отдельно.",
+          "localContext": {
+            "heading": "Укажите территорию доставки в Термезе",
+            "text": "Не приравнивайте условия доставки по городу Термезу к условиям для всей Сурхандарьинской области. Доступные адреса, самовывоз и состав услуги определяет продавец. Место проживания блогера не подтверждает ни его аудиторию, ни зону доставки. Географию кампании нужно связать с тем, где продукт готовят и где действительно выполняют заказ."
+          },
+          "scenario": {
+            "heading": "Пример плана: выбор и вручение букета",
+            "text": "В предлагаемом примере планирования продавец цветов в Термезе объясняет дистанционный заказ букета. Автор показывает выбор образца, подтверждение состава, согласование открытки и упаковки. В Instagram можно показать короткий путь заказа, на YouTube запланировать разговор с флористом о вариантах. Сцену доставки готовят для демонстрации. Не стройте сценарий на съёмке адреса реального получателя или его реакции на неожиданный подарок без предварительного согласования участия и использования кадров.",
+            "questions": [
+              "Состав букета повторяется точно или замены подтверждаются отдельно?",
+              "Вручение является демонстрацией или реальным заказом с согласованным использованием материалов?",
+              "У кого остаются адрес доставки в Термезе и контакты получателя?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Описание продукта и замен",
+              "check": "Проверьте, объясняет ли автор разницу между образцом, фактическим составом и порядком подтверждения замены.",
+              "why": "Один букет в кадре не должен выглядеть обещанием точного повторения в любом заказе."
+            },
+            {
+              "criterion": "Приватность получателя",
+              "check": "Запросите план кадров без адреса, телефона и личного текста открытки, а также согласование участия людей.",
+              "why": "Для объяснения услуги не требуется раскрывать частные подробности подарка."
+            },
+            {
+              "criterion": "Instagram или YouTube",
+              "check": "Сопоставьте короткую демонстрацию в Instagram с подробным объяснением на YouTube. Посмотрите работы автора на похожую тему.",
+              "why": "Формат должен помогать понять продукт, а не просто соответствовать числу подписчиков."
+            },
+            {
+              "criterion": "UGC и публикация",
+              "check": "Разделите создание UGC, то есть видео в авторской манере, публикацию у автора и использование в рекламе бренда.",
+              "why": "Передача видеофайла сама по себе не даёт права использовать его где угодно."
+            },
+            {
+              "criterion": "Аудитория и измерение",
+              "check": "Запросите доступную географию аудитории и статистику подходящих публикаций. Зафиксируйте источник и дату данных.",
+              "why": "Прогноз просмотров не равен населению города или охвату без повторов."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Задача и отбор",
+              "deliverable": "Цель, аудитория, кандидаты и вопросы для проверки каждого автора.",
+              "approval": "Вы подтверждаете приоритетную цель, географию и критерии отбора."
+            },
+            {
+              "stage": "Сценарий и условия",
+              "deliverable": "План кадров, тезисы, список передаваемых файлов, условия публикации и использования.",
+              "approval": "До съёмки согласуются факты, сроки, порядок правок и права."
+            },
+            {
+              "stage": "Подготовка демонстрационного заказа",
+              "deliverable": "Образец букета, упаковка и план вручения без данных получателя.",
+              "approval": "Вы подтверждаете состав, пояснение о заменах и сведения, допускаемые в кадр."
+            },
+            {
+              "stage": "Производство и публикация",
+              "deliverable": "Согласованное видео, текст, обложка и ссылка; подтверждение публикации, если она заказана.",
+              "approval": "Вы проверяете финальный материал. Выход на странице автора подтверждается отдельно."
+            },
+            {
+              "stage": "Отчёт и следующее решение",
+              "deliverable": "Доступные просмотры, переходы, обращения и ограничения данных за согласованный период.",
+              "approval": "Прогноз отделяют от факта; для следующего теста выбирают одно изменение."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Обязательно ли показывать реакцию настоящего получателя?",
+              "a": "Нет. Товар и порядок заказа можно объяснить в демонстрационной сцене. Если участвуют люди, заранее согласуйте съёмку и последующее использование материалов. Подготовленную реакцию не выдают за случайное вручение. Адрес, личный текст открытки и другие частные детали можно полностью исключить из кадров."
+            },
+            {
+              "q": "Как говорить в видео о скорости доставки?",
+              "a": "Используйте только действующие условия, подтверждённые продавцом. Не превращайте показанный процесс в неизменный срок для любого адреса. Объясните, как покупатель согласует место и нужное время при заказе. В отчёте отдельно учитывайте запрос, подтверждённый заказ и вручённый букет, а не объединяйте их в одну цифру."
+            },
+            {
+              "q": "Можно ли потом использовать видео в рекламе бренда?",
+              "a": "Это предмет отдельного согласования. Заранее определите каналы, территорию, срок и допустимые изменения. Проверьте условия использования изображения и голоса автора, музыки и других материалов. Повторное использование в платной рекламе не входит в производство автоматически."
+            },
+            {
+              "q": "Стоит ли выбирать автора только по стоимости просмотров?",
+              "a": "Нет. Планировщик сравнивает введённые вами расходы и прогноз просмотров. CPM показывает стоимость тысячи просмотров, но не качество продаж и не уникальную аудиторию. В отчёте разделяйте стоимость производства, стоимость публикации и фактический результат. Прогноз нужен для сравнения вариантов, а не для обещания результата."
+            }
+          ],
+          "briefPrompts": [
+            "Укажите доступную территорию доставки в Термезе.",
+            "Подтвердите образец букета и порядок замен.",
+            "Опишите варианты упаковки и открытки.",
+            "Согласуйте участников демонстрационного вручения.",
+            "Исключите из кадра телефон, адрес и личный текст поздравления.",
+            "Разделите учёт запросов, подтверждений и вручённых заказов."
+          ]
+        }
+      }
+    },
+    {
+      "cityId": "jizzax",
+      "locales": {
+        "uz": {
+          "title": "Jizzaxda influencer marketing va UGC | Muna Media",
+          "description": "Jizzax uchun blogerlar bilan B2B mahsulot namoyishi rejasini tuzing. UGC, Instagram va YouTube, mutaxassis savollari, texnik tekshiruv va murojaat sifati.",
+          "h1": "Jizzaxda influencer marketing",
+          "intro": "Biznes uchun mahsulot haqida videoda tomosha sonidan tashqari xaridorning vazifasi ham muhim. Jizzax uchun Muna Media bilan bloger tanlash, UGC ishlab chiqarish va Instagram yoki YouTube integratsiyasini muhokama qilish mumkin. Texnik tushuntirish, qisqa tanishtirish va xarid so'rovini bitta vazifa deb hisoblamang. Mualliflar hamda suratga olish va nashr shartlari oldindan tekshiriladi.",
+          "localContext": {
+            "heading": "Jizzaxdagi namoyish va xaridor hududi",
+            "text": "Jizzax shahridagi namoyish joyi mahsulot faqat shu yerda sotilishini yoki butun Jizzax viloyatiga xizmat ko'rsatilishini anglatmaydi. O'rnatish, o'qitish va keyingi yordam hududini yetkazib beruvchi tasdiqlaydi. Auditoriyani shahar nomidan kelib chiqib biznes egalari deb taxmin qilmang. Muallif mavzusi va mavjud auditoriya ma'lumoti xaridorning ish vazifasiga mos tekshiriladi."
+          },
+          "scenario": {
+            "heading": "Reja misoli: yorliqlash qurilmasi namoyishi",
+            "text": "Taklif etilayotgan reja misolida Jizzaxdagi namoyish uchun mahsulot yetkazib beruvchi yorliqlash qurilmasini tanishtirmoqchi. Muallif mutaxassisdan qaysi idish va yorliq mos kelishi, namuna sinovi va ishga tushirish uchun nima kerakligini so'raydi. Instagram qisqa ishlash jarayonini ko'rsatadi, YouTube esa xarid oldi savollarini ochadi. Namoyish sharoiti alohida qayd etiladi. Bir sinov natijasi barcha ishlab chiqarish sharoitidagi unumdorlik yoki xarajat tejalishi va'dasiga aylantirilmaydi.",
+            "questions": [
+              "Qurilma qaysi idish va material bilan namoyish qilinadi?",
+              "Texnik savollarga kim javob beradi va qanday ma'lumotlar sinovdan tashqarida qoladi?",
+              "Murojaat qilgan korxonadan moslikni baholash uchun qaysi boshlang'ich ma'lumot kerak?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Kasbiy mavzuni ochish",
+              "check": "Muallifning mahsulot yoki ish jarayoni haqida suhbatlarini ko'ring. Auditoriya sonidan oldin savollarining mazmunini tekshiring.",
+              "why": "Keng auditoriya texnik xarid vazifasiga mos murojaatni o'z-o'zidan ta'minlamaydi."
+            },
+            {
+              "criterion": "Sinov sharoitini ajratish",
+              "check": "Material, sozlama va namoyish ketma-ketligini yozing. Muallif ularni umumiy mahsulot va'dasidan ajratib aytsin.",
+              "why": "Bitta ko'rsatilgan jarayon har bir korxona uchun aynan bir xil ishlashni isbotlamaydi."
+            },
+            {
+              "criterion": "Instagram yoki YouTube",
+              "check": "Qisqa namoyish uchun Instagram, batafsil tushuntirish uchun YouTube formatini solishtiring. Muallifning o'xshash mavzudagi ishlarini ko'ring.",
+              "why": "Format mahsulotni tushuntirishga xizmat qilishi kerak, faqat obunachilar soniga emas."
+            },
+            {
+              "criterion": "UGC va nashr",
+              "check": "Muallif uslubidagi UGC videoni tayyorlash, uning sahifasida chiqarish va brend reklamasi uchun ishlatishni alohida belgilang.",
+              "why": "Video faylini olish uni istalgan joyda ishlatish huquqini anglatmaydi."
+            },
+            {
+              "criterion": "Auditoriya va o'lchov",
+              "check": "Muallifdan mavjud auditoriya geografiyasi va tegishli nashrlar statistikasini so'rang. Ma'lumot sanasi va manbasini yozib qo'ying.",
+              "why": "Taxminiy ko'rishlar shahar aholisiga yoki takrorlanmaydigan qamrovga teng emas."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Vazifa va saralash",
+              "deliverable": "Maqsad, auditoriya, muallif nomzodlari va har bir nomzodni tekshirish uchun savollar.",
+              "approval": "Siz ustuvor maqsadni, geografiyani va saralash mezonlarini tasdiqlaysiz."
+            },
+            {
+              "stage": "Ssenariy va shartlar",
+              "deliverable": "Kadrlar rejasi, aytiladigan fikrlar, topshiriladigan fayllar hamda nashr va foydalanish shartlari ro'yxati.",
+              "approval": "Tasvirga olishdan oldin faktlar, muddatlar, tuzatishlar tartibi va huquqlar kelishiladi."
+            },
+            {
+              "stage": "Texnik savollarni tayyorlash",
+              "deliverable": "Qurilma modeli, sinov materiali, mutaxassis javoblari va dastlabki xarid so'rovi uchun ma'lumotlar ro'yxati.",
+              "approval": "Siz namoyish chegarasi, texnik tavsif va keyingi maslahatga yo'naltirishni tasdiqlaysiz."
+            },
+            {
+              "stage": "Ishlab chiqarish va nashr",
+              "deliverable": "Kelishilgan video, matn, muqova va havola; nashr buyurtma qilingan bo'lsa, uning tasdig'i.",
+              "approval": "Siz yakuniy materialni tekshirasiz. Muallif sahifasida chiqarish alohida tasdiqlanadi."
+            },
+            {
+              "stage": "Hisobot va keyingi qaror",
+              "deliverable": "Kelishilgan davr bo'yicha mavjud ko'rishlar, havola o'tishlari, murojaatlar va ma'lumotdagi cheklovlar.",
+              "approval": "Taxmin va haqiqiy ko'rsatkichlar ajratiladi; keyingi sinov uchun bitta o'zgarish tanlanadi."
+            }
+          ],
+          "faq": [
+            {
+              "q": "B2B mahsulot uchun mashhur bloger kerakmi?",
+              "a": "Mashhurlikning o'zi yetarli mezon emas. Mahsulotni tushuntirish qobiliyati, mavzuga moslik va mavjud auditoriya ma'lumotini tekshiring. Ba'zan vazifa nashrdan ko'ra brend savdo jamoasi ishlatadigan tushuntiruvchi video bo'lishi mumkin. Bunda ishlab chiqarish tarkibi va keyingi foydalanish huquqlari alohida kelishiladi."
+            },
+            {
+              "q": "Sotuv sikli uzoq bo'lsa, videoni qanday baholash mumkin?",
+              "a": "Oldindan oraliq harakatni belgilang: texnik ma'lumot yuborish, maslahat so'rash yoki namuna sinoviga murojaat. Har biri uchun mas'ul kishi va qayd usuli bo'lsin. Yakuniy savdo bilan hali ko'rib chiqilayotgan so'rovni ajrating. Platformadagi ko'rishlar korxonaning xarid qarorini to'g'ridan-to'g'ri tasdiqlamaydi."
+            },
+            {
+              "q": "Videoni keyin brend reklamasida ishlatish mumkinmi?",
+              "a": "Bu alohida kelishuvga bog'liq. Qaysi kanalda, qaysi hududda, qancha muddat va qanday tahrir bilan ishlatishni oldindan belgilang. Muallif tasviri, ovozi, musiqa va boshqa materiallarga tegishli shartlarni ham tekshiring. Pulli reklamada qayta foydalanish ishlab chiqarish narxiga o'z-o'zidan kirmaydi."
+            },
+            {
+              "q": "Mualliflarni faqat ko'rish narxi bo'yicha tanlash kerakmi?",
+              "a": "Yo'q. Rejalashtirgichdan siz kiritgan xarajat va taxminiy ko'rishlarni solishtirish uchun foydalaning. CPM mingta ko'rishga to'g'ri keladigan xarajatni ko'rsatadi. U sotuv sifatini yoki noyob auditoriyani o'lchamaydi. Hisobotda video tayyorlash xarajati, nashr xarajati va haqiqiy natijani alohida ko'rsating."
+            }
+          ],
+          "briefPrompts": [
+            "Jizzaxdagi namoyish joyi va xizmat ko'rsatish hududini yozing.",
+            "Qurilma modeli, sinov materiali va sozlamalarni yuboring.",
+            "Mutaxassis tasdiqlaydigan texnik tavsifni ajrating.",
+            "Xarid so'rovida kerak bo'ladigan boshlang'ich ma'lumotni sanang.",
+            "Video muallif sahifasimi yoki savdo jamoasi uchunmi, belgilang.",
+            "Maslahat so'rovi, namuna sinovi va yakuniy savdoni alohida kuzating."
+          ]
+        },
+        "ru": {
+          "title": "Инфлюенс-маркетинг в Джизаке: блогеры и UGC | Muna Media",
+          "description": "План B2B-демонстрации с блогерами для Джизака: UGC, Instagram и YouTube. Вопросы специалисту, проверка технических данных и качество обращений.",
+          "h1": "Инфлюенс-маркетинг в Джизаке",
+          "intro": "В видео о продукте для бизнеса важны не только просмотры, но и рабочая задача покупателя. Для Джизака с Muna Media можно обсудить подбор блогеров, производство UGC и интеграцию в Instagram или YouTube. Не объединяйте техническое объяснение, короткое знакомство и запрос на покупку в одну задачу. Авторов, съёмку и условия публикации проверяют заранее.",
+          "localContext": {
+            "heading": "Место демонстрации и территория покупателя",
+            "text": "Показ в городе Джизаке не означает, что продукт продают только здесь или обслуживают всю Джизакскую область. Территорию монтажа, обучения и последующей поддержки подтверждает поставщик. Не считайте зрителей предпринимателями только из-за названия города в задании. Тематику автора и доступные данные аудитории проверяют относительно рабочей роли покупателя."
+          },
+          "scenario": {
+            "heading": "Пример плана: демонстрация этикетировочного устройства",
+            "text": "В предлагаемом примере планирования поставщик готовит демонстрацию этикетировочного устройства в Джизаке. Автор спрашивает специалиста о совместимой таре, этикетке, пробном запуске и подготовке к работе. Instagram показывает короткий рабочий эпизод, YouTube раскрывает вопросы перед закупкой. Условия демонстрации записывают отдельно. Один тест не превращают в обещание одинаковой производительности или экономии в любых условиях производства; дальнейшую проверку совместимости связывают с исходными данными конкретного покупателя.",
+            "questions": [
+              "На какой таре и с каким материалом покажут устройство?",
+              "Кто отвечает на технические вопросы и какие сведения остаются за рамками теста?",
+              "Какие исходные данные нужны от предприятия, чтобы проверить совместимость?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Раскрытие профессиональной темы",
+              "check": "Посмотрите беседы автора о продукте или рабочем процессе. До оценки числа подписчиков проверьте содержание его вопросов.",
+              "why": "Широкая аудитория сама по себе не обеспечивает обращения от подходящих технических покупателей."
+            },
+            {
+              "criterion": "Описание условий теста",
+              "check": "Зафиксируйте материал, настройки и порядок показа. Автор должен отделять их от общих характеристик продукта.",
+              "why": "Один показанный процесс не доказывает одинаковую работу на любом предприятии."
+            },
+            {
+              "criterion": "Instagram или YouTube",
+              "check": "Сопоставьте короткую демонстрацию в Instagram с подробным объяснением на YouTube. Посмотрите работы автора на похожую тему.",
+              "why": "Формат должен помогать понять продукт, а не просто соответствовать числу подписчиков."
+            },
+            {
+              "criterion": "UGC и публикация",
+              "check": "Разделите создание UGC, то есть видео в авторской манере, публикацию у автора и использование в рекламе бренда.",
+              "why": "Передача видеофайла сама по себе не даёт права использовать его где угодно."
+            },
+            {
+              "criterion": "Аудитория и измерение",
+              "check": "Запросите доступную географию аудитории и статистику подходящих публикаций. Зафиксируйте источник и дату данных.",
+              "why": "Прогноз просмотров не равен населению города или охвату без повторов."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Задача и отбор",
+              "deliverable": "Цель, аудитория, кандидаты и вопросы для проверки каждого автора.",
+              "approval": "Вы подтверждаете приоритетную цель, географию и критерии отбора."
+            },
+            {
+              "stage": "Сценарий и условия",
+              "deliverable": "План кадров, тезисы, список передаваемых файлов, условия публикации и использования.",
+              "approval": "До съёмки согласуются факты, сроки, порядок правок и права."
+            },
+            {
+              "stage": "Подготовка технических вопросов",
+              "deliverable": "Модель устройства, тестовый материал, ответы специалиста и сведения для первого запроса покупателя.",
+              "approval": "Вы подтверждаете границы показа, техническое описание и переход к консультации."
+            },
+            {
+              "stage": "Производство и публикация",
+              "deliverable": "Согласованное видео, текст, обложка и ссылка; подтверждение публикации, если она заказана.",
+              "approval": "Вы проверяете финальный материал. Выход на странице автора подтверждается отдельно."
+            },
+            {
+              "stage": "Отчёт и следующее решение",
+              "deliverable": "Доступные просмотры, переходы, обращения и ограничения данных за согласованный период.",
+              "approval": "Прогноз отделяют от факта; для следующего теста выбирают одно изменение."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Нужен ли для B2B-продукта известный блогер?",
+              "a": "Известность сама по себе не является достаточным критерием. Проверьте умение объяснять продукт, соответствие теме и доступные данные аудитории. Иногда задача состоит не в публикации, а в видео для отдела продаж бренда. Тогда отдельно согласуют состав производства и права на дальнейшее использование материала в работе с покупателями."
+            },
+            {
+              "q": "Как оценить видео при длинном цикле продажи?",
+              "a": "Заранее выберите промежуточное действие: передачу технических данных, запрос консультации или обращение для пробного запуска. Для каждого определите ответственного и способ учёта. Разделяйте завершённую продажу и запрос, который ещё рассматривается. Просмотры на платформе сами по себе не подтверждают решение предприятия о покупке."
+            },
+            {
+              "q": "Можно ли потом использовать видео в рекламе бренда?",
+              "a": "Это предмет отдельного согласования. Заранее определите каналы, территорию, срок и допустимые изменения. Проверьте условия использования изображения и голоса автора, музыки и других материалов. Повторное использование в платной рекламе не входит в производство автоматически."
+            },
+            {
+              "q": "Стоит ли выбирать автора только по стоимости просмотров?",
+              "a": "Нет. Планировщик сравнивает введённые вами расходы и прогноз просмотров. CPM показывает стоимость тысячи просмотров, но не качество продаж и не уникальную аудиторию. В отчёте разделяйте стоимость производства, стоимость публикации и фактический результат. Прогноз нужен для сравнения вариантов, а не для обещания результата."
+            }
+          ],
+          "briefPrompts": [
+            "Укажите место демонстрации в Джизаке и территорию обслуживания.",
+            "Передайте модель, тестовый материал и настройки устройства.",
+            "Отделите техническое описание, подтверждаемое специалистом.",
+            "Перечислите исходные данные для запроса покупателя.",
+            "Уточните, нужен ли ролик для страницы автора или отдела продаж.",
+            "Раздельно отслеживайте консультации, пробные запуски и итоговые продажи."
+          ]
+        }
+      }
+    }
+  ]
+}

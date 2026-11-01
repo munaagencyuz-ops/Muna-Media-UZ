@@ -42,3 +42,22 @@
  });
  document.querySelector('.hub-filter').hidden = false;
 })();
+
+// Independent additive matrix filter. All city/service links remain available without JS.
+(() => {
+ const input = document.querySelector('#service-city-filter');
+ const reset = document.querySelector('#service-city-reset');
+ if (!input || !reset) return;
+ const normalize = s => s.toLocaleLowerCase().replace(/['‘’ʻʼ`]/g,'').trim();
+ const rows = [...document.querySelectorAll('[data-service-city]')];
+ const update = () => {
+  const terms = normalize(input.value).split(/\s+/).filter(Boolean);
+  let count = 0;
+  rows.forEach(row => { row.hidden = !terms.every(term => normalize(row.dataset.serviceCity).includes(term)); if (!row.hidden) count++; });
+  document.querySelector('#service-city-status').textContent = count + ' / ' + rows.length;
+  document.querySelector('#service-city-empty').hidden = count !== 0;
+ };
+ input.addEventListener('input', update);
+ reset.addEventListener('click', () => { input.value = ''; update(); input.focus(); });
+ input.closest('.hub-plan-filter').hidden = false;
+})();

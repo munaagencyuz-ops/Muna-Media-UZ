@@ -1,0 +1,272 @@
+{
+  "version": 1,
+  "source": {
+    "population_source": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_246.json",
+    "reference_date": "2026-01-01",
+    "source_updated_at": "2026-04-22T15:18:14.751731+05:00",
+    "retrieved_utc": "2026-10-31T12:47:18.336973+00:00",
+    "source_sha256": "3bfae3d234f79c15071952d4d1adb87b9fea9bcb9f65f7fd753fdfd2f926b7f9"
+  },
+  "cities": [
+    {
+      "id": "toshkent",
+      "soato": "1726",
+      "name": {
+        "uz": "Toshkent",
+        "ru": "Ташкент"
+      },
+      "locative": {
+        "uz": "Toshkentda",
+        "ru": "в Ташкенте"
+      },
+      "region": {
+        "uz": "Toshkent",
+        "ru": "Ташкент"
+      },
+      "populationThousands": 3178.1,
+      "populationAsOf": "2026-01-01"
+    },
+    {
+      "id": "namangan",
+      "soato": "1714401",
+      "name": {
+        "uz": "Namangan",
+        "ru": "Наманган"
+      },
+      "locative": {
+        "uz": "Namanganda",
+        "ru": "в Намангане"
+      },
+      "region": {
+        "uz": "Namangan viloyati",
+        "ru": "Наманганская область"
+      },
+      "populationThousands": 728.0,
+      "populationAsOf": "2026-01-01"
+    },
+    {
+      "id": "samarqand",
+      "soato": "1718401",
+      "name": {
+        "uz": "Samarqand",
+        "ru": "Самарканд"
+      },
+      "locative": {
+        "uz": "Samarqandda",
+        "ru": "в Самарканде"
+      },
+      "region": {
+        "uz": "Samarqand viloyati",
+        "ru": "Самаркандская область"
+      },
+      "populationThousands": 605.8,
+      "populationAsOf": "2026-01-01"
+    },
+    {
+      "id": "andijon",
+      "soato": "1703401",
+      "name": {
+        "uz": "Andijon",
+        "ru": "Андижан"
+      },
+      "locative": {
+        "uz": "Andijonda",
+        "ru": "в Андижане"
+      },
+      "region": {
+        "uz": "Andijon viloyati",
+        "ru": "Андижанская область"
+      },
+      "populationThousands": 503.5,
+      "populationAsOf": "2026-01-01"
+    },
+    {
+      "id": "nukus",
+      "soato": "1735401",
+      "name": {
+        "uz": "Nukus",
+        "ru": "Нукус"
+      },
+      "locative": {
+        "uz": "Nukusda",
+        "ru": "в Нукусе"
+      },
+      "region": {
+        "uz": "Qoraqalpog'iston Respublikasi",
+        "ru": "Республика Каракалпакстан"
+      },
+      "populationThousands": 349.4,
+      "populationAsOf": "2026-01-01"
+    },
+    {
+      "id": "fargona",
+      "soato": "1730401",
+      "name": {
+        "uz": "Farg'ona",
+        "ru": "Фергана"
+      },
+      "locative": {
+        "uz": "Farg'onada",
+        "ru": "в Фергане"
+      },
+      "region": {
+        "uz": "Farg'ona viloyati",
+        "ru": "Ферганская область"
+      },
+      "populationThousands": 335.1,
+      "populationAsOf": "2026-01-01"
+    },
+    {
+      "id": "qoqon",
+      "soato": "1730405",
+      "name": {
+        "uz": "Qo'qon",
+        "ru": "Коканд"
+      },
+      "locative": {
+        "uz": "Qo'qonda",
+        "ru": "в Коканде"
+      },
+      "region": {
+        "uz": "Farg'ona viloyati",
+        "ru": "Ферганская область"
+      },
+      "populationThousands": 319.6,
+      "populationAsOf": "2026-01-01"
+    },
+    {
+      "id": "qarshi",
+      "soato": "1710401",
+      "name": {
+        "uz": "Qarshi",
+        "ru": "Карши"
+      },
+      "locative": {
+        "uz": "Qarshida",
+        "ru": "в Карши"
+      },
+      "region": {
+        "uz": "Qashqadaryo viloyati",
+        "ru": "Кашкадарьинская область"
+      },
+      "populationThousands": 306.3,
+      "populationAsOf": "2026-01-01"
+    },
+    {
+      "id": "buxoro",
+      "soato": "1706401",
+      "name": {
+        "uz": "Buxoro",
+        "ru": "Бухара"
+      },
+      "locative": {
+        "uz": "Buxoroda",
+        "ru": "в Бухаре"
+      },
+      "region": {
+        "uz": "Buxoro viloyati",
+        "ru": "Бухарская область"
+      },
+      "populationThousands": 304.7,
+      "populationAsOf": "2026-01-01"
+    },
+    {
+      "id": "margilon",
+      "soato": "1730412",
+      "name": {
+        "uz": "Marg'ilon",
+        "ru": "Маргилан"
+      },
+      "locative": {
+        "uz": "Marg'ilonda",
+        "ru": "в Маргилане"
+      },
+      "region": {
+        "uz": "Farg'ona viloyati",
+        "ru": "Ферганская область"
+      },
+      "populationThousands": 261.9,
+      "populationAsOf": "2026-01-01"
+    },
+    {
+      "id": "termiz",
+      "soato": "1722401",
+      "name": {
+        "uz": "Termiz",
+        "ru": "Термез"
+      },
+      "locative": {
+        "uz": "Termizda",
+        "ru": "в Термезе"
+      },
+      "region": {
+        "uz": "Surxondaryo viloyati",
+        "ru": "Сурхандарьинская область"
+      },
+      "populationThousands": 213.0,
+      "populationAsOf": "2026-01-01"
+    },
+    {
+      "id": "jizzax",
+      "soato": "1708401",
+      "name": {
+        "uz": "Jizzax",
+        "ru": "Джизак"
+      },
+      "locative": {
+        "uz": "Jizzaxda",
+        "ru": "в Джизаке"
+      },
+      "region": {
+        "uz": "Jizzax viloyati",
+        "ru": "Джизакская область"
+      },
+      "populationThousands": 203.3,
+      "populationAsOf": "2026-01-01"
+    }
+  ],
+  "services": [
+    {
+      "id": "influencer-marketing",
+      "parentPath": "/influencer-marketing",
+      "label": {
+        "uz": "Influencer marketing",
+        "ru": "Инфлюенс-маркетинг"
+      },
+      "formats": [
+        "bloggers",
+        "ugc",
+        "instagram",
+        "youtube"
+      ],
+      "tool": "influencer-planner"
+    },
+    {
+      "id": "telegram-marketing",
+      "parentPath": "/telegram-marketing",
+      "label": {
+        "uz": "Telegram marketing",
+        "ru": "Telegram-маркетинг"
+      },
+      "formats": [
+        "telegram-ads",
+        "telegram-channels"
+      ],
+      "tool": "telegram-comparison"
+    },
+    {
+      "id": "outdoor-advertising",
+      "parentPath": "/led-screens",
+      "label": {
+        "uz": "Tashqi reklama",
+        "ru": "Наружная реклама"
+      },
+      "formats": [
+        "billboard",
+        "led-screen"
+      ],
+      "tool": "outdoor-budget"
+    }
+  ],
+  "newRoutePattern": "/shaharlar/{city.id}-{service.id}"
+}

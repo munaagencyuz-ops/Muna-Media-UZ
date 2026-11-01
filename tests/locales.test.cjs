@@ -4,7 +4,7 @@ const manifest=JSON.parse(fs.readFileSync(path.join(root,'.build/route-manifest.
 const read=p=>fs.readFileSync(path.join(dist,p),'utf8');
 const file=p=>p==='/'?'index.html':p==='/ru/'?'ru/index.html':p.slice(1)+'.html';
 test('22 historic paths, both locales, 14 guides, 120 unique SOATO directory choices',()=>{
- assert.equal(manifest.originalPaths.length,22);assert.equal(manifest.cities.length,14);assert.equal(manifest.directory.length,120);assert.equal(new Set(manifest.directory.map(x=>x.soato)).size,120);assert.equal(new Set(manifest.routes).size,74);
+ assert.equal(manifest.originalPaths.length,22);assert.equal(manifest.cities.length,14);assert.equal(manifest.directory.length,120);assert.equal(new Set(manifest.directory.map(x=>x.soato)).size,120);assert.equal(new Set(manifest.routes).size,146);
  for(const city of manifest.directory)assert.equal(city.serviceVerified,false);
  for(const locale of ['','ru/']){const html=read(locale+'shaharlar.html');assert.equal([...html.matchAll(/data-soato="/g)].length,120);assert.equal([...html.matchAll(/data-guide="/g)].length,14);}
 });

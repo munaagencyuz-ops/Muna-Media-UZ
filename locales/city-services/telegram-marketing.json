@@ -1,0 +1,2562 @@
+{
+  "version": 1,
+  "serviceId": "telegram-marketing",
+  "pages": [
+    {
+      "cityId": "toshkent",
+      "locales": {
+        "uz": {
+          "title": "Toshkentda Telegram reklama: xizmatga yozilish | Muna Media",
+          "description": "Toshkentdagi xizmat uchun Telegram Ads va kanallardagi pulli postlarni rejalashtirish: hudud, buyurtma yo'li, reklama matni va murojaatlarni o'lchash.",
+          "h1": "Toshkentda Telegram reklama va kanal joylashtirishlari",
+          "intro": "Toshkentdagi xizmat uchun Telegram reklamasini chaqiriqdan boshlang: mijoz usta tashrifini buyurtma qiladimi yoki avval maslahat oladimi? Muna Media bilan muhokama uchun xizmat hududi, javob berish vaqti va buyurtmani tasdiqlash tartibini tayyorlang. Shunda Telegram Ads bilan kanallardagi bevosita pulli postlarni bir xil maqsad bo'yicha solishtirish mumkin.",
+          "localContext": {
+            "heading": "Toshkent shahri bilan Toshkent viloyatini ajrating",
+            "text": "Katalogda Toshkent shahar sifatida alohida ko'rsatilgan. Xizmat shahar ichidagina ko'rsatilsa, reklamada viloyat bo'ylab tashrif taassurotini bermang. Manzilni qachon so'rash, hudud mos kelmasa kim javob berishi va yo'l xarajati qanday tushuntirilishini yozing. Bu sahifadagi geografiya biznes vazifasini belgilaydi; tanlangan kanal o'quvchilari aynan shu hududda ekanini alohida tekshirish kerak."
+          },
+          "scenario": {
+            "heading": "Rejalashtirish misoli: maishiy texnika ustasiga yozilish",
+            "text": "Taklif etilayotgan rejalashtirish misoli: Toshkentda maishiy texnikani ta'mirlash xizmati tashrif so'rovlarini yig'moqchi. Reklama matnida ta'mirlanadigan texnika turi va dastlabki ko'rik tartibi beriladi. Havola ochadigan sahifada manzil, qurilma turi va qulay vaqt so'raladi. Xizmat tasdiqlanmagan hududdan kelgan murojaatlar alohida belgilanadi. Bu bajarilgan loyiha yoki natija haqidagi da'vo emas.",
+            "questions": [
+              "Usta qaysi xizmat hududlariga bora oladi va qaysi manzillar buyurtmadan oldin tekshiriladi?",
+              "Reklama murojaat yig'adimi yoki mijoz darhol tasdiqlangan vaqtni tanlay oladimi?",
+              "Qurilma turi, nosozlik va tashrif shartlarini kim aniqlashtiradi?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Rasmiy Telegram Ads",
+              "check": "Reklama kabinetidagi amaldagi format, havola, auditoriyani tanlash imkoniyatlari va to'lov shartlarini tekshirish.",
+              "why": "Platformadagi reklama bilan kanal egasidan sotib olinadigan postning shartlari bir xil emas."
+            },
+            {
+              "criterion": "Kanalga bevosita pulli joylashtirish",
+              "check": "Kanal egasidan statistika davri, post sanasi, lentada turish muddati, tahrir va o'chirish shartlarini so'rash.",
+              "why": "Obunachilar sonining o'zi postni qancha odam ko'rishini yoki xarid qilishini ko'rsatmaydi."
+            },
+            {
+              "criterion": "Auditoriya geografiyasi",
+              "check": "Kanal nomidan tashqari, auditoriya joylashuviga doir mavjud dalilni va bu ma'lumot qanday olinganini tekshirish.",
+              "why": "Shahar nomi mahalliy auditoriyani isbotlamaydi. Telegram Ads orqali aynan shahar bo'yicha tanlash mumkinligini oldindan va'da qilmaymiz."
+            },
+            {
+              "criterion": "Matn va havola ochadigan sahifa",
+              "check": "Taklif, reklama tili, chaqiriq va o'tish sahifasidagi shartlarni bir-biriga solishtirish.",
+              "why": "Foydalanuvchi havolani ochgach reklamada aytilgan ishni ortiqcha izlanmasdan bajara olishi kerak."
+            },
+            {
+              "criterion": "Natijani o'lchash",
+              "check": "Har bir manba uchun alohida havola, mavjud statistika va murojaatni hisobga olish tartibini kelishish.",
+              "why": "Ko'rsatish, post ko'rilishi, o'tish va tasdiqlangan murojaat alohida natijalardir. Ularni bitta raqamga qo'shmaymiz."
+            },
+            {
+              "criterion": "Tashrifga tayyorlik",
+              "check": "Mavjud bo'sh vaqtlar va ustaga topshirish tartibini tekshirish.",
+              "why": "Murojaat kelishi tashrif tasdiqlanganini anglatmaydi; jadvalga sig'maydigan buyurtmani oldindan ajratish kerak."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Vazifa va chegaralar",
+              "deliverable": "Taklif, xizmat hududi, asosiy maqsad va tekshiriladigan taxminlar yozilgan reja.",
+              "approval": "Buyurtmachi xizmat shartlari va murojaatga javob beradigan mas'ulni tasdiqlaydi."
+            },
+            {
+              "stage": "Format va xarajatlar",
+              "deliverable": "Telegram Ads hamda bevosita kanal postlari uchun alohida variantlar; media, tayyorlash va boshqarish xarajatlari ajratilgan hisob.",
+              "approval": "Buyurtmachi xarajat chegarasini, ijrochi esa platforma yoki kanalning amaldagi shartlarini tekshiradi."
+            },
+            {
+              "stage": "Matn, sahifa va tekshiruv",
+              "deliverable": "Reklama matni, ochiladigan sahifa va sinov havolalari. Moderatsiya uchun material topshiradigan hamda tuzatadigan mas'ul belgilanadi.",
+              "approval": "Buyurtmachi mahsulot haqidagi faktlarni tasdiqlaydi. Telegram Ads qarorini platforma, bevosita postni kanal egasi ko'rib chiqadi; tasdiq kafolatlanmaydi."
+            },
+            {
+              "stage": "Joylashtirish va hisobot",
+              "deliverable": "Kelishilgan davrdagi mavjud statistika, manbalar bo'yicha murojaatlar va keyingi sinov uchun tavsiyalar.",
+              "approval": "Mas'ullar ishga tushirishni kelishadi, buyurtmachi esa qaysi murojaatlar tegishli ekanini tekshiradi."
+            },
+            {
+              "stage": "Buyurtmani saralash",
+              "deliverable": "Hudud, qurilma va qulay vaqt bo'yicha savollar; rad etilgan hamda tasdiqlangan murojaatlarning alohida hisobi.",
+              "approval": "Xizmat rahbari saralash mezonlari va mijozga javob matnini tasdiqlaydi."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Toshkent uchun kelgan har bir murojaatni buyurtma deb sanash mumkinmi?",
+              "a": "Yo'q. Avval manzil, xizmat turi va bo'sh vaqt mosligini tekshiring. Hisobotda oddiy savol, mos murojaat va tasdiqlangan tashrifni ajrating. Hududdan tashqaridagi so'rovlarni yashirish o'rniga alohida belgilang: bu reklama taklifini aniqlashtirishga yordam beradi."
+            },
+            {
+              "q": "Telegram Ads va kanaldagi pulli post o'rtasida qanday farq bor?",
+              "a": "Telegram Ads rasmiy reklama platformasi orqali rejalashtiriladi. Bevosita postning sanasi, matni va joylashtirish shartlari kanal egasi bilan kelishiladi. Bir format uchun berilgan rozilik ikkinchi formatni avtomatik tasdiqlamaydi; ularning xarajat va hisobotlarini alohida ko'rsatish kerak."
+            },
+            {
+              "q": "Ikki variantning xarajatini qanday solishtirish mumkin?",
+              "a": "Bir xil valyuta va davrni tanlang. CPM mingta ko'rsatish uchun xarajatni bildiradi. Telegram Ads byudjeti va CPM orqali hisobiy ko'rsatishlar, post narxi va kutilgan ko'rilishlar orqali esa kanal uchun hisobiy CPM olinadi. Ko'rsatish bilan post ko'rilishi bir xil o'lchov emas. Qo'shimcha xarajatlarni alohida kiriting. Bu hisob noyob auditoriya yoki sotuv prognozi emas."
+            },
+            {
+              "q": "Ishni boshlash uchun tayyor kanal kerakmi?",
+              "a": "Avval foydalanuvchi havoladan keyin qayerga borishi va nima qilishi aniqlanadi. Tanlangan format uchun qaysi manzilga havola berish mumkinligi amaldagi qoidalardan tekshiriladi. Kanal yoki boshqa o'tish sahifasida taklif, aloqa usuli va murojaatga javob beradigan mas'ul tayyor bo'lishi kerak."
+            }
+          ],
+          "briefPrompts": [
+            "Ta'mirlanadigan texnika turlari va qabul qilinmaydigan ishlarni yozing.",
+            "Toshkent shahri bo'yicha xizmat chegarasi va viloyatdan keladigan so'rovlarga javob tartibini belgilang.",
+            "Mijozdan manzil va nosozlik haqida qaysi ma'lumotlar olinadi?",
+            "Usta jadvalini kim yangilaydi va tashrifni kim tasdiqlaydi?",
+            "Reklama davri, xarajat chegarasi va mavjud matn yoki suratlarni ko'rsating.",
+            "Qaysi natija hisoblanadi: mos murojaatmi, belgilangan tashrifmi yoki bajarilgan ishmi?"
+          ]
+        },
+        "ru": {
+          "title": "Telegram-реклама в Ташкенте: запись на услугу | Muna Media",
+          "description": "Планирование Telegram Ads и платных постов для услуги в Ташкенте: территория выезда, креатив, запись, проверка площадок и учет обращений.",
+          "h1": "Telegram-реклама и размещения в каналах в Ташкенте",
+          "intro": "Для услуги в Ташкенте сначала определите действие после рекламы: вызвать мастера или получить предварительную консультацию. Для обсуждения с Muna Media подготовьте территорию выезда, часы ответа и порядок подтверждения записи. Тогда официальную Telegram Ads и прямые платные публикации можно сравнить по одной задаче, а не только по стоимости просмотров.",
+          "localContext": {
+            "heading": "Разделите город Ташкент и Ташкентскую область",
+            "text": "В каталоге Ташкент указан как отдельный город. Если услуга доступна только в пределах города, текст не должен создавать ожидание выезда по области. Уточните, когда проверяют адрес, кто отвечает при несовпадении территории и как объясняют расходы на выезд. География страницы описывает задачу рекламодателя, но не подтверждает, что читатели выбранного канала живут в нужной зоне."
+          },
+          "scenario": {
+            "heading": "Пример планирования: запись на ремонт бытовой техники",
+            "text": "Предлагаемый пример планирования: служба ремонта бытовой техники в Ташкенте собирает запросы на выезд мастера. В объявлении указывают виды техники и порядок первичного осмотра. На странице перехода запрашивают адрес, устройство и удобное время. Обращения из неподтвержденной зоны обслуживания учитывают отдельно. Это сценарий для обсуждения, не выполненный проект и не заявление о результатах.",
+            "questions": [
+              "В какую зону может выезжать мастер и какие адреса нужно проверить до записи?",
+              "Реклама собирает запросы или клиент действительно может выбрать подтвержденный свободный интервал?",
+              "Кто уточняет устройство, неисправность и условия выезда?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Официальная Telegram Ads",
+              "check": "Проверить актуальные форматы, допустимые ссылки, настройки аудитории и условия оплаты в рекламном кабинете.",
+              "why": "Реклама через платформу и пост, купленный у владельца канала, имеют разные условия размещения."
+            },
+            {
+              "criterion": "Прямое платное размещение в канале",
+              "check": "Запросить период статистики, дату публикации, срок сохранения поста, условия правок и удаления.",
+              "why": "Число подписчиков само по себе не доказывает будущие просмотры поста или покупки."
+            },
+            {
+              "criterion": "География аудитории",
+              "check": "Проверить доступные сведения о местоположении читателей и способ их получения, а не только название канала.",
+              "why": "Название города не подтверждает местную аудиторию. Возможность точного выбора города в Telegram Ads заранее не обещаем."
+            },
+            {
+              "criterion": "Креатив и посадочная страница",
+              "check": "Сопоставить предложение, язык объявления, призыв к действию и условия на странице перехода.",
+              "why": "После клика человек должен понимать, как выполнить обещанное действие и какие ограничения действуют."
+            },
+            {
+              "criterion": "Измерение",
+              "check": "Согласовать отдельные ссылки для источников, доступную статистику и порядок учета обращений.",
+              "why": "Показы, просмотры поста, переходы и подтвержденные заявки обозначают разные действия. Их нельзя складывать в один результат."
+            },
+            {
+              "criterion": "Готовность к выездам",
+              "check": "Проверить свободные интервалы и порядок передачи обращения мастеру.",
+              "why": "Полученный запрос еще не означает подтвержденную запись; заявки сверх возможностей расписания нужно отделить заранее."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Задача и границы",
+              "deliverable": "План с предложением, территорией обслуживания, основной целью и гипотезами для проверки.",
+              "approval": "Заказчик подтверждает условия услуги и назначает ответственного за обращения."
+            },
+            {
+              "stage": "Форматы и расходы",
+              "deliverable": "Отдельные варианты Telegram Ads и прямых постов; расчет с разделением медиабюджета, подготовки и ведения.",
+              "approval": "Заказчик согласует предел расходов, исполнитель проверяет актуальные условия платформы или канала."
+            },
+            {
+              "stage": "Креатив, переход и проверка",
+              "deliverable": "Тексты, посадочная страница и тестовые ссылки. Назначены ответственные за подачу на модерацию и исправления.",
+              "approval": "Заказчик подтверждает факты о продукте. Решение по Telegram Ads принимает платформа, по прямому посту согласование идет с каналом; одобрение не гарантируется."
+            },
+            {
+              "stage": "Размещение и отчет",
+              "deliverable": "Доступная статистика за согласованный период, обращения по источникам и предложения для следующего теста.",
+              "approval": "Ответственные согласуют запуск, заказчик проверяет, какие обращения соответствуют задаче."
+            },
+            {
+              "stage": "Квалификация записи",
+              "deliverable": "Вопросы об адресе, устройстве и времени; отдельный учет неподходящих запросов и подтвержденных выездов.",
+              "approval": "Руководитель сервиса утверждает критерии отбора и текст ответа клиенту."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Можно ли считать каждый запрос из Ташкента заказом?",
+              "a": "Нет. Сначала проверьте адрес, вид ремонта и свободное время. В отчете разделяйте вопрос, подходящее обращение и подтвержденный выезд. Запросы вне зоны обслуживания лучше отмечать отдельно, а не скрывать: они помогают уточнить предложение в рекламе."
+            },
+            {
+              "q": "Чем Telegram Ads отличается от платного поста в канале?",
+              "a": "Telegram Ads планируют через официальную рекламную платформу. Дату, текст и условия прямой публикации согласуют с владельцем канала. Согласование одного формата не означает автоматического допуска другого. Расходы и отчетность по двум способам размещения нужно показывать отдельно."
+            },
+            {
+              "q": "Как сравнить расходы на два формата?",
+              "a": "Выберите одну валюту и одинаковый период оценки. CPM означает стоимость тысячи показов. Бюджет и CPM для Telegram Ads позволяют рассчитать условные показы. Цена прямого поста и ожидаемые просмотры дают его условный CPM. Показы и просмотры поста не являются одинаковыми измерениями. Подготовку и прочие расходы учитывайте отдельно. Расчет не прогнозирует уникальную аудиторию или продажи."
+            },
+            {
+              "q": "Нужен ли готовый канал до начала работы?",
+              "a": "Сначала определяют, куда человек перейдет из рекламы и что должен там сделать. Допустимый адрес перехода проверяют по актуальным правилам выбранного формата. В канале или на другой посадочной странице должны быть понятное предложение, способ связи и ответственный за ответы."
+            }
+          ],
+          "briefPrompts": [
+            "Перечислите технику, которую ремонтируете, и работы, которые не принимаете.",
+            "Опишите границы обслуживания в городе Ташкенте и порядок ответа на запросы из области.",
+            "Какие сведения об адресе и неисправности нужно получить от клиента?",
+            "Кто обновляет расписание мастеров и подтверждает выезд?",
+            "Укажите период рекламы, предел расходов и готовые тексты или фотографии.",
+            "Выберите итоговое действие для учета: подходящий запрос, назначенный выезд или выполненный ремонт."
+          ]
+        }
+      }
+    },
+    {
+      "cityId": "namangan",
+      "locales": {
+        "uz": {
+          "title": "Namanganda Telegram reklama: buyurtma mebel | Muna Media",
+          "description": "Namangandagi biznes uchun Telegram Ads va kanallarda pulli reklama: mebel buyurtmasi misolida taklif, namuna ko'rish, hudud va murojaatlarni saralash.",
+          "h1": "Namanganda Telegram orqali reklama rejalashtirish",
+          "intro": "Telegramdagi mebel reklamasi mahsulot suratidan tashqari keyingi qadamni ham tushuntirishi kerak: namuna ko'rish, o'lchovga yozilish yoki hisob so'rash. Namangan uchun reja tuzishda shu harakatlardan bittasini asosiy maqsad qiling. Muna Media bilan muhokamaga mahsulot tavsifi, ishlab chiqarish shartlari va murojaatlarni qabul qilish tartibini olib keling.",
+          "localContext": {
+            "heading": "Namangan shahri va viloyat buyurtmalarining shartlari",
+            "text": "Namangan shahri Namangan viloyatida joylashgan. Reklamadagi shahar nomi o'lchov va yetkazib berish butun viloyatga tegishli degani emas. Taklifda namuna ko'rish joyi, o'lchovga chiqish hududi va yetkazib berish chegarasini alohida yozing. Shahar ichidagi hamda undan tashqaridagi buyurtmalarga bir xil va'da bermaslik uchun bu savollarni kanallar ro'yxatidan oldin hal qiling."
+          },
+          "scenario": {
+            "heading": "Rejalashtirish misoli: buyurtma mebelga dastlabki hisob",
+            "text": "Taklif etilayotgan rejalashtirish misoli: Namanganda buyurtma mebel sotuvchisi oshxona mebeli bo'yicha hisob so'rovlarini yig'adi. Reklama tayyor surat bilan boshlanadi, lekin suratdagi jihozlar tarkibini ham tushuntiradi. Mijoz o'lcham va kerakli materialni yuboradi; mutaxassis aniqlik kiritgach hisob tayyorlaydi. Namuna ko'rishga yozilish alohida harakat sifatida kuzatiladi. Bu bajarilgan ish yoki sotuv natijasi haqidagi da'vo emas.",
+            "questions": [
+              "Mijoz hisob olish uchun taxminiy o'lcham yuboradimi yoki avval o'lchov zarurmi?",
+              "Suratdagi qaysi qismlar taklifga kiradi va qaysilari alohida tanlanadi?",
+              "Namuna ko'rish, o'lchov va yetkazib berish qaysi hududlar uchun tasdiqlangan?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Rasmiy Telegram Ads",
+              "check": "Reklama kabinetidagi amaldagi format, havola, auditoriyani tanlash imkoniyatlari va to'lov shartlarini tekshirish.",
+              "why": "Platformadagi reklama bilan kanal egasidan sotib olinadigan postning shartlari bir xil emas."
+            },
+            {
+              "criterion": "Kanalga bevosita pulli joylashtirish",
+              "check": "Kanal egasidan statistika davri, post sanasi, lentada turish muddati, tahrir va o'chirish shartlarini so'rash.",
+              "why": "Obunachilar sonining o'zi postni qancha odam ko'rishini yoki xarid qilishini ko'rsatmaydi."
+            },
+            {
+              "criterion": "Auditoriya geografiyasi",
+              "check": "Kanal nomidan tashqari, auditoriya joylashuviga doir mavjud dalilni va bu ma'lumot qanday olinganini tekshirish.",
+              "why": "Shahar nomi mahalliy auditoriyani isbotlamaydi. Telegram Ads orqali aynan shahar bo'yicha tanlash mumkinligini oldindan va'da qilmaymiz."
+            },
+            {
+              "criterion": "Matn va havola ochadigan sahifa",
+              "check": "Taklif, reklama tili, chaqiriq va o'tish sahifasidagi shartlarni bir-biriga solishtirish.",
+              "why": "Foydalanuvchi havolani ochgach reklamada aytilgan ishni ortiqcha izlanmasdan bajara olishi kerak."
+            },
+            {
+              "criterion": "Natijani o'lchash",
+              "check": "Har bir manba uchun alohida havola, mavjud statistika va murojaatni hisobga olish tartibini kelishish.",
+              "why": "Ko'rsatish, post ko'rilishi, o'tish va tasdiqlangan murojaat alohida natijalardir. Ularni bitta raqamga qo'shmaymiz."
+            },
+            {
+              "criterion": "Taklifning aniqligi",
+              "check": "Material, o'lcham va suratdagi mahsulot tarkibini ochiladigan sahifada tushuntirish.",
+              "why": "Rasmga qiziqish hali hisob tayyorlash uchun yetarli ma'lumot degani emas."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Vazifa va chegaralar",
+              "deliverable": "Taklif, xizmat hududi, asosiy maqsad va tekshiriladigan taxminlar yozilgan reja.",
+              "approval": "Buyurtmachi xizmat shartlari va murojaatga javob beradigan mas'ulni tasdiqlaydi."
+            },
+            {
+              "stage": "Format va xarajatlar",
+              "deliverable": "Telegram Ads hamda bevosita kanal postlari uchun alohida variantlar; media, tayyorlash va boshqarish xarajatlari ajratilgan hisob.",
+              "approval": "Buyurtmachi xarajat chegarasini, ijrochi esa platforma yoki kanalning amaldagi shartlarini tekshiradi."
+            },
+            {
+              "stage": "Matn, sahifa va tekshiruv",
+              "deliverable": "Reklama matni, ochiladigan sahifa va sinov havolalari. Moderatsiya uchun material topshiradigan hamda tuzatadigan mas'ul belgilanadi.",
+              "approval": "Buyurtmachi mahsulot haqidagi faktlarni tasdiqlaydi. Telegram Ads qarorini platforma, bevosita postni kanal egasi ko'rib chiqadi; tasdiq kafolatlanmaydi."
+            },
+            {
+              "stage": "Joylashtirish va hisobot",
+              "deliverable": "Kelishilgan davrdagi mavjud statistika, manbalar bo'yicha murojaatlar va keyingi sinov uchun tavsiyalar.",
+              "approval": "Mas'ullar ishga tushirishni kelishadi, buyurtmachi esa qaysi murojaatlar tegishli ekanini tekshiradi."
+            },
+            {
+              "stage": "Hisob so'rovini tayyorlash",
+              "deliverable": "O'lcham, material va yetkazish manzilini so'raydigan savollar; hisobga tayyor murojaat belgisi.",
+              "approval": "Sotuv bo'yicha mas'ul dastlabki hisob uchun kerakli ma'lumotlar ro'yxatini tasdiqlaydi."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Mebel suratini bosganlarni buyurtmachi deb hisoblaymizmi?",
+              "a": "Yo'q. O'tish, namuna ko'rishga yozilish va hisobga yetarli ma'lumot yuborish turli bosqichlardir. Hisobotda ularni ajrating. Narx yoki tayyorlash muddatini reklamada berishdan oldin aynan qaysi material va buyurtmaga tegishli ekanini tasdiqlang."
+            },
+            {
+              "q": "Telegram Ads va kanaldagi pulli post o'rtasida qanday farq bor?",
+              "a": "Telegram Ads rasmiy reklama platformasi orqali rejalashtiriladi. Bevosita postning sanasi, matni va joylashtirish shartlari kanal egasi bilan kelishiladi. Bir format uchun berilgan rozilik ikkinchi formatni avtomatik tasdiqlamaydi; ularning xarajat va hisobotlarini alohida ko'rsatish kerak."
+            },
+            {
+              "q": "Ikki variantning xarajatini qanday solishtirish mumkin?",
+              "a": "Bir xil valyuta va davrni tanlang. CPM mingta ko'rsatish uchun xarajatni bildiradi. Telegram Ads byudjeti va CPM orqali hisobiy ko'rsatishlar, post narxi va kutilgan ko'rilishlar orqali esa kanal uchun hisobiy CPM olinadi. Ko'rsatish bilan post ko'rilishi bir xil o'lchov emas. Qo'shimcha xarajatlarni alohida kiriting. Bu hisob noyob auditoriya yoki sotuv prognozi emas."
+            },
+            {
+              "q": "Ishni boshlash uchun tayyor kanal kerakmi?",
+              "a": "Avval foydalanuvchi havoladan keyin qayerga borishi va nima qilishi aniqlanadi. Tanlangan format uchun qaysi manzilga havola berish mumkinligi amaldagi qoidalardan tekshiriladi. Kanal yoki boshqa o'tish sahifasida taklif, aloqa usuli va murojaatga javob beradigan mas'ul tayyor bo'lishi kerak."
+            }
+          ],
+          "briefPrompts": [
+            "Qaysi mebel turi reklama qilinadi va suratdagi tarkib nimalardan iborat?",
+            "Dastlabki hisob uchun zarur o'lchamlar va material variantlarini yozing.",
+            "Namangan shahri bilan viloyat bo'yicha o'lchov va yetkazib berish shartlarini ajrating.",
+            "Namuna ko'rish yoki o'lchov vaqtini kim tasdiqlaydi?",
+            "Tayyor suratlar, foydalanishga ruxsat va taklif shartlarini tekshiring.",
+            "Reklama davri, xarajat chegarasi va hisobga tayyor murojaat mezonini belgilang."
+          ]
+        },
+        "ru": {
+          "title": "Telegram-реклама в Намангане: мебель на заказ | Muna Media",
+          "description": "Telegram Ads и платные публикации для бизнеса в Намангане: пример мебельного предложения, запись на просмотр, территория и отбор заявок на расчет.",
+          "h1": "Планирование рекламы в Telegram в Намангане",
+          "intro": "Реклама мебели в Telegram должна объяснять следующий шаг после фотографии: посмотреть образцы, записаться на замер или запросить расчет. Для кампании в Намангане выберите одно основное действие. Для обсуждения с Muna Media подготовьте описание изделия, условия изготовления и порядок приема обращений, чтобы сравнение форматов опиралось на задачу продаж.",
+          "localContext": {
+            "heading": "Разные условия для города и Наманганской области",
+            "text": "Город Наманган расположен в Наманганской области. Его название в объявлении не означает, что замер и доставка доступны по всей области. Отдельно укажите место просмотра образцов, территорию выезда замерщика и границы доставки. Эти вопросы стоит решить до подбора каналов: иначе реклама предложит одинаковые условия заказам, которые бизнес обслуживает по-разному."
+          },
+          "scenario": {
+            "heading": "Пример планирования: запрос расчета мебели на заказ",
+            "text": "Предлагаемый пример планирования: продавец мебели на заказ в Намангане собирает запросы на расчет кухни. Реклама показывает изделие и объясняет, что входит в изображенную комплектацию. Клиент отправляет размеры и пожелания к материалу; специалист уточняет детали перед расчетом. Запись на просмотр образцов учитывают отдельно. Сценарий не описывает выполненный проект и не заявляет результаты продаж.",
+            "questions": [
+              "Для первого расчета достаточно примерных размеров или сначала нужен замер?",
+              "Что из изображенного на фотографии входит в предложение, а что выбирают отдельно?",
+              "Для какой территории подтверждены просмотр, замер и доставка?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Официальная Telegram Ads",
+              "check": "Проверить актуальные форматы, допустимые ссылки, настройки аудитории и условия оплаты в рекламном кабинете.",
+              "why": "Реклама через платформу и пост, купленный у владельца канала, имеют разные условия размещения."
+            },
+            {
+              "criterion": "Прямое платное размещение в канале",
+              "check": "Запросить период статистики, дату публикации, срок сохранения поста, условия правок и удаления.",
+              "why": "Число подписчиков само по себе не доказывает будущие просмотры поста или покупки."
+            },
+            {
+              "criterion": "География аудитории",
+              "check": "Проверить доступные сведения о местоположении читателей и способ их получения, а не только название канала.",
+              "why": "Название города не подтверждает местную аудиторию. Возможность точного выбора города в Telegram Ads заранее не обещаем."
+            },
+            {
+              "criterion": "Креатив и посадочная страница",
+              "check": "Сопоставить предложение, язык объявления, призыв к действию и условия на странице перехода.",
+              "why": "После клика человек должен понимать, как выполнить обещанное действие и какие ограничения действуют."
+            },
+            {
+              "criterion": "Измерение",
+              "check": "Согласовать отдельные ссылки для источников, доступную статистику и порядок учета обращений.",
+              "why": "Показы, просмотры поста, переходы и подтвержденные заявки обозначают разные действия. Их нельзя складывать в один результат."
+            },
+            {
+              "criterion": "Полнота предложения",
+              "check": "Объяснить материалы, размеры и комплектацию изделия на странице перехода.",
+              "why": "Интерес к фотографии еще не дает сведений, необходимых для подготовки расчета."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Задача и границы",
+              "deliverable": "План с предложением, территорией обслуживания, основной целью и гипотезами для проверки.",
+              "approval": "Заказчик подтверждает условия услуги и назначает ответственного за обращения."
+            },
+            {
+              "stage": "Форматы и расходы",
+              "deliverable": "Отдельные варианты Telegram Ads и прямых постов; расчет с разделением медиабюджета, подготовки и ведения.",
+              "approval": "Заказчик согласует предел расходов, исполнитель проверяет актуальные условия платформы или канала."
+            },
+            {
+              "stage": "Креатив, переход и проверка",
+              "deliverable": "Тексты, посадочная страница и тестовые ссылки. Назначены ответственные за подачу на модерацию и исправления.",
+              "approval": "Заказчик подтверждает факты о продукте. Решение по Telegram Ads принимает платформа, по прямому посту согласование идет с каналом; одобрение не гарантируется."
+            },
+            {
+              "stage": "Размещение и отчет",
+              "deliverable": "Доступная статистика за согласованный период, обращения по источникам и предложения для следующего теста.",
+              "approval": "Ответственные согласуют запуск, заказчик проверяет, какие обращения соответствуют задаче."
+            },
+            {
+              "stage": "Подготовка заявки на расчет",
+              "deliverable": "Вопросы о размерах, материале и адресе доставки; признак обращения, готового к расчету.",
+              "approval": "Ответственный за продажи утверждает сведения, необходимые для предварительного предложения."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Можно ли считать переходы по фотографии заявками на мебель?",
+              "a": "Нет. Переход, запись на просмотр и передача достаточных данных для расчета являются разными этапами. Показывайте их отдельно. Прежде чем указывать цену или срок изготовления в рекламе, подтвердите, к каким материалам и условиям заказа они относятся."
+            },
+            {
+              "q": "Чем Telegram Ads отличается от платного поста в канале?",
+              "a": "Telegram Ads планируют через официальную рекламную платформу. Дату, текст и условия прямой публикации согласуют с владельцем канала. Согласование одного формата не означает автоматического допуска другого. Расходы и отчетность по двум способам размещения нужно показывать отдельно."
+            },
+            {
+              "q": "Как сравнить расходы на два формата?",
+              "a": "Выберите одну валюту и одинаковый период оценки. CPM означает стоимость тысячи показов. Бюджет и CPM для Telegram Ads позволяют рассчитать условные показы. Цена прямого поста и ожидаемые просмотры дают его условный CPM. Показы и просмотры поста не являются одинаковыми измерениями. Подготовку и прочие расходы учитывайте отдельно. Расчет не прогнозирует уникальную аудиторию или продажи."
+            },
+            {
+              "q": "Нужен ли готовый канал до начала работы?",
+              "a": "Сначала определяют, куда человек перейдет из рекламы и что должен там сделать. Допустимый адрес перехода проверяют по актуальным правилам выбранного формата. В канале или на другой посадочной странице должны быть понятное предложение, способ связи и ответственный за ответы."
+            }
+          ],
+          "briefPrompts": [
+            "Укажите вид мебели и точную комплектацию изделия на фотографии.",
+            "Перечислите размеры и варианты материалов, необходимые для первого расчета.",
+            "Разделите условия замера и доставки для Намангана и области.",
+            "Кто подтверждает время просмотра образцов или выезда замерщика?",
+            "Проверьте готовые фотографии, разрешение на их использование и условия предложения.",
+            "Задайте период, предел расходов и критерий готовности обращения к расчету."
+          ]
+        }
+      }
+    },
+    {
+      "cityId": "samarqand",
+      "locales": {
+        "uz": {
+          "title": "Samarqandda Telegram reklama: ochiq dars | Muna Media",
+          "description": "Samarqand uchun Telegram Ads va kanallardagi reklama rejasi: ochiq darsga yozilish, til, manzil, guruh sig'imi va qatnashishni hisobga olish.",
+          "h1": "Samarqandda Telegram reklama kampaniyasini rejalashtirish",
+          "intro": "Ochiq dars reklamasi ro'yxatdan o'tish bilan tugamaydi. Qatnashuvchi vaqt va manzilni tushunishi, markaz esa arizani tasdiqlashi kerak. Samarqanddagi loyiha uchun Telegram Ads va kanallardagi pulli postlarni tanlashdan oldin shu yo'lni belgilang. Muna Media bilan muhokamada dars maqsadi, o'qitish tili va qabul chegarasi asosiy ma'lumot bo'ladi.",
+          "localContext": {
+            "heading": "Samarqanddagi dars manzili va qatnashish shakli",
+            "text": "Samarqand shahri Samarqand viloyatida joylashgan. Shahardagi yuzma-yuz dars bilan viloyatdan masofadan qatnashish bir xil taklif emas. Reklamada aniq manzil beriladimi, onlayn ishtirok bormi va kim uchun qaysi variant ochiq ekanini buyurtmachi belgilaydi. Kanal tanlashda til va mavzuni ham tekshiring; shahar nomiga qarab auditoriyaning tilini yoki qatnashishga tayyorligini taxmin qilmang."
+          },
+          "scenario": {
+            "heading": "Rejalashtirish misoli: ochiq darsga ro'yxatdan o'tish",
+            "text": "Taklif etilayotgan rejalashtirish misoli: Samarqanddagi o'quv markazi kattalar uchun ochiq darsga yozilishlarni yig'adi. Sahifada dars mazmuni, sanasi, tili va qatnashish shartlari tushuntiriladi. Ro'yxatni tasdiqlash hamda eslatma yuborish tartibi oldindan kelishiladi. Natijada ariza, tasdiqlangan joy va haqiqiy qatnashish alohida hisoblanadi. Bu o'tkazilgan kampaniya yoki ta'lim natijasi haqidagi da'vo emas.",
+            "questions": [
+              "Dars qaysi tilda va qanday boshlang'ich tayyorgarlikdagi qatnashuvchilar uchun o'tadi?",
+              "Joylar tugasa reklama va ro'yxatga olishni kim to'xtatadi?",
+              "Ariza yuborish, joyni tasdiqlash va darsga kelish qanday ajratib hisoblanadi?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Rasmiy Telegram Ads",
+              "check": "Reklama kabinetidagi amaldagi format, havola, auditoriyani tanlash imkoniyatlari va to'lov shartlarini tekshirish.",
+              "why": "Platformadagi reklama bilan kanal egasidan sotib olinadigan postning shartlari bir xil emas."
+            },
+            {
+              "criterion": "Kanalga bevosita pulli joylashtirish",
+              "check": "Kanal egasidan statistika davri, post sanasi, lentada turish muddati, tahrir va o'chirish shartlarini so'rash.",
+              "why": "Obunachilar sonining o'zi postni qancha odam ko'rishini yoki xarid qilishini ko'rsatmaydi."
+            },
+            {
+              "criterion": "Auditoriya geografiyasi",
+              "check": "Kanal nomidan tashqari, auditoriya joylashuviga doir mavjud dalilni va bu ma'lumot qanday olinganini tekshirish.",
+              "why": "Shahar nomi mahalliy auditoriyani isbotlamaydi. Telegram Ads orqali aynan shahar bo'yicha tanlash mumkinligini oldindan va'da qilmaymiz."
+            },
+            {
+              "criterion": "Matn va havola ochadigan sahifa",
+              "check": "Taklif, reklama tili, chaqiriq va o'tish sahifasidagi shartlarni bir-biriga solishtirish.",
+              "why": "Foydalanuvchi havolani ochgach reklamada aytilgan ishni ortiqcha izlanmasdan bajara olishi kerak."
+            },
+            {
+              "criterion": "Natijani o'lchash",
+              "check": "Har bir manba uchun alohida havola, mavjud statistika va murojaatni hisobga olish tartibini kelishish.",
+              "why": "Ko'rsatish, post ko'rilishi, o'tish va tasdiqlangan murojaat alohida natijalardir. Ularni bitta raqamga qo'shmaymiz."
+            },
+            {
+              "criterion": "Sana va qabul sig'imi",
+              "check": "Dars jadvali, mavjud joylar va reklama to'xtatiladigan holatni yozish.",
+              "why": "Joy tugagandan keyin ham qabul davom etayotgandek ko'rinadigan post mijozni chalg'itadi."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Vazifa va chegaralar",
+              "deliverable": "Taklif, xizmat hududi, asosiy maqsad va tekshiriladigan taxminlar yozilgan reja.",
+              "approval": "Buyurtmachi xizmat shartlari va murojaatga javob beradigan mas'ulni tasdiqlaydi."
+            },
+            {
+              "stage": "Format va xarajatlar",
+              "deliverable": "Telegram Ads hamda bevosita kanal postlari uchun alohida variantlar; media, tayyorlash va boshqarish xarajatlari ajratilgan hisob.",
+              "approval": "Buyurtmachi xarajat chegarasini, ijrochi esa platforma yoki kanalning amaldagi shartlarini tekshiradi."
+            },
+            {
+              "stage": "Matn, sahifa va tekshiruv",
+              "deliverable": "Reklama matni, ochiladigan sahifa va sinov havolalari. Moderatsiya uchun material topshiradigan hamda tuzatadigan mas'ul belgilanadi.",
+              "approval": "Buyurtmachi mahsulot haqidagi faktlarni tasdiqlaydi. Telegram Ads qarorini platforma, bevosita postni kanal egasi ko'rib chiqadi; tasdiq kafolatlanmaydi."
+            },
+            {
+              "stage": "Joylashtirish va hisobot",
+              "deliverable": "Kelishilgan davrdagi mavjud statistika, manbalar bo'yicha murojaatlar va keyingi sinov uchun tavsiyalar.",
+              "approval": "Mas'ullar ishga tushirishni kelishadi, buyurtmachi esa qaysi murojaatlar tegishli ekanini tekshiradi."
+            },
+            {
+              "stage": "Qatnashuvni tasdiqlash",
+              "deliverable": "Ariza, tasdiqlangan joy va qatnashish uchun alohida belgilar; to'lgan guruhga javob matni.",
+              "approval": "Markaz mas'uli jadval, qatnashish shartlari va qabulni yopish tartibini tasdiqlaydi."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Ko'p ro'yxatdan o'tishning o'zi dars natijasini ko'rsatadimi?",
+              "a": "Yo'q. Ariza topshirgan, joyini tasdiqlagan va kelgan odamlarni ajratish kerak. Agar keyingi maqsad kursga yozilish bo'lsa, uni ham alohida kuzating. Ochiq darsga qiziqishni o'qish natijasi yoki to'langan kurs bilan tenglashtirmang."
+            },
+            {
+              "q": "Telegram Ads va kanaldagi pulli post o'rtasida qanday farq bor?",
+              "a": "Telegram Ads rasmiy reklama platformasi orqali rejalashtiriladi. Bevosita postning sanasi, matni va joylashtirish shartlari kanal egasi bilan kelishiladi. Bir format uchun berilgan rozilik ikkinchi formatni avtomatik tasdiqlamaydi; ularning xarajat va hisobotlarini alohida ko'rsatish kerak."
+            },
+            {
+              "q": "Ikki variantning xarajatini qanday solishtirish mumkin?",
+              "a": "Bir xil valyuta va davrni tanlang. CPM mingta ko'rsatish uchun xarajatni bildiradi. Telegram Ads byudjeti va CPM orqali hisobiy ko'rsatishlar, post narxi va kutilgan ko'rilishlar orqali esa kanal uchun hisobiy CPM olinadi. Ko'rsatish bilan post ko'rilishi bir xil o'lchov emas. Qo'shimcha xarajatlarni alohida kiriting. Bu hisob noyob auditoriya yoki sotuv prognozi emas."
+            },
+            {
+              "q": "Ishni boshlash uchun tayyor kanal kerakmi?",
+              "a": "Avval foydalanuvchi havoladan keyin qayerga borishi va nima qilishi aniqlanadi. Tanlangan format uchun qaysi manzilga havola berish mumkinligi amaldagi qoidalardan tekshiriladi. Kanal yoki boshqa o'tish sahifasida taklif, aloqa usuli va murojaatga javob beradigan mas'ul tayyor bo'lishi kerak."
+            }
+          ],
+          "briefPrompts": [
+            "Dars mavzusi, tili va qatnashuvchining kerakli tayyorgarligini yozing.",
+            "Samarqanddagi manzilni, sana va vaqtni tasdiqlang; masofaviy qatnashish bo'lsa alohida belgilang.",
+            "Mavjud joylar va qabulni yopishga mas'ul kishini ko'rsating.",
+            "Arizaga javob berish va qatnashishni tasdiqlash tartibini yozing.",
+            "Reklama matnida qaysi ta'lim va'dalarini berish mumkinligini tekshiring.",
+            "Reklama xarajati chegarasi va o'lchanadigan yakuniy harakatni belgilang."
+          ]
+        },
+        "ru": {
+          "title": "Telegram-реклама в Самарканде: открытый урок | Muna Media",
+          "description": "Telegram Ads и реклама в каналах для Самарканда: запись на открытый урок, язык, адрес, вместимость группы и учет фактического участия.",
+          "h1": "Планирование рекламной кампании в Telegram в Самарканде",
+          "intro": "Реклама открытого урока не заканчивается регистрацией. Участник должен понять время и адрес, а центр должен подтвердить запись. Для проекта в Самарканде опишите этот путь до выбора Telegram Ads или платных публикаций в каналах. При обсуждении с Muna Media понадобятся цель занятия, язык обучения и ограничения приема.",
+          "localContext": {
+            "heading": "Адрес занятия в Самарканде и формат участия",
+            "text": "Город Самарканд расположен в Самаркандской области. Очное занятие в городе и дистанционное участие из области являются разными предложениями. Заказчик определяет, какой адрес указать, есть ли онлайн-формат и кому он доступен. При выборе канала отдельно проверяют язык и тематику: название города не позволяет определить язык читателей или их готовность прийти на занятие."
+          },
+          "scenario": {
+            "heading": "Пример планирования: регистрация на открытый урок",
+            "text": "Предлагаемый пример планирования: учебный центр в Самарканде собирает записи взрослых на открытый урок. Страница объясняет содержание, дату, язык и условия участия. Порядок подтверждения места и напоминания согласуют заранее. В учете разделяют заявку, подтвержденное место и фактическое посещение. Это не проведенная кампания и не заявление об образовательных результатах.",
+            "questions": [
+              "На каком языке проходит занятие и какая подготовка нужна участнику?",
+              "Кто останавливает рекламу и регистрацию, если свободных мест больше нет?",
+              "Как отдельно учитывать заявку, подтверждение места и посещение?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Официальная Telegram Ads",
+              "check": "Проверить актуальные форматы, допустимые ссылки, настройки аудитории и условия оплаты в рекламном кабинете.",
+              "why": "Реклама через платформу и пост, купленный у владельца канала, имеют разные условия размещения."
+            },
+            {
+              "criterion": "Прямое платное размещение в канале",
+              "check": "Запросить период статистики, дату публикации, срок сохранения поста, условия правок и удаления.",
+              "why": "Число подписчиков само по себе не доказывает будущие просмотры поста или покупки."
+            },
+            {
+              "criterion": "География аудитории",
+              "check": "Проверить доступные сведения о местоположении читателей и способ их получения, а не только название канала.",
+              "why": "Название города не подтверждает местную аудиторию. Возможность точного выбора города в Telegram Ads заранее не обещаем."
+            },
+            {
+              "criterion": "Креатив и посадочная страница",
+              "check": "Сопоставить предложение, язык объявления, призыв к действию и условия на странице перехода.",
+              "why": "После клика человек должен понимать, как выполнить обещанное действие и какие ограничения действуют."
+            },
+            {
+              "criterion": "Измерение",
+              "check": "Согласовать отдельные ссылки для источников, доступную статистику и порядок учета обращений.",
+              "why": "Показы, просмотры поста, переходы и подтвержденные заявки обозначают разные действия. Их нельзя складывать в один результат."
+            },
+            {
+              "criterion": "Дата и вместимость",
+              "check": "Зафиксировать расписание, свободные места и условие остановки рекламы.",
+              "why": "Сохранившийся пост не должен создавать впечатление открытого приема после заполнения группы."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Задача и границы",
+              "deliverable": "План с предложением, территорией обслуживания, основной целью и гипотезами для проверки.",
+              "approval": "Заказчик подтверждает условия услуги и назначает ответственного за обращения."
+            },
+            {
+              "stage": "Форматы и расходы",
+              "deliverable": "Отдельные варианты Telegram Ads и прямых постов; расчет с разделением медиабюджета, подготовки и ведения.",
+              "approval": "Заказчик согласует предел расходов, исполнитель проверяет актуальные условия платформы или канала."
+            },
+            {
+              "stage": "Креатив, переход и проверка",
+              "deliverable": "Тексты, посадочная страница и тестовые ссылки. Назначены ответственные за подачу на модерацию и исправления.",
+              "approval": "Заказчик подтверждает факты о продукте. Решение по Telegram Ads принимает платформа, по прямому посту согласование идет с каналом; одобрение не гарантируется."
+            },
+            {
+              "stage": "Размещение и отчет",
+              "deliverable": "Доступная статистика за согласованный период, обращения по источникам и предложения для следующего теста.",
+              "approval": "Ответственные согласуют запуск, заказчик проверяет, какие обращения соответствуют задаче."
+            },
+            {
+              "stage": "Подтверждение участия",
+              "deliverable": "Отдельные статусы заявки, подтвержденного места и посещения; ответ на запрос при заполненной группе.",
+              "approval": "Ответственный центра подтверждает расписание, условия участия и порядок закрытия приема."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Достаточно ли числа регистраций для оценки открытого урока?",
+              "a": "Нет. Разделяйте людей, подавших заявку, подтвердивших место и пришедших на занятие. Если дальнейшая цель состоит в записи на курс, учитывайте ее отдельно. Интерес к открытому уроку не равен образовательному результату или оплате курса."
+            },
+            {
+              "q": "Чем Telegram Ads отличается от платного поста в канале?",
+              "a": "Telegram Ads планируют через официальную рекламную платформу. Дату, текст и условия прямой публикации согласуют с владельцем канала. Согласование одного формата не означает автоматического допуска другого. Расходы и отчетность по двум способам размещения нужно показывать отдельно."
+            },
+            {
+              "q": "Как сравнить расходы на два формата?",
+              "a": "Выберите одну валюту и одинаковый период оценки. CPM означает стоимость тысячи показов. Бюджет и CPM для Telegram Ads позволяют рассчитать условные показы. Цена прямого поста и ожидаемые просмотры дают его условный CPM. Показы и просмотры поста не являются одинаковыми измерениями. Подготовку и прочие расходы учитывайте отдельно. Расчет не прогнозирует уникальную аудиторию или продажи."
+            },
+            {
+              "q": "Нужен ли готовый канал до начала работы?",
+              "a": "Сначала определяют, куда человек перейдет из рекламы и что должен там сделать. Допустимый адрес перехода проверяют по актуальным правилам выбранного формата. В канале или на другой посадочной странице должны быть понятное предложение, способ связи и ответственный за ответы."
+            }
+          ],
+          "briefPrompts": [
+            "Опишите тему урока, язык и необходимую подготовку участника.",
+            "Подтвердите адрес в Самарканде, дату и время; отдельно обозначьте дистанционный формат, если он предусмотрен.",
+            "Укажите число доступных мест и ответственного за закрытие приема.",
+            "Опишите порядок ответа на заявку и подтверждения участия.",
+            "Проверьте, какие образовательные обещания допустимо давать в тексте.",
+            "Задайте предел расходов на рекламу и итоговое действие для измерения."
+          ]
+        }
+      }
+    },
+    {
+      "cityId": "andijon",
+      "locales": {
+        "uz": {
+          "title": "Andijonda Telegram reklama: ehtiyot qismlar | Muna Media",
+          "description": "Andijon uchun Telegram Ads va kanal postlarini rejalashtirish: ehtiyot qism mosligi, buyurtma, olib ketish hududi va reklama manbalarini solishtirish.",
+          "h1": "Andijonda Telegram Ads va kanallarda reklama",
+          "intro": "Ehtiyot qism reklamasi qiziqish bilan birga moslikni ham tekshirishi kerak. Andijondagi sotuvchi uchun avval mijozdan qaysi ma'lumotlar olinishi va qism borligini kim tasdiqlashi belgilanadi. Muna Media bilan reja muhokamasida Telegram Ads va bevosita kanal postlari shu tartibga bog'lanadi: reklamadagi bosish emas, tekshirilgan buyurtma asosiy harakat bo'lishi mumkin.",
+          "localContext": {
+            "heading": "Shahardan olib ketish va viloyatga jo'natish",
+            "text": "Andijon shahri Andijon viloyatida joylashgan. Shahardagi topshirish nuqtasi bilan viloyatga jo'natish shartlarini aralashtirmang. Reklamada olib ketish manzili va jo'natish imkoniyati faqat sotuvchi tasdiqlagan chegarada beriladi. Kanalning nomi esa xaridorning shu manzilga bora olishini isbotlamaydi. Rejada joylashuvni emas, buyurtmani qanday topshirishni ham tekshiring."
+          },
+          "scenario": {
+            "heading": "Rejalashtirish misoli: mos ehtiyot qismni so'rash",
+            "text": "Taklif etilayotgan rejalashtirish misoli: Andijondagi ehtiyot qismlar do'koni ma'lum mahsulot guruhi bo'yicha so'rov yig'adi. Mijoz avtomobil modeli, ishlab chiqarilgan yili va mavjud qism kodini yuboradi. Sotuvchi moslik hamda qoldiqni tekshirgach, olib ketish yoki jo'natish shartini aytadi. Tasdiqlanmagan moslikni reklamada kafolat sifatida ko'rsatmaymiz. Misol bajarilgan kampaniya yoki sotuv natijasi emas.",
+            "questions": [
+              "Moslikni tekshirish uchun model va yildan tashqari qaysi kod yoki surat kerak?",
+              "Mahsulot mavjudligini kim tekshiradi va qoldiq o'zgarsa e'lonni kim yangilaydi?",
+              "Shahardan olib ketish bilan viloyatga jo'natishda qaysi shartlar farq qiladi?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Rasmiy Telegram Ads",
+              "check": "Reklama kabinetidagi amaldagi format, havola, auditoriyani tanlash imkoniyatlari va to'lov shartlarini tekshirish.",
+              "why": "Platformadagi reklama bilan kanal egasidan sotib olinadigan postning shartlari bir xil emas."
+            },
+            {
+              "criterion": "Kanalga bevosita pulli joylashtirish",
+              "check": "Kanal egasidan statistika davri, post sanasi, lentada turish muddati, tahrir va o'chirish shartlarini so'rash.",
+              "why": "Obunachilar sonining o'zi postni qancha odam ko'rishini yoki xarid qilishini ko'rsatmaydi."
+            },
+            {
+              "criterion": "Auditoriya geografiyasi",
+              "check": "Kanal nomidan tashqari, auditoriya joylashuviga doir mavjud dalilni va bu ma'lumot qanday olinganini tekshirish.",
+              "why": "Shahar nomi mahalliy auditoriyani isbotlamaydi. Telegram Ads orqali aynan shahar bo'yicha tanlash mumkinligini oldindan va'da qilmaymiz."
+            },
+            {
+              "criterion": "Matn va havola ochadigan sahifa",
+              "check": "Taklif, reklama tili, chaqiriq va o'tish sahifasidagi shartlarni bir-biriga solishtirish.",
+              "why": "Foydalanuvchi havolani ochgach reklamada aytilgan ishni ortiqcha izlanmasdan bajara olishi kerak."
+            },
+            {
+              "criterion": "Natijani o'lchash",
+              "check": "Har bir manba uchun alohida havola, mavjud statistika va murojaatni hisobga olish tartibini kelishish.",
+              "why": "Ko'rsatish, post ko'rilishi, o'tish va tasdiqlangan murojaat alohida natijalardir. Ularni bitta raqamga qo'shmaymiz."
+            },
+            {
+              "criterion": "Moslik va qoldiq",
+              "check": "Reklama qilinadigan mahsulot guruhini, tekshirish savollarini va mavjudlikni yangilash tartibini kelishish.",
+              "why": "Ko'p o'tish mos kelmaydigan qismlar haqida murojaatlarni ham ko'paytirishi mumkin."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Vazifa va chegaralar",
+              "deliverable": "Taklif, xizmat hududi, asosiy maqsad va tekshiriladigan taxminlar yozilgan reja.",
+              "approval": "Buyurtmachi xizmat shartlari va murojaatga javob beradigan mas'ulni tasdiqlaydi."
+            },
+            {
+              "stage": "Format va xarajatlar",
+              "deliverable": "Telegram Ads hamda bevosita kanal postlari uchun alohida variantlar; media, tayyorlash va boshqarish xarajatlari ajratilgan hisob.",
+              "approval": "Buyurtmachi xarajat chegarasini, ijrochi esa platforma yoki kanalning amaldagi shartlarini tekshiradi."
+            },
+            {
+              "stage": "Matn, sahifa va tekshiruv",
+              "deliverable": "Reklama matni, ochiladigan sahifa va sinov havolalari. Moderatsiya uchun material topshiradigan hamda tuzatadigan mas'ul belgilanadi.",
+              "approval": "Buyurtmachi mahsulot haqidagi faktlarni tasdiqlaydi. Telegram Ads qarorini platforma, bevosita postni kanal egasi ko'rib chiqadi; tasdiq kafolatlanmaydi."
+            },
+            {
+              "stage": "Joylashtirish va hisobot",
+              "deliverable": "Kelishilgan davrdagi mavjud statistika, manbalar bo'yicha murojaatlar va keyingi sinov uchun tavsiyalar.",
+              "approval": "Mas'ullar ishga tushirishni kelishadi, buyurtmachi esa qaysi murojaatlar tegishli ekanini tekshiradi."
+            },
+            {
+              "stage": "Mahsulot so'rovini tekshirish",
+              "deliverable": "Model, yil va qism kodi uchun savollar; mosligi tekshirilgan va bajarilgan buyurtmalarning alohida hisobi.",
+              "approval": "Sotuvchi mahsulot haqidagi ma'lumot, qoldiq va topshirish shartlarini tasdiqlaydi."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Barcha avtomobillarga mos degan e'lon ishlatsa bo'ladimi?",
+              "a": "Bunday keng va'dani tasdiqsiz bermang. Reklamada mahsulot guruhini aytib, moslikni sotuvchi tekshirishini tushuntirish foydaliroq. Hisobotda oddiy narx savoli, mosligi tasdiqlangan so'rov va topshirilgan buyurtmani alohida ko'rsating."
+            },
+            {
+              "q": "Telegram Ads va kanaldagi pulli post o'rtasida qanday farq bor?",
+              "a": "Telegram Ads rasmiy reklama platformasi orqali rejalashtiriladi. Bevosita postning sanasi, matni va joylashtirish shartlari kanal egasi bilan kelishiladi. Bir format uchun berilgan rozilik ikkinchi formatni avtomatik tasdiqlamaydi; ularning xarajat va hisobotlarini alohida ko'rsatish kerak."
+            },
+            {
+              "q": "Ikki variantning xarajatini qanday solishtirish mumkin?",
+              "a": "Bir xil valyuta va davrni tanlang. CPM mingta ko'rsatish uchun xarajatni bildiradi. Telegram Ads byudjeti va CPM orqali hisobiy ko'rsatishlar, post narxi va kutilgan ko'rilishlar orqali esa kanal uchun hisobiy CPM olinadi. Ko'rsatish bilan post ko'rilishi bir xil o'lchov emas. Qo'shimcha xarajatlarni alohida kiriting. Bu hisob noyob auditoriya yoki sotuv prognozi emas."
+            },
+            {
+              "q": "Ishni boshlash uchun tayyor kanal kerakmi?",
+              "a": "Avval foydalanuvchi havoladan keyin qayerga borishi va nima qilishi aniqlanadi. Tanlangan format uchun qaysi manzilga havola berish mumkinligi amaldagi qoidalardan tekshiriladi. Kanal yoki boshqa o'tish sahifasida taklif, aloqa usuli va murojaatga javob beradigan mas'ul tayyor bo'lishi kerak."
+            }
+          ],
+          "briefPrompts": [
+            "Reklama qilinadigan ehtiyot qismlar va qabul qilinmaydigan so'rovlarni yozing.",
+            "Moslik uchun kerakli model, yil, kod yoki suratni belgilang.",
+            "Andijondagi olib ketish nuqtasi va viloyatga jo'natish chegaralarini tasdiqlang.",
+            "Qoldiqni tekshiradigan hamda reklama matnini yangilaydigan mas'ulni ko'rsating.",
+            "Almashtirish va qaytarish shartlarini sotuvchi bilan aniqlashtiring.",
+            "Reklama davri, xarajat chegarasi va tekshirilgan buyurtma mezonini yozing."
+          ]
+        },
+        "ru": {
+          "title": "Telegram-реклама в Андижане: автозапчасти | Muna Media",
+          "description": "Планирование Telegram Ads и постов в каналах для Андижана: совместимость запчасти, заявка, самовывоз, отправка и сравнение рекламных источников.",
+          "h1": "Telegram Ads и реклама в каналах в Андижане",
+          "intro": "Реклама запчастей должна помогать проверить совместимость, а не только собирать интерес. Для продавца в Андижане сначала определяют, какие сведения запросить у клиента и кто подтвердит наличие. При обсуждении с Muna Media рекламу Telegram Ads и прямые посты связывают с этим порядком: основным действием может стать проверенный заказ, а не клик.",
+          "localContext": {
+            "heading": "Самовывоз из города и отправка по области",
+            "text": "Город Андижан расположен в Андижанской области. Пункт выдачи в городе и отправка по области требуют разных условий. Адрес самовывоза и возможность отправки указывают только в границах, подтвержденных продавцом. Название канала не доказывает, что читатель может приехать по этому адресу. В плане нужно проверить не только географию, но и способ передачи заказа."
+          },
+          "scenario": {
+            "heading": "Пример планирования: запрос подходящей запчасти",
+            "text": "Предлагаемый пример планирования: магазин автозапчастей в Андижане собирает запросы по определенной товарной группе. Клиент отправляет модель автомобиля, год выпуска и имеющийся код детали. Продавец проверяет совместимость и остаток, затем сообщает условия самовывоза или отправки. Непроверенную совместимость не превращают в рекламную гарантию. Это не выполненная кампания и не заявление о продажах.",
+            "questions": [
+              "Какой код или фотография нужны для проверки помимо модели и года выпуска?",
+              "Кто подтверждает наличие и обновляет объявление при изменении остатков?",
+              "Чем отличаются условия самовывоза в городе и отправки по области?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Официальная Telegram Ads",
+              "check": "Проверить актуальные форматы, допустимые ссылки, настройки аудитории и условия оплаты в рекламном кабинете.",
+              "why": "Реклама через платформу и пост, купленный у владельца канала, имеют разные условия размещения."
+            },
+            {
+              "criterion": "Прямое платное размещение в канале",
+              "check": "Запросить период статистики, дату публикации, срок сохранения поста, условия правок и удаления.",
+              "why": "Число подписчиков само по себе не доказывает будущие просмотры поста или покупки."
+            },
+            {
+              "criterion": "География аудитории",
+              "check": "Проверить доступные сведения о местоположении читателей и способ их получения, а не только название канала.",
+              "why": "Название города не подтверждает местную аудиторию. Возможность точного выбора города в Telegram Ads заранее не обещаем."
+            },
+            {
+              "criterion": "Креатив и посадочная страница",
+              "check": "Сопоставить предложение, язык объявления, призыв к действию и условия на странице перехода.",
+              "why": "После клика человек должен понимать, как выполнить обещанное действие и какие ограничения действуют."
+            },
+            {
+              "criterion": "Измерение",
+              "check": "Согласовать отдельные ссылки для источников, доступную статистику и порядок учета обращений.",
+              "why": "Показы, просмотры поста, переходы и подтвержденные заявки обозначают разные действия. Их нельзя складывать в один результат."
+            },
+            {
+              "criterion": "Совместимость и остатки",
+              "check": "Согласовать товарную группу, проверочные вопросы и порядок обновления наличия.",
+              "why": "Рост переходов может увеличить и число запросов на неподходящие детали."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Задача и границы",
+              "deliverable": "План с предложением, территорией обслуживания, основной целью и гипотезами для проверки.",
+              "approval": "Заказчик подтверждает условия услуги и назначает ответственного за обращения."
+            },
+            {
+              "stage": "Форматы и расходы",
+              "deliverable": "Отдельные варианты Telegram Ads и прямых постов; расчет с разделением медиабюджета, подготовки и ведения.",
+              "approval": "Заказчик согласует предел расходов, исполнитель проверяет актуальные условия платформы или канала."
+            },
+            {
+              "stage": "Креатив, переход и проверка",
+              "deliverable": "Тексты, посадочная страница и тестовые ссылки. Назначены ответственные за подачу на модерацию и исправления.",
+              "approval": "Заказчик подтверждает факты о продукте. Решение по Telegram Ads принимает платформа, по прямому посту согласование идет с каналом; одобрение не гарантируется."
+            },
+            {
+              "stage": "Размещение и отчет",
+              "deliverable": "Доступная статистика за согласованный период, обращения по источникам и предложения для следующего теста.",
+              "approval": "Ответственные согласуют запуск, заказчик проверяет, какие обращения соответствуют задаче."
+            },
+            {
+              "stage": "Проверка товарного запроса",
+              "deliverable": "Вопросы о модели, годе и коде детали; отдельный учет проверенных запросов и выполненных заказов.",
+              "approval": "Продавец подтверждает данные товара, наличие и условия передачи заказа."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Можно ли написать, что запчасть подходит всем автомобилям?",
+              "a": "Не давайте такое широкое обещание без подтверждения. Полезнее указать товарную группу и объяснить проверку совместимости продавцом. В отчете разделяйте вопрос о цене, запрос с подтвержденной совместимостью и переданный клиенту заказ."
+            },
+            {
+              "q": "Чем Telegram Ads отличается от платного поста в канале?",
+              "a": "Telegram Ads планируют через официальную рекламную платформу. Дату, текст и условия прямой публикации согласуют с владельцем канала. Согласование одного формата не означает автоматического допуска другого. Расходы и отчетность по двум способам размещения нужно показывать отдельно."
+            },
+            {
+              "q": "Как сравнить расходы на два формата?",
+              "a": "Выберите одну валюту и одинаковый период оценки. CPM означает стоимость тысячи показов. Бюджет и CPM для Telegram Ads позволяют рассчитать условные показы. Цена прямого поста и ожидаемые просмотры дают его условный CPM. Показы и просмотры поста не являются одинаковыми измерениями. Подготовку и прочие расходы учитывайте отдельно. Расчет не прогнозирует уникальную аудиторию или продажи."
+            },
+            {
+              "q": "Нужен ли готовый канал до начала работы?",
+              "a": "Сначала определяют, куда человек перейдет из рекламы и что должен там сделать. Допустимый адрес перехода проверяют по актуальным правилам выбранного формата. В канале или на другой посадочной странице должны быть понятное предложение, способ связи и ответственный за ответы."
+            }
+          ],
+          "briefPrompts": [
+            "Перечислите рекламируемые запчасти и запросы, которые не принимаете.",
+            "Определите модель, год, код или фотографию, необходимые для проверки.",
+            "Подтвердите пункт самовывоза в Андижане и границы отправки по области.",
+            "Назначьте ответственных за проверку остатков и обновление объявления.",
+            "Уточните у продавца условия обмена и возврата.",
+            "Задайте период, предел расходов и критерий проверенного заказа."
+          ]
+        }
+      }
+    },
+    {
+      "cityId": "nukus",
+      "locales": {
+        "uz": {
+          "title": "Nukusda Telegram reklama: dastur namoyishi | Muna Media",
+          "description": "Nukus uchun Telegram Ads va kanal postlari: biznes dasturi namoyishi misolida auditoriya, til, xizmat hududi va mos murojaatlarni rejalashtirish.",
+          "h1": "Nukusda Telegram reklama va pulli kanal postlari",
+          "intro": "Biznes dasturi reklamasida obunachidan ko'ra vazifasi mos mijoz muhimroq. Nukus uchun Telegram rejasi dastur kimga kerakligi, namoyishda nima ko'rsatilishi va uchrashuvni kim o'tkazishini aniqlashdan boshlanadi. Muna Media bilan muhokamaga tayyorlash uchun rasmiy Telegram Ads va bevosita kanal postlarini alohida xarajat hamda alohida murojaat manbasi sifatida belgilang.",
+          "localContext": {
+            "heading": "Nukus va respublika bo'yicha xizmat chegarasi",
+            "text": "Nukus Qoraqalpog'iston Respublikasida joylashgan. Shahardagi uchrashuv bilan respublika bo'ylab masofaviy yordamni bir xil xizmat sifatida yozmang. Mijoz bilan qaysi tilda gaplashish va dasturda qaysi tillar mavjudligini buyurtmachi tasdiqlashi kerak. Qoraqalpoqcha material kerak bo'lsa, uni tayyorlash va tekshirishga alohida mas'ul belgilang; auditoriya tilini shahar nomidan taxmin qilmang."
+          },
+          "scenario": {
+            "heading": "Rejalashtirish misoli: ombor dasturini namoyish qilish",
+            "text": "Taklif etilayotgan rejalashtirish misoli: Nukusdagi savdo korxonalariga ombor hisobini yuritadigan dastur namoyishi taklif qilinadi. Reklama mahsulot kirimi va qoldiqni ko'rish kabi tasdiqlangan vazifalarni tushuntiradi. Qisqa savollar mijozning ish usuli va kerakli imkoniyatlarini aniqlaydi. Namoyish sanasi faqat mas'ul bilan kelishilgach tasdiqlanadi. Bu haqiqiy mijoz loyihasi yoki dastur samarasi haqidagi da'vo emas.",
+            "questions": [
+              "Namoyishda kim qatnashadi va u qaysi ish muammosini yechmoqchi?",
+              "Mijozga qaysi til, uchrashuv shakli va yordam tartibi kerak?",
+              "Reklamada aytiladigan qaysi vazifalar dasturda amalda ko'rsatiladi?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Rasmiy Telegram Ads",
+              "check": "Reklama kabinetidagi amaldagi format, havola, auditoriyani tanlash imkoniyatlari va to'lov shartlarini tekshirish.",
+              "why": "Platformadagi reklama bilan kanal egasidan sotib olinadigan postning shartlari bir xil emas."
+            },
+            {
+              "criterion": "Kanalga bevosita pulli joylashtirish",
+              "check": "Kanal egasidan statistika davri, post sanasi, lentada turish muddati, tahrir va o'chirish shartlarini so'rash.",
+              "why": "Obunachilar sonining o'zi postni qancha odam ko'rishini yoki xarid qilishini ko'rsatmaydi."
+            },
+            {
+              "criterion": "Auditoriya geografiyasi",
+              "check": "Kanal nomidan tashqari, auditoriya joylashuviga doir mavjud dalilni va bu ma'lumot qanday olinganini tekshirish.",
+              "why": "Shahar nomi mahalliy auditoriyani isbotlamaydi. Telegram Ads orqali aynan shahar bo'yicha tanlash mumkinligini oldindan va'da qilmaymiz."
+            },
+            {
+              "criterion": "Matn va havola ochadigan sahifa",
+              "check": "Taklif, reklama tili, chaqiriq va o'tish sahifasidagi shartlarni bir-biriga solishtirish.",
+              "why": "Foydalanuvchi havolani ochgach reklamada aytilgan ishni ortiqcha izlanmasdan bajara olishi kerak."
+            },
+            {
+              "criterion": "Natijani o'lchash",
+              "check": "Har bir manba uchun alohida havola, mavjud statistika va murojaatni hisobga olish tartibini kelishish.",
+              "why": "Ko'rsatish, post ko'rilishi, o'tish va tasdiqlangan murojaat alohida natijalardir. Ularni bitta raqamga qo'shmaymiz."
+            },
+            {
+              "criterion": "Mavzu va ish vazifasi",
+              "check": "Kanal mazmuni biznesdagi muammo bilan bog'liqmi va murojaatda bu ehtiyojni qanday tekshirish mumkinligini baholash.",
+              "why": "Keng auditoriyadagi ko'rilishlar qaror qabul qiladigan mijoz bilan uchrashuvga teng emas."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Vazifa va chegaralar",
+              "deliverable": "Taklif, xizmat hududi, asosiy maqsad va tekshiriladigan taxminlar yozilgan reja.",
+              "approval": "Buyurtmachi xizmat shartlari va murojaatga javob beradigan mas'ulni tasdiqlaydi."
+            },
+            {
+              "stage": "Format va xarajatlar",
+              "deliverable": "Telegram Ads hamda bevosita kanal postlari uchun alohida variantlar; media, tayyorlash va boshqarish xarajatlari ajratilgan hisob.",
+              "approval": "Buyurtmachi xarajat chegarasini, ijrochi esa platforma yoki kanalning amaldagi shartlarini tekshiradi."
+            },
+            {
+              "stage": "Matn, sahifa va tekshiruv",
+              "deliverable": "Reklama matni, ochiladigan sahifa va sinov havolalari. Moderatsiya uchun material topshiradigan hamda tuzatadigan mas'ul belgilanadi.",
+              "approval": "Buyurtmachi mahsulot haqidagi faktlarni tasdiqlaydi. Telegram Ads qarorini platforma, bevosita postni kanal egasi ko'rib chiqadi; tasdiq kafolatlanmaydi."
+            },
+            {
+              "stage": "Joylashtirish va hisobot",
+              "deliverable": "Kelishilgan davrdagi mavjud statistika, manbalar bo'yicha murojaatlar va keyingi sinov uchun tavsiyalar.",
+              "approval": "Mas'ullar ishga tushirishni kelishadi, buyurtmachi esa qaysi murojaatlar tegishli ekanini tekshiradi."
+            },
+            {
+              "stage": "Namoyishga tayyorlash",
+              "deliverable": "Ish vazifasi, dastur imkoniyatlari, til va uchrashuv shakli bo'yicha savollar; tasdiqlangan uchrashuvlar ro'yxati.",
+              "approval": "Mahsulot mas'uli ko'rsatiladigan vazifalar va namoyish jadvalini tasdiqlaydi."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Nukusdagi bizneslarga reklama ko'rsatishni oldindan kafolatlaysizmi?",
+              "a": "Yo'q. Biznes vazifasi va hudud briefda belgilanadi, lekin bu platformada tayyor auditoriya borligini isbotlamaydi. Telegram Ads imkoniyatlari va kanaldagi auditoriya dalillari rejalashdan oldin tekshiriladi. Arizada ish vazifasini so'rash mos uchrashuvlarni ajratishga yordam beradi."
+            },
+            {
+              "q": "Telegram Ads va kanaldagi pulli post o'rtasida qanday farq bor?",
+              "a": "Telegram Ads rasmiy reklama platformasi orqali rejalashtiriladi. Bevosita postning sanasi, matni va joylashtirish shartlari kanal egasi bilan kelishiladi. Bir format uchun berilgan rozilik ikkinchi formatni avtomatik tasdiqlamaydi; ularning xarajat va hisobotlarini alohida ko'rsatish kerak."
+            },
+            {
+              "q": "Ikki variantning xarajatini qanday solishtirish mumkin?",
+              "a": "Bir xil valyuta va davrni tanlang. CPM mingta ko'rsatish uchun xarajatni bildiradi. Telegram Ads byudjeti va CPM orqali hisobiy ko'rsatishlar, post narxi va kutilgan ko'rilishlar orqali esa kanal uchun hisobiy CPM olinadi. Ko'rsatish bilan post ko'rilishi bir xil o'lchov emas. Qo'shimcha xarajatlarni alohida kiriting. Bu hisob noyob auditoriya yoki sotuv prognozi emas."
+            },
+            {
+              "q": "Ishni boshlash uchun tayyor kanal kerakmi?",
+              "a": "Avval foydalanuvchi havoladan keyin qayerga borishi va nima qilishi aniqlanadi. Tanlangan format uchun qaysi manzilga havola berish mumkinligi amaldagi qoidalardan tekshiriladi. Kanal yoki boshqa o'tish sahifasida taklif, aloqa usuli va murojaatga javob beradigan mas'ul tayyor bo'lishi kerak."
+            }
+          ],
+          "briefPrompts": [
+            "Dastur yordam beradigan aniq ish vazifasi va tasdiqlangan imkoniyatlarni yozing.",
+            "Namoyishga kim kelishi va qaysi ma'lumot bilan murojaat qilishi kerak?",
+            "Nukusdagi uchrashuv va Qoraqalpog'iston Respublikasi bo'yicha masofaviy yordam chegarasini ajrating.",
+            "Reklama, namoyish va yordam tillarini alohida tasdiqlang.",
+            "Uchrashuvni o'tkazadigan mas'ul va bo'sh vaqtlarini ko'rsating.",
+            "Reklama davri, xarajat chegarasi va mos uchrashuv mezonini belgilang."
+          ]
+        },
+        "ru": {
+          "title": "Telegram-реклама в Нукусе: демонстрация программы | Muna Media",
+          "description": "Telegram Ads и посты в каналах для Нукуса: планирование аудитории, языка, территории обслуживания и подходящих заявок на демонстрацию бизнес-программы.",
+          "h1": "Telegram-реклама и платные посты в каналах в Нукусе",
+          "intro": "В рекламе бизнес-программы важнее подходящая задача клиента, чем число подписчиков. План для Нукуса начинается с вопросов: кому нужна программа, что покажут на демонстрации и кто проведет встречу. Для обсуждения с Muna Media отделите официальную Telegram Ads от прямых постов по расходам и источникам обращений.",
+          "localContext": {
+            "heading": "Границы обслуживания Нукуса и республики",
+            "text": "Нукус расположен в Республике Каракалпакстан. Встреча в городе и дистанционная поддержка по республике требуют разных условий. Заказчик подтверждает язык общения с клиентом и доступные языки программы. Если нужны материалы на каракалпакском, назначьте отдельных ответственных за подготовку и проверку. Название города не дает оснований предполагать язык аудитории."
+          },
+          "scenario": {
+            "heading": "Пример планирования: демонстрация программы складского учета",
+            "text": "Предлагаемый пример планирования: торговым предприятиям в Нукусе предлагают демонстрацию программы складского учета. Реклама описывает подтвержденные функции, например прием товара и просмотр остатков. Короткие вопросы уточняют рабочий процесс клиента и необходимые возможности. Встречу подтверждают после согласования с ответственным. Это не реальный клиентский проект и не заявление об эффективности программы.",
+            "questions": [
+              "Кто придет на демонстрацию и какую рабочую проблему он хочет решить?",
+              "Какие язык, формат встречи и порядок поддержки нужны клиенту?",
+              "Какие заявленные в рекламе функции можно показать в работающей программе?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Официальная Telegram Ads",
+              "check": "Проверить актуальные форматы, допустимые ссылки, настройки аудитории и условия оплаты в рекламном кабинете.",
+              "why": "Реклама через платформу и пост, купленный у владельца канала, имеют разные условия размещения."
+            },
+            {
+              "criterion": "Прямое платное размещение в канале",
+              "check": "Запросить период статистики, дату публикации, срок сохранения поста, условия правок и удаления.",
+              "why": "Число подписчиков само по себе не доказывает будущие просмотры поста или покупки."
+            },
+            {
+              "criterion": "География аудитории",
+              "check": "Проверить доступные сведения о местоположении читателей и способ их получения, а не только название канала.",
+              "why": "Название города не подтверждает местную аудиторию. Возможность точного выбора города в Telegram Ads заранее не обещаем."
+            },
+            {
+              "criterion": "Креатив и посадочная страница",
+              "check": "Сопоставить предложение, язык объявления, призыв к действию и условия на странице перехода.",
+              "why": "После клика человек должен понимать, как выполнить обещанное действие и какие ограничения действуют."
+            },
+            {
+              "criterion": "Измерение",
+              "check": "Согласовать отдельные ссылки для источников, доступную статистику и порядок учета обращений.",
+              "why": "Показы, просмотры поста, переходы и подтвержденные заявки обозначают разные действия. Их нельзя складывать в один результат."
+            },
+            {
+              "criterion": "Тематика и рабочая задача",
+              "check": "Оценить связь содержания канала с проблемой бизнеса и способ проверки этой потребности в обращении.",
+              "why": "Просмотры широкой аудиторией не равны встречам с людьми, принимающими решение о покупке."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Задача и границы",
+              "deliverable": "План с предложением, территорией обслуживания, основной целью и гипотезами для проверки.",
+              "approval": "Заказчик подтверждает условия услуги и назначает ответственного за обращения."
+            },
+            {
+              "stage": "Форматы и расходы",
+              "deliverable": "Отдельные варианты Telegram Ads и прямых постов; расчет с разделением медиабюджета, подготовки и ведения.",
+              "approval": "Заказчик согласует предел расходов, исполнитель проверяет актуальные условия платформы или канала."
+            },
+            {
+              "stage": "Креатив, переход и проверка",
+              "deliverable": "Тексты, посадочная страница и тестовые ссылки. Назначены ответственные за подачу на модерацию и исправления.",
+              "approval": "Заказчик подтверждает факты о продукте. Решение по Telegram Ads принимает платформа, по прямому посту согласование идет с каналом; одобрение не гарантируется."
+            },
+            {
+              "stage": "Размещение и отчет",
+              "deliverable": "Доступная статистика за согласованный период, обращения по источникам и предложения для следующего теста.",
+              "approval": "Ответственные согласуют запуск, заказчик проверяет, какие обращения соответствуют задаче."
+            },
+            {
+              "stage": "Подготовка демонстрации",
+              "deliverable": "Вопросы о рабочей задаче, функциях, языке и формате встречи; список подтвержденных демонстраций.",
+              "approval": "Ответственный за продукт подтверждает показываемые функции и расписание."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Можно ли заранее гарантировать показы именно бизнесам Нукуса?",
+              "a": "Нет. Бизнес-задача и территория задают требования брифа, но не подтверждают наличие готовой аудитории. Возможности Telegram Ads и сведения о читателях каналов проверяют до медиаплана. Вопрос о рабочей задаче в заявке помогает отделить подходящие встречи от общего интереса."
+            },
+            {
+              "q": "Чем Telegram Ads отличается от платного поста в канале?",
+              "a": "Telegram Ads планируют через официальную рекламную платформу. Дату, текст и условия прямой публикации согласуют с владельцем канала. Согласование одного формата не означает автоматического допуска другого. Расходы и отчетность по двум способам размещения нужно показывать отдельно."
+            },
+            {
+              "q": "Как сравнить расходы на два формата?",
+              "a": "Выберите одну валюту и одинаковый период оценки. CPM означает стоимость тысячи показов. Бюджет и CPM для Telegram Ads позволяют рассчитать условные показы. Цена прямого поста и ожидаемые просмотры дают его условный CPM. Показы и просмотры поста не являются одинаковыми измерениями. Подготовку и прочие расходы учитывайте отдельно. Расчет не прогнозирует уникальную аудиторию или продажи."
+            },
+            {
+              "q": "Нужен ли готовый канал до начала работы?",
+              "a": "Сначала определяют, куда человек перейдет из рекламы и что должен там сделать. Допустимый адрес перехода проверяют по актуальным правилам выбранного формата. В канале или на другой посадочной странице должны быть понятное предложение, способ связи и ответственный за ответы."
+            }
+          ],
+          "briefPrompts": [
+            "Опишите конкретную рабочую задачу и подтвержденные функции программы.",
+            "Кто должен прийти на демонстрацию и какие сведения сообщить в заявке?",
+            "Разделите встречи в Нукусе и дистанционную поддержку по Республике Каракалпакстан.",
+            "Отдельно подтвердите языки рекламы, демонстрации и поддержки.",
+            "Назначьте ведущего демонстрации и укажите доступное время.",
+            "Задайте период, предел расходов и критерий подходящей встречи."
+          ]
+        }
+      }
+    },
+    {
+      "cityId": "fargona",
+      "locales": {
+        "uz": {
+          "title": "Farg'onada Telegram reklama: tadbir buyurtmasi | Muna Media",
+          "description": "Farg'ona uchun Telegram Ads va kanal postlari rejasi: tadbirga taom buyurtmasi, sana, xizmat hududi, tarkib va tasdiqlangan so'rovlarni o'lchash.",
+          "h1": "Farg'onada Telegram reklama rejasini tayyorlash",
+          "intro": "Tadbir uchun taom buyurtmasida sana, kishilar soni va yetkazish manzili reklama narxidan oldin aniqlanadi. Farg'onadagi loyiha uchun Telegram Ads va kanallardagi pulli postlarni shu ma'lumotlar bo'yicha solishtiring. Muna Media bilan muhokamaga tayyor taklif, buyurtma qabul qilish chegarasi va javob beradigan mas'ul haqidagi ma'lumotlarni tayyorlang.",
+          "localContext": {
+            "heading": "Farg'ona shahri va yetkazish chegarasi",
+            "text": "Farg'ona shahri Farg'ona viloyatida joylashgan; viloyat nomi bilan atalgan kanal faqat shahar aholisiga mo'ljallanganini bildirmaydi. Taom yetkazish taklifida shahardagi manzil va undan tashqariga chiqish shartlarini ajrating. Hududga yetib borish imkoniyati tasdiqlanmaguncha reklama butun viloyat bo'yicha xizmat taassurotini bermasligi kerak. Menyu va sana cheklovlari ham ochiladigan sahifada ko'rinsin."
+          },
+          "scenario": {
+            "heading": "Rejalashtirish misoli: ish uchrashuviga taom buyurtmasi",
+            "text": "Taklif etilayotgan rejalashtirish misoli: Farg'onada korxona uchrashuvlari uchun taom tayyorlovchi xizmat oldindan buyurtmalarni yig'adi. Reklama menyuni ko'rsatib, tadbir sanasi va qatnashchilar sonini yuborishga chaqiradi. Mas'ul mavjud quvvatni tekshirgach, tarkib va yetkazish vaqtini kelishadi. So'rov tasdiqlangan buyurtmadan alohida hisoblanadi. Bu bajarilgan tadbir yoki olingan natija haqidagi da'vo emas.",
+            "questions": [
+              "Tadbir sanasi va kishilar sonini qachongacha tasdiqlash kerak?",
+              "Taklifga faqat taom kiradimi yoki yetkazish, idish va xizmat ham bormi?",
+              "Bir vaqtda qabul qilinadigan buyurtmalar chegarasini kim tekshiradi?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Rasmiy Telegram Ads",
+              "check": "Reklama kabinetidagi amaldagi format, havola, auditoriyani tanlash imkoniyatlari va to'lov shartlarini tekshirish.",
+              "why": "Platformadagi reklama bilan kanal egasidan sotib olinadigan postning shartlari bir xil emas."
+            },
+            {
+              "criterion": "Kanalga bevosita pulli joylashtirish",
+              "check": "Kanal egasidan statistika davri, post sanasi, lentada turish muddati, tahrir va o'chirish shartlarini so'rash.",
+              "why": "Obunachilar sonining o'zi postni qancha odam ko'rishini yoki xarid qilishini ko'rsatmaydi."
+            },
+            {
+              "criterion": "Auditoriya geografiyasi",
+              "check": "Kanal nomidan tashqari, auditoriya joylashuviga doir mavjud dalilni va bu ma'lumot qanday olinganini tekshirish.",
+              "why": "Shahar nomi mahalliy auditoriyani isbotlamaydi. Telegram Ads orqali aynan shahar bo'yicha tanlash mumkinligini oldindan va'da qilmaymiz."
+            },
+            {
+              "criterion": "Matn va havola ochadigan sahifa",
+              "check": "Taklif, reklama tili, chaqiriq va o'tish sahifasidagi shartlarni bir-biriga solishtirish.",
+              "why": "Foydalanuvchi havolani ochgach reklamada aytilgan ishni ortiqcha izlanmasdan bajara olishi kerak."
+            },
+            {
+              "criterion": "Natijani o'lchash",
+              "check": "Har bir manba uchun alohida havola, mavjud statistika va murojaatni hisobga olish tartibini kelishish.",
+              "why": "Ko'rsatish, post ko'rilishi, o'tish va tasdiqlangan murojaat alohida natijalardir. Ularni bitta raqamga qo'shmaymiz."
+            },
+            {
+              "criterion": "Buyurtmaning to'liq tarkibi",
+              "check": "Menyu, kishilar soni, yetkazish va qo'shimcha xizmatlarni ajratish.",
+              "why": "Menyuga qiziqish tadbirni kerakli sanada bajarish mumkinligini hali ko'rsatmaydi."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Vazifa va chegaralar",
+              "deliverable": "Taklif, xizmat hududi, asosiy maqsad va tekshiriladigan taxminlar yozilgan reja.",
+              "approval": "Buyurtmachi xizmat shartlari va murojaatga javob beradigan mas'ulni tasdiqlaydi."
+            },
+            {
+              "stage": "Format va xarajatlar",
+              "deliverable": "Telegram Ads hamda bevosita kanal postlari uchun alohida variantlar; media, tayyorlash va boshqarish xarajatlari ajratilgan hisob.",
+              "approval": "Buyurtmachi xarajat chegarasini, ijrochi esa platforma yoki kanalning amaldagi shartlarini tekshiradi."
+            },
+            {
+              "stage": "Matn, sahifa va tekshiruv",
+              "deliverable": "Reklama matni, ochiladigan sahifa va sinov havolalari. Moderatsiya uchun material topshiradigan hamda tuzatadigan mas'ul belgilanadi.",
+              "approval": "Buyurtmachi mahsulot haqidagi faktlarni tasdiqlaydi. Telegram Ads qarorini platforma, bevosita postni kanal egasi ko'rib chiqadi; tasdiq kafolatlanmaydi."
+            },
+            {
+              "stage": "Joylashtirish va hisobot",
+              "deliverable": "Kelishilgan davrdagi mavjud statistika, manbalar bo'yicha murojaatlar va keyingi sinov uchun tavsiyalar.",
+              "approval": "Mas'ullar ishga tushirishni kelishadi, buyurtmachi esa qaysi murojaatlar tegishli ekanini tekshiradi."
+            },
+            {
+              "stage": "Tadbir so'rovini kelishish",
+              "deliverable": "Sana, kishilar soni, manzil va tarkib bo'yicha savollar; bajarish mumkinligi tasdiqlangan so'rov belgisi.",
+              "approval": "Xizmat mas'uli menyu, mavjud quvvat va yetkazish shartlarini tasdiqlaydi."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Menyuga o'tishlarni tadbir buyurtmasi deb sanasa bo'ladimi?",
+              "a": "Yo'q. Avval tadbir sanasi, kishilar soni va manzil mosligini tekshiring. Reklama hisobotida menyuga o'tish, to'liq so'rov va tasdiqlangan buyurtma ajratiladi. Qabul imkoniyati qolmasa, reklama taklifi yoki sanalari qayta ko'rib chiqiladi."
+            },
+            {
+              "q": "Telegram Ads va kanaldagi pulli post o'rtasida qanday farq bor?",
+              "a": "Telegram Ads rasmiy reklama platformasi orqali rejalashtiriladi. Bevosita postning sanasi, matni va joylashtirish shartlari kanal egasi bilan kelishiladi. Bir format uchun berilgan rozilik ikkinchi formatni avtomatik tasdiqlamaydi; ularning xarajat va hisobotlarini alohida ko'rsatish kerak."
+            },
+            {
+              "q": "Ikki variantning xarajatini qanday solishtirish mumkin?",
+              "a": "Bir xil valyuta va davrni tanlang. CPM mingta ko'rsatish uchun xarajatni bildiradi. Telegram Ads byudjeti va CPM orqali hisobiy ko'rsatishlar, post narxi va kutilgan ko'rilishlar orqali esa kanal uchun hisobiy CPM olinadi. Ko'rsatish bilan post ko'rilishi bir xil o'lchov emas. Qo'shimcha xarajatlarni alohida kiriting. Bu hisob noyob auditoriya yoki sotuv prognozi emas."
+            },
+            {
+              "q": "Ishni boshlash uchun tayyor kanal kerakmi?",
+              "a": "Avval foydalanuvchi havoladan keyin qayerga borishi va nima qilishi aniqlanadi. Tanlangan format uchun qaysi manzilga havola berish mumkinligi amaldagi qoidalardan tekshiriladi. Kanal yoki boshqa o'tish sahifasida taklif, aloqa usuli va murojaatga javob beradigan mas'ul tayyor bo'lishi kerak."
+            }
+          ],
+          "briefPrompts": [
+            "Reklama qilinadigan menyu va taklifga kiradigan xizmatlarni yozing.",
+            "Tadbir sanasi va kishilar soni uchun qanday ma'lumot kerak?",
+            "Farg'ona shahri ichidagi hamda tashqarisidagi yetkazish chegaralarini tasdiqlang.",
+            "Buyurtmani oldindan berish muddati va jadvalga mas'ulni belgilang.",
+            "Taom suratlari va ularning taklifga mosligini tekshiring.",
+            "Reklama davri, xarajat chegarasi va to'liq tadbir so'rovi mezonini yozing."
+          ]
+        },
+        "ru": {
+          "title": "Telegram-реклама в Фергане: заказ для мероприятия | Muna Media",
+          "description": "Telegram Ads и посты в каналах для Ферганы: заказ еды на мероприятие, дата, территория доставки, состав предложения и учет подтвержденных запросов.",
+          "h1": "Подготовка плана Telegram-рекламы в Фергане",
+          "intro": "В заказе еды для мероприятия дата, число гостей и адрес доставки важны до обсуждения стоимости рекламы. Для проекта в Фергане сравнивайте Telegram Ads и платные посты с учетом этих условий. Для обсуждения с Muna Media подготовьте предложение, ограничения приема заказов и сведения об ответственном за ответы.",
+          "localContext": {
+            "heading": "Город Фергана и границы доставки",
+            "text": "Город Фергана расположен в Ферганской области. Канал с названием области не обязательно обращается только к жителям города. В предложении доставки еды отделите городской адрес от условий выезда за его пределы. Пока возможность доставки не подтверждена, реклама не должна создавать ожидание обслуживания всей области. Меню и ограничения по датам также должны быть видны после перехода."
+          },
+          "scenario": {
+            "heading": "Пример планирования: заказ еды для рабочей встречи",
+            "text": "Предлагаемый пример планирования: служба питания для корпоративных встреч в Фергане собирает предварительные заказы. Реклама показывает меню и предлагает указать дату мероприятия и число участников. Ответственный проверяет возможности кухни, затем согласует состав заказа и время доставки. Запрос учитывают отдельно от подтвержденного заказа. Сценарий не описывает обслуженное мероприятие или полученные результаты.",
+            "questions": [
+              "До какого момента нужно подтвердить дату и число участников?",
+              "В предложение входит только еда или также доставка, посуда и обслуживание?",
+              "Кто проверяет предел одновременно принимаемых заказов?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Официальная Telegram Ads",
+              "check": "Проверить актуальные форматы, допустимые ссылки, настройки аудитории и условия оплаты в рекламном кабинете.",
+              "why": "Реклама через платформу и пост, купленный у владельца канала, имеют разные условия размещения."
+            },
+            {
+              "criterion": "Прямое платное размещение в канале",
+              "check": "Запросить период статистики, дату публикации, срок сохранения поста, условия правок и удаления.",
+              "why": "Число подписчиков само по себе не доказывает будущие просмотры поста или покупки."
+            },
+            {
+              "criterion": "География аудитории",
+              "check": "Проверить доступные сведения о местоположении читателей и способ их получения, а не только название канала.",
+              "why": "Название города не подтверждает местную аудиторию. Возможность точного выбора города в Telegram Ads заранее не обещаем."
+            },
+            {
+              "criterion": "Креатив и посадочная страница",
+              "check": "Сопоставить предложение, язык объявления, призыв к действию и условия на странице перехода.",
+              "why": "После клика человек должен понимать, как выполнить обещанное действие и какие ограничения действуют."
+            },
+            {
+              "criterion": "Измерение",
+              "check": "Согласовать отдельные ссылки для источников, доступную статистику и порядок учета обращений.",
+              "why": "Показы, просмотры поста, переходы и подтвержденные заявки обозначают разные действия. Их нельзя складывать в один результат."
+            },
+            {
+              "criterion": "Полный состав заказа",
+              "check": "Разделить меню, число участников, доставку и дополнительные услуги.",
+              "why": "Интерес к меню еще не показывает, можно ли выполнить заказ в нужную дату."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Задача и границы",
+              "deliverable": "План с предложением, территорией обслуживания, основной целью и гипотезами для проверки.",
+              "approval": "Заказчик подтверждает условия услуги и назначает ответственного за обращения."
+            },
+            {
+              "stage": "Форматы и расходы",
+              "deliverable": "Отдельные варианты Telegram Ads и прямых постов; расчет с разделением медиабюджета, подготовки и ведения.",
+              "approval": "Заказчик согласует предел расходов, исполнитель проверяет актуальные условия платформы или канала."
+            },
+            {
+              "stage": "Креатив, переход и проверка",
+              "deliverable": "Тексты, посадочная страница и тестовые ссылки. Назначены ответственные за подачу на модерацию и исправления.",
+              "approval": "Заказчик подтверждает факты о продукте. Решение по Telegram Ads принимает платформа, по прямому посту согласование идет с каналом; одобрение не гарантируется."
+            },
+            {
+              "stage": "Размещение и отчет",
+              "deliverable": "Доступная статистика за согласованный период, обращения по источникам и предложения для следующего теста.",
+              "approval": "Ответственные согласуют запуск, заказчик проверяет, какие обращения соответствуют задаче."
+            },
+            {
+              "stage": "Согласование запроса на мероприятие",
+              "deliverable": "Вопросы о дате, числе участников, адресе и составе; признак запроса с подтвержденной возможностью выполнения.",
+              "approval": "Ответственный службы подтверждает меню, возможности кухни и условия доставки."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Можно ли считать переходы к меню заказами на мероприятие?",
+              "a": "Нет. Сначала проверьте дату, число участников и адрес. В отчете разделяют переход к меню, полный запрос и подтвержденный заказ. Если возможности приема исчерпаны, предложение или даты рекламы нужно пересмотреть."
+            },
+            {
+              "q": "Чем Telegram Ads отличается от платного поста в канале?",
+              "a": "Telegram Ads планируют через официальную рекламную платформу. Дату, текст и условия прямой публикации согласуют с владельцем канала. Согласование одного формата не означает автоматического допуска другого. Расходы и отчетность по двум способам размещения нужно показывать отдельно."
+            },
+            {
+              "q": "Как сравнить расходы на два формата?",
+              "a": "Выберите одну валюту и одинаковый период оценки. CPM означает стоимость тысячи показов. Бюджет и CPM для Telegram Ads позволяют рассчитать условные показы. Цена прямого поста и ожидаемые просмотры дают его условный CPM. Показы и просмотры поста не являются одинаковыми измерениями. Подготовку и прочие расходы учитывайте отдельно. Расчет не прогнозирует уникальную аудиторию или продажи."
+            },
+            {
+              "q": "Нужен ли готовый канал до начала работы?",
+              "a": "Сначала определяют, куда человек перейдет из рекламы и что должен там сделать. Допустимый адрес перехода проверяют по актуальным правилам выбранного формата. В канале или на другой посадочной странице должны быть понятное предложение, способ связи и ответственный за ответы."
+            }
+          ],
+          "briefPrompts": [
+            "Опишите рекламируемое меню и включенные услуги.",
+            "Какие сведения нужны о дате и числе участников мероприятия?",
+            "Подтвердите границы доставки в Фергане и за пределами города.",
+            "Укажите срок предварительного заказа и ответственного за расписание.",
+            "Проверьте фотографии блюд и их соответствие предложению.",
+            "Задайте период, предел расходов и критерий полного запроса на мероприятие."
+          ]
+        }
+      }
+    },
+    {
+      "cityId": "qoqon",
+      "locales": {
+        "uz": {
+          "title": "Qo'qonda Telegram reklama: qurilish mahsulotlari | Muna Media",
+          "description": "Qo'qon uchun Telegram Ads va kanallardagi pulli postlar: mahsulot ro'yxati, mavjudlik, yetkazish va hisobga tayyor savdo so'rovlarini rejalashtirish.",
+          "h1": "Qo'qonda Telegram reklama va kanal joylashtirishlari",
+          "intro": "Qurilish mahsuloti reklamasi xaridorga mahsulot nomi, miqdor va yetkazish manzilini qanday yuborishni tushuntirsa, sotuvchi mazmunli so'rov oladi. Qo'qon uchun Telegram rejasida shu harakatni asos qiling. Muna Media bilan Telegram Ads va kanaldagi pulli postlarni muhokama qilishdan oldin narx hisoblash uchun kerakli ma'lumotlarni tayyorlang.",
+          "localContext": {
+            "heading": "Qo'qonni Farg'ona shahri bilan aralashtirmang",
+            "text": "Qo'qon Farg'ona viloyatidagi alohida shahar. Viloyatga oid kanalni Qo'qondagi xaridorlar manbasi deb qabul qilishdan oldin auditoriya dalillarini tekshiring. Taklifda mahsulotni olib ketish joyi va yetkazish hududi aniq bo'lsin. Farg'ona shahri uchun berilgan manzil yoki yetkazish shartlarini bu sahifaga avtomatik ko'chirish to'g'ri emas; sotuvchi har birini tasdiqlashi kerak."
+          },
+          "scenario": {
+            "heading": "Rejalashtirish misoli: mahsulot ro'yxatiga hisob so'rash",
+            "text": "Taklif etilayotgan rejalashtirish misoli: Qo'qondagi qurilish mahsulotlari sotuvchisi bir nechta mahsulotdan iborat ro'yxat bo'yicha hisob so'rovlarini yig'adi. Mijoz mahsulot turi, o'lchami, miqdori va yetkazish manzilini yuboradi. Sotuvchi mavjudlikni tekshiradi, o'rniga taklif qilinadigan mahsulotni esa alohida kelishadi. Reklamada tasdiqlanmagan qoldiq yoki narx berilmaydi. Bu bajarilgan kampaniya yoki savdo natijasi haqidagi da'vo emas.",
+            "questions": [
+              "Hisob tayyorlash uchun mahsulotning qaysi o'lchami va o'lchov birligi kerak?",
+              "Asl mahsulot bo'lmasa muqobil variantni kim va qanday kelishadi?",
+              "Yetkazish, tushirish va olib ketish shartlari hisobda qanday ajratiladi?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Rasmiy Telegram Ads",
+              "check": "Reklama kabinetidagi amaldagi format, havola, auditoriyani tanlash imkoniyatlari va to'lov shartlarini tekshirish.",
+              "why": "Platformadagi reklama bilan kanal egasidan sotib olinadigan postning shartlari bir xil emas."
+            },
+            {
+              "criterion": "Kanalga bevosita pulli joylashtirish",
+              "check": "Kanal egasidan statistika davri, post sanasi, lentada turish muddati, tahrir va o'chirish shartlarini so'rash.",
+              "why": "Obunachilar sonining o'zi postni qancha odam ko'rishini yoki xarid qilishini ko'rsatmaydi."
+            },
+            {
+              "criterion": "Auditoriya geografiyasi",
+              "check": "Kanal nomidan tashqari, auditoriya joylashuviga doir mavjud dalilni va bu ma'lumot qanday olinganini tekshirish.",
+              "why": "Shahar nomi mahalliy auditoriyani isbotlamaydi. Telegram Ads orqali aynan shahar bo'yicha tanlash mumkinligini oldindan va'da qilmaymiz."
+            },
+            {
+              "criterion": "Matn va havola ochadigan sahifa",
+              "check": "Taklif, reklama tili, chaqiriq va o'tish sahifasidagi shartlarni bir-biriga solishtirish.",
+              "why": "Foydalanuvchi havolani ochgach reklamada aytilgan ishni ortiqcha izlanmasdan bajara olishi kerak."
+            },
+            {
+              "criterion": "Natijani o'lchash",
+              "check": "Har bir manba uchun alohida havola, mavjud statistika va murojaatni hisobga olish tartibini kelishish.",
+              "why": "Ko'rsatish, post ko'rilishi, o'tish va tasdiqlangan murojaat alohida natijalardir. Ularni bitta raqamga qo'shmaymiz."
+            },
+            {
+              "criterion": "Hisobga tayyor mahsulot ro'yxati",
+              "check": "Mahsulot nomi, o'lchov birligi, miqdor va manzilni so'rash tartibini tekshirish.",
+              "why": "Faqat narx haqidagi savol bilan to'liq buyurtma ro'yxati sotuvchidan turli ish hajmini talab qiladi."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Vazifa va chegaralar",
+              "deliverable": "Taklif, xizmat hududi, asosiy maqsad va tekshiriladigan taxminlar yozilgan reja.",
+              "approval": "Buyurtmachi xizmat shartlari va murojaatga javob beradigan mas'ulni tasdiqlaydi."
+            },
+            {
+              "stage": "Format va xarajatlar",
+              "deliverable": "Telegram Ads hamda bevosita kanal postlari uchun alohida variantlar; media, tayyorlash va boshqarish xarajatlari ajratilgan hisob.",
+              "approval": "Buyurtmachi xarajat chegarasini, ijrochi esa platforma yoki kanalning amaldagi shartlarini tekshiradi."
+            },
+            {
+              "stage": "Matn, sahifa va tekshiruv",
+              "deliverable": "Reklama matni, ochiladigan sahifa va sinov havolalari. Moderatsiya uchun material topshiradigan hamda tuzatadigan mas'ul belgilanadi.",
+              "approval": "Buyurtmachi mahsulot haqidagi faktlarni tasdiqlaydi. Telegram Ads qarorini platforma, bevosita postni kanal egasi ko'rib chiqadi; tasdiq kafolatlanmaydi."
+            },
+            {
+              "stage": "Joylashtirish va hisobot",
+              "deliverable": "Kelishilgan davrdagi mavjud statistika, manbalar bo'yicha murojaatlar va keyingi sinov uchun tavsiyalar.",
+              "approval": "Mas'ullar ishga tushirishni kelishadi, buyurtmachi esa qaysi murojaatlar tegishli ekanini tekshiradi."
+            },
+            {
+              "stage": "Savdo so'rovini to'ldirish",
+              "deliverable": "Mahsulot ro'yxati uchun savollar, mavjudlik tekshiruvi va hisob yuborilgan so'rov belgisi.",
+              "approval": "Sotuv mas'uli mahsulot tavsifi, muqobil tanlash va yetkazish hisobini tasdiqlaydi."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Postda doimiy narx yozish shartmi?",
+              "a": "Yo'q. Mavjudlik va miqdorga qarab hisob o'zgaradigan bo'lsa, so'rov uchun kerakli ma'lumotlarni aniq yozish foydaliroq. Narx ko'rsatilsa, mahsulot, o'lchov birligi, amal qiladigan shartlar va yangilash uchun mas'ul tasdiqlansin. Hisob yuborilishi hali xarid bajarilganini anglatmaydi."
+            },
+            {
+              "q": "Telegram Ads va kanaldagi pulli post o'rtasida qanday farq bor?",
+              "a": "Telegram Ads rasmiy reklama platformasi orqali rejalashtiriladi. Bevosita postning sanasi, matni va joylashtirish shartlari kanal egasi bilan kelishiladi. Bir format uchun berilgan rozilik ikkinchi formatni avtomatik tasdiqlamaydi; ularning xarajat va hisobotlarini alohida ko'rsatish kerak."
+            },
+            {
+              "q": "Ikki variantning xarajatini qanday solishtirish mumkin?",
+              "a": "Bir xil valyuta va davrni tanlang. CPM mingta ko'rsatish uchun xarajatni bildiradi. Telegram Ads byudjeti va CPM orqali hisobiy ko'rsatishlar, post narxi va kutilgan ko'rilishlar orqali esa kanal uchun hisobiy CPM olinadi. Ko'rsatish bilan post ko'rilishi bir xil o'lchov emas. Qo'shimcha xarajatlarni alohida kiriting. Bu hisob noyob auditoriya yoki sotuv prognozi emas."
+            },
+            {
+              "q": "Ishni boshlash uchun tayyor kanal kerakmi?",
+              "a": "Avval foydalanuvchi havoladan keyin qayerga borishi va nima qilishi aniqlanadi. Tanlangan format uchun qaysi manzilga havola berish mumkinligi amaldagi qoidalardan tekshiriladi. Kanal yoki boshqa o'tish sahifasida taklif, aloqa usuli va murojaatga javob beradigan mas'ul tayyor bo'lishi kerak."
+            }
+          ],
+          "briefPrompts": [
+            "Mahsulot guruhlari, o'lchamlar va o'lchov birliklarini yozing.",
+            "Hisob so'rash uchun mijoz yuboradigan ro'yxat tarkibini belgilang.",
+            "Qo'qondagi olib ketish manzili va yetkazish hududini alohida tasdiqlang.",
+            "Mavjudlik hamda mahsulot o'rnini almashtirishni kim kelishadi?",
+            "Yetkazish va tushirish hisobga kiradimi yoki alohida aniqlanadimi?",
+            "Reklama davri, xarajat chegarasi va hisob yuborilgan so'rovni qayd etish tartibini yozing."
+          ]
+        },
+        "ru": {
+          "title": "Telegram-реклама в Коканде: стройматериалы | Muna Media",
+          "description": "Telegram Ads и платные посты для Коканда: список стройматериалов, наличие, доставка и подготовка торговых запросов к расчету предложения.",
+          "h1": "Telegram-реклама и размещения в каналах в Коканде",
+          "intro": "Реклама стройматериалов помогает продажам, когда объясняет, как отправить названия товаров, количество и адрес доставки. Для плана в Коканде сделайте такой запрос основным действием. До обсуждения Telegram Ads и платных постов с Muna Media подготовьте список сведений, необходимых продавцу для расчета, а не только фотографию товара.",
+          "localContext": {
+            "heading": "Не смешивайте Коканд с городом Ферганой",
+            "text": "Коканд является отдельным городом Ферганской области. Прежде чем считать областной канал источником покупателей из Коканда, проверьте сведения об аудитории. В предложении должны быть понятны место самовывоза и территория доставки. Адрес или условия, подготовленные для города Ферганы, нельзя автоматически переносить сюда: продавцу нужно подтвердить их отдельно."
+          },
+          "scenario": {
+            "heading": "Пример планирования: запрос расчета по списку материалов",
+            "text": "Предлагаемый пример планирования: продавец стройматериалов в Коканде собирает запросы на расчет товарного списка. Клиент указывает вид, размер, количество и адрес доставки. Продавец проверяет наличие и отдельно согласует замену отсутствующего товара. Реклама не содержит неподтвержденных остатков или цен. Сценарий не описывает проведенную кампанию и не заявляет торговые результаты.",
+            "questions": [
+              "Какие размеры и единицы измерения нужны для расчета каждого товара?",
+              "Кто согласует альтернативу, если исходной позиции нет в наличии?",
+              "Как в расчете разделяются доставка, разгрузка и самовывоз?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Официальная Telegram Ads",
+              "check": "Проверить актуальные форматы, допустимые ссылки, настройки аудитории и условия оплаты в рекламном кабинете.",
+              "why": "Реклама через платформу и пост, купленный у владельца канала, имеют разные условия размещения."
+            },
+            {
+              "criterion": "Прямое платное размещение в канале",
+              "check": "Запросить период статистики, дату публикации, срок сохранения поста, условия правок и удаления.",
+              "why": "Число подписчиков само по себе не доказывает будущие просмотры поста или покупки."
+            },
+            {
+              "criterion": "География аудитории",
+              "check": "Проверить доступные сведения о местоположении читателей и способ их получения, а не только название канала.",
+              "why": "Название города не подтверждает местную аудиторию. Возможность точного выбора города в Telegram Ads заранее не обещаем."
+            },
+            {
+              "criterion": "Креатив и посадочная страница",
+              "check": "Сопоставить предложение, язык объявления, призыв к действию и условия на странице перехода.",
+              "why": "После клика человек должен понимать, как выполнить обещанное действие и какие ограничения действуют."
+            },
+            {
+              "criterion": "Измерение",
+              "check": "Согласовать отдельные ссылки для источников, доступную статистику и порядок учета обращений.",
+              "why": "Показы, просмотры поста, переходы и подтвержденные заявки обозначают разные действия. Их нельзя складывать в один результат."
+            },
+            {
+              "criterion": "Товарный список для расчета",
+              "check": "Проверить порядок запроса названия, единицы измерения, количества и адреса.",
+              "why": "Вопрос о цене и полный список заказа требуют от продавца разной работы и должны различаться в учете."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Задача и границы",
+              "deliverable": "План с предложением, территорией обслуживания, основной целью и гипотезами для проверки.",
+              "approval": "Заказчик подтверждает условия услуги и назначает ответственного за обращения."
+            },
+            {
+              "stage": "Форматы и расходы",
+              "deliverable": "Отдельные варианты Telegram Ads и прямых постов; расчет с разделением медиабюджета, подготовки и ведения.",
+              "approval": "Заказчик согласует предел расходов, исполнитель проверяет актуальные условия платформы или канала."
+            },
+            {
+              "stage": "Креатив, переход и проверка",
+              "deliverable": "Тексты, посадочная страница и тестовые ссылки. Назначены ответственные за подачу на модерацию и исправления.",
+              "approval": "Заказчик подтверждает факты о продукте. Решение по Telegram Ads принимает платформа, по прямому посту согласование идет с каналом; одобрение не гарантируется."
+            },
+            {
+              "stage": "Размещение и отчет",
+              "deliverable": "Доступная статистика за согласованный период, обращения по источникам и предложения для следующего теста.",
+              "approval": "Ответственные согласуют запуск, заказчик проверяет, какие обращения соответствуют задаче."
+            },
+            {
+              "stage": "Заполнение торгового запроса",
+              "deliverable": "Вопросы для товарного списка, проверка наличия и статус отправленного расчета.",
+              "approval": "Ответственный за продажи подтверждает характеристики, выбор замены и расчет доставки."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Обязательно ли указывать постоянную цену в посте?",
+              "a": "Нет. Если расчет зависит от наличия и объема, полезнее точно описать данные для запроса. Если цену публикуют, нужно подтвердить товар, единицу измерения, действующие условия и ответственного за обновления. Отправленный расчет еще не означает выполненную покупку."
+            },
+            {
+              "q": "Чем Telegram Ads отличается от платного поста в канале?",
+              "a": "Telegram Ads планируют через официальную рекламную платформу. Дату, текст и условия прямой публикации согласуют с владельцем канала. Согласование одного формата не означает автоматического допуска другого. Расходы и отчетность по двум способам размещения нужно показывать отдельно."
+            },
+            {
+              "q": "Как сравнить расходы на два формата?",
+              "a": "Выберите одну валюту и одинаковый период оценки. CPM означает стоимость тысячи показов. Бюджет и CPM для Telegram Ads позволяют рассчитать условные показы. Цена прямого поста и ожидаемые просмотры дают его условный CPM. Показы и просмотры поста не являются одинаковыми измерениями. Подготовку и прочие расходы учитывайте отдельно. Расчет не прогнозирует уникальную аудиторию или продажи."
+            },
+            {
+              "q": "Нужен ли готовый канал до начала работы?",
+              "a": "Сначала определяют, куда человек перейдет из рекламы и что должен там сделать. Допустимый адрес перехода проверяют по актуальным правилам выбранного формата. В канале или на другой посадочной странице должны быть понятное предложение, способ связи и ответственный за ответы."
+            }
+          ],
+          "briefPrompts": [
+            "Перечислите товарные группы, размеры и единицы измерения.",
+            "Определите состав списка, который клиент отправляет для расчета.",
+            "Отдельно подтвердите адрес самовывоза в Коканде и территорию доставки.",
+            "Кто согласует наличие и замену отсутствующих товаров?",
+            "Входят ли доставка и разгрузка в расчет или уточняются отдельно?",
+            "Задайте период, предел расходов и порядок учета запросов с отправленным расчетом."
+          ]
+        }
+      }
+    },
+    {
+      "cityId": "qarshi",
+      "locales": {
+        "uz": {
+          "title": "Qarshida Telegram reklama: uskuna ijarasi | Muna Media",
+          "description": "Qarshi uchun Telegram Ads va kanallarda reklama: uskunani ijaraga olish, sanalar, topshirish hududi va tasdiqlangan bandlovlarni rejalashtirish.",
+          "h1": "Qarshida Telegram Ads va pulli joylashtirishlar",
+          "intro": "Ijaraga beriladigan uskuna reklamasida mijozga kerakli sana mahsulot suratidek muhim. Qarshi uchun Telegram rejasida mavjudlik tekshiruvi, bandlov va uskunani topshirish ketma-ketligini belgilang. Muna Media bilan muhokamada rasmiy Telegram Ads va kanallardagi bevosita postlar shu buyurtma yo'liga mos tanlanadi; ko'rilishlar bo'sh uskunalar sonining o'rnini bosa olmaydi.",
+          "localContext": {
+            "heading": "Qarshidan olib ketish va hududga yetkazish",
+            "text": "Qarshi shahri Qashqadaryo viloyatida joylashgan. Uskunani shahardan olib ketish bilan boshqa manzilga yetkazish va qaytarib olish alohida masalalar. Briefda manzil, topshirish usuli va hududdan tashqaridagi so'rovlarga javob tartibi berilsin. Viloyatga oid reklama kanali nomining o'zi shu logistika shartlariga mos o'quvchilar borligini bildirmaydi."
+          },
+          "scenario": {
+            "heading": "Rejalashtirish misoli: uskunani sanaga band qilish",
+            "text": "Taklif etilayotgan rejalashtirish misoli: Qarshida uskuna ijarasi xizmati aniq boshlanish va qaytarish sanalari bilan so'rov yig'adi. Mijoz uskuna turini, foydalanish muddatini va manzilini yuboradi. Mas'ul mavjudlikni tekshiradi, keyin topshirish hamda qaytarish shartlarini kelishadi. Zaxira yoki to'lov shartlari tasdiqlanmaguncha bandlov tayyor deb ko'rsatilmaydi. Bu amaldagi ijara taklifi yoki bajarilgan kampaniya emas.",
+            "questions": [
+              "Qaysi sanalar oralig'ida qaysi uskuna bo'sh va bu ma'lumotni kim yangilaydi?",
+              "Uskunani olish va qaytarishda nimalar tekshiriladi?",
+              "Yetkazish, garov va bekor qilish shartlarini kim tushuntiradi hamda tasdiqlaydi?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Rasmiy Telegram Ads",
+              "check": "Reklama kabinetidagi amaldagi format, havola, auditoriyani tanlash imkoniyatlari va to'lov shartlarini tekshirish.",
+              "why": "Platformadagi reklama bilan kanal egasidan sotib olinadigan postning shartlari bir xil emas."
+            },
+            {
+              "criterion": "Kanalga bevosita pulli joylashtirish",
+              "check": "Kanal egasidan statistika davri, post sanasi, lentada turish muddati, tahrir va o'chirish shartlarini so'rash.",
+              "why": "Obunachilar sonining o'zi postni qancha odam ko'rishini yoki xarid qilishini ko'rsatmaydi."
+            },
+            {
+              "criterion": "Auditoriya geografiyasi",
+              "check": "Kanal nomidan tashqari, auditoriya joylashuviga doir mavjud dalilni va bu ma'lumot qanday olinganini tekshirish.",
+              "why": "Shahar nomi mahalliy auditoriyani isbotlamaydi. Telegram Ads orqali aynan shahar bo'yicha tanlash mumkinligini oldindan va'da qilmaymiz."
+            },
+            {
+              "criterion": "Matn va havola ochadigan sahifa",
+              "check": "Taklif, reklama tili, chaqiriq va o'tish sahifasidagi shartlarni bir-biriga solishtirish.",
+              "why": "Foydalanuvchi havolani ochgach reklamada aytilgan ishni ortiqcha izlanmasdan bajara olishi kerak."
+            },
+            {
+              "criterion": "Natijani o'lchash",
+              "check": "Har bir manba uchun alohida havola, mavjud statistika va murojaatni hisobga olish tartibini kelishish.",
+              "why": "Ko'rsatish, post ko'rilishi, o'tish va tasdiqlangan murojaat alohida natijalardir. Ularni bitta raqamga qo'shmaymiz."
+            },
+            {
+              "criterion": "Bandlov shartlari",
+              "check": "Mavjud sanalar, to'lov, garov, qaytarish va bekor qilish tartibini buyurtmachidan olish.",
+              "why": "Reklamadagi qiziqish faqat shartlar kelishilgach haqiqiy bandlovga aylanishi mumkin."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Vazifa va chegaralar",
+              "deliverable": "Taklif, xizmat hududi, asosiy maqsad va tekshiriladigan taxminlar yozilgan reja.",
+              "approval": "Buyurtmachi xizmat shartlari va murojaatga javob beradigan mas'ulni tasdiqlaydi."
+            },
+            {
+              "stage": "Format va xarajatlar",
+              "deliverable": "Telegram Ads hamda bevosita kanal postlari uchun alohida variantlar; media, tayyorlash va boshqarish xarajatlari ajratilgan hisob.",
+              "approval": "Buyurtmachi xarajat chegarasini, ijrochi esa platforma yoki kanalning amaldagi shartlarini tekshiradi."
+            },
+            {
+              "stage": "Matn, sahifa va tekshiruv",
+              "deliverable": "Reklama matni, ochiladigan sahifa va sinov havolalari. Moderatsiya uchun material topshiradigan hamda tuzatadigan mas'ul belgilanadi.",
+              "approval": "Buyurtmachi mahsulot haqidagi faktlarni tasdiqlaydi. Telegram Ads qarorini platforma, bevosita postni kanal egasi ko'rib chiqadi; tasdiq kafolatlanmaydi."
+            },
+            {
+              "stage": "Joylashtirish va hisobot",
+              "deliverable": "Kelishilgan davrdagi mavjud statistika, manbalar bo'yicha murojaatlar va keyingi sinov uchun tavsiyalar.",
+              "approval": "Mas'ullar ishga tushirishni kelishadi, buyurtmachi esa qaysi murojaatlar tegishli ekanini tekshiradi."
+            },
+            {
+              "stage": "Ijara jadvalini tekshirish",
+              "deliverable": "Uskuna, boshlanish va qaytarish sanalari bo'yicha savollar; tasdiqlangan bandlovning alohida belgisi.",
+              "approval": "Ijara mas'uli mavjudlik va topshirish shartlarini tekshiradi, mijoz bilan bandlovni kelishadi."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Bir martalik post ijara jadvaliga qanday moslashtiriladi?",
+              "a": "Post uchun amal qiladigan sanalar va mavjudlikni tekshirish yo'lini ko'rsating. Jadval o'zgarganda matnni tahrirlash yoki postni olib tashlash mumkinmi, kanal egasi bilan oldindan kelishing. Telegram Ads uchun ham yangilash va to'xtatish mas'ulini belgilang; e'lon bandlov tasdig'ining o'rnini bosmaydi."
+            },
+            {
+              "q": "Telegram Ads va kanaldagi pulli post o'rtasida qanday farq bor?",
+              "a": "Telegram Ads rasmiy reklama platformasi orqali rejalashtiriladi. Bevosita postning sanasi, matni va joylashtirish shartlari kanal egasi bilan kelishiladi. Bir format uchun berilgan rozilik ikkinchi formatni avtomatik tasdiqlamaydi; ularning xarajat va hisobotlarini alohida ko'rsatish kerak."
+            },
+            {
+              "q": "Ikki variantning xarajatini qanday solishtirish mumkin?",
+              "a": "Bir xil valyuta va davrni tanlang. CPM mingta ko'rsatish uchun xarajatni bildiradi. Telegram Ads byudjeti va CPM orqali hisobiy ko'rsatishlar, post narxi va kutilgan ko'rilishlar orqali esa kanal uchun hisobiy CPM olinadi. Ko'rsatish bilan post ko'rilishi bir xil o'lchov emas. Qo'shimcha xarajatlarni alohida kiriting. Bu hisob noyob auditoriya yoki sotuv prognozi emas."
+            },
+            {
+              "q": "Ishni boshlash uchun tayyor kanal kerakmi?",
+              "a": "Avval foydalanuvchi havoladan keyin qayerga borishi va nima qilishi aniqlanadi. Tanlangan format uchun qaysi manzilga havola berish mumkinligi amaldagi qoidalardan tekshiriladi. Kanal yoki boshqa o'tish sahifasida taklif, aloqa usuli va murojaatga javob beradigan mas'ul tayyor bo'lishi kerak."
+            }
+          ],
+          "briefPrompts": [
+            "Reklama qilinadigan uskuna turlari va foydalanish cheklovlarini yozing.",
+            "Boshlanish va qaytarish sanalarini tekshirish uchun kimga murojaat qilinadi?",
+            "Qarshidagi olish joyi va yetkazish hamda qaytarib olish hududini belgilang.",
+            "To'lov, garov va bekor qilish shartlarini buyurtmachi bilan aniqlashtiring.",
+            "Jadval o'zgarganda reklama va kanal postini kim yangilaydi?",
+            "Xarajat chegarasi, reklama davri va tasdiqlangan bandlov mezonini yozing."
+          ]
+        },
+        "ru": {
+          "title": "Telegram-реклама в Карши: аренда оборудования | Muna Media",
+          "description": "Telegram Ads и реклама в каналах для Карши: аренда оборудования, даты, территория передачи и учет подтвержденных бронирований.",
+          "h1": "Telegram Ads и платные размещения в Карши",
+          "intro": "В рекламе аренды нужные клиенту даты так же важны, как фотография оборудования. Для Telegram-плана в Карши опишите проверку наличия, бронирование и передачу. При обсуждении с Muna Media официальную Telegram Ads и прямые посты подбирают под этот путь заказа: просмотры не заменяют свободное оборудование на нужный период.",
+          "localContext": {
+            "heading": "Получение в Карши и доставка по территории",
+            "text": "Город Карши расположен в Кашкадарьинской области. Самовывоз из города, доставка на другой адрес и обратный забор требуют отдельных условий. В брифе укажите адрес, способ передачи и порядок ответа на запросы вне обслуживаемой территории. Название областного канала само по себе не подтверждает, что его читателям подходят эти логистические условия."
+          },
+          "scenario": {
+            "heading": "Пример планирования: бронирование оборудования на даты",
+            "text": "Предлагаемый пример планирования: служба аренды оборудования в Карши собирает запросы с датами начала и возврата. Клиент сообщает тип оборудования, срок использования и адрес. Ответственный проверяет доступность, затем согласует передачу и возврат. Бронь не отмечают подтвержденной до согласования условий резервирования и оплаты. Это не действующее предложение аренды и не выполненная рекламная кампания.",
+            "questions": [
+              "Какое оборудование свободно на нужный период и кто обновляет эти данные?",
+              "Что проверяют при получении и возврате оборудования?",
+              "Кто объясняет и подтверждает условия доставки, залога и отмены?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Официальная Telegram Ads",
+              "check": "Проверить актуальные форматы, допустимые ссылки, настройки аудитории и условия оплаты в рекламном кабинете.",
+              "why": "Реклама через платформу и пост, купленный у владельца канала, имеют разные условия размещения."
+            },
+            {
+              "criterion": "Прямое платное размещение в канале",
+              "check": "Запросить период статистики, дату публикации, срок сохранения поста, условия правок и удаления.",
+              "why": "Число подписчиков само по себе не доказывает будущие просмотры поста или покупки."
+            },
+            {
+              "criterion": "География аудитории",
+              "check": "Проверить доступные сведения о местоположении читателей и способ их получения, а не только название канала.",
+              "why": "Название города не подтверждает местную аудиторию. Возможность точного выбора города в Telegram Ads заранее не обещаем."
+            },
+            {
+              "criterion": "Креатив и посадочная страница",
+              "check": "Сопоставить предложение, язык объявления, призыв к действию и условия на странице перехода.",
+              "why": "После клика человек должен понимать, как выполнить обещанное действие и какие ограничения действуют."
+            },
+            {
+              "criterion": "Измерение",
+              "check": "Согласовать отдельные ссылки для источников, доступную статистику и порядок учета обращений.",
+              "why": "Показы, просмотры поста, переходы и подтвержденные заявки обозначают разные действия. Их нельзя складывать в один результат."
+            },
+            {
+              "criterion": "Условия бронирования",
+              "check": "Получить у заказчика доступные даты, порядок оплаты, залога, возврата и отмены.",
+              "why": "Интерес из рекламы может стать действительной бронью только после согласования условий."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Задача и границы",
+              "deliverable": "План с предложением, территорией обслуживания, основной целью и гипотезами для проверки.",
+              "approval": "Заказчик подтверждает условия услуги и назначает ответственного за обращения."
+            },
+            {
+              "stage": "Форматы и расходы",
+              "deliverable": "Отдельные варианты Telegram Ads и прямых постов; расчет с разделением медиабюджета, подготовки и ведения.",
+              "approval": "Заказчик согласует предел расходов, исполнитель проверяет актуальные условия платформы или канала."
+            },
+            {
+              "stage": "Креатив, переход и проверка",
+              "deliverable": "Тексты, посадочная страница и тестовые ссылки. Назначены ответственные за подачу на модерацию и исправления.",
+              "approval": "Заказчик подтверждает факты о продукте. Решение по Telegram Ads принимает платформа, по прямому посту согласование идет с каналом; одобрение не гарантируется."
+            },
+            {
+              "stage": "Размещение и отчет",
+              "deliverable": "Доступная статистика за согласованный период, обращения по источникам и предложения для следующего теста.",
+              "approval": "Ответственные согласуют запуск, заказчик проверяет, какие обращения соответствуют задаче."
+            },
+            {
+              "stage": "Проверка расписания аренды",
+              "deliverable": "Вопросы об оборудовании, начале и возврате; отдельный статус подтвержденной брони.",
+              "approval": "Ответственный за аренду проверяет доступность и условия передачи, согласует бронь с клиентом."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Как согласовать разовый пост с меняющимся расписанием аренды?",
+              "a": "Укажите период предложения и способ проверки наличия. Заранее согласуйте с владельцем канала, можно ли изменить или снять пост при изменении расписания. Для Telegram Ads также назначьте ответственного за обновление и остановку. Объявление не заменяет подтверждение бронирования."
+            },
+            {
+              "q": "Чем Telegram Ads отличается от платного поста в канале?",
+              "a": "Telegram Ads планируют через официальную рекламную платформу. Дату, текст и условия прямой публикации согласуют с владельцем канала. Согласование одного формата не означает автоматического допуска другого. Расходы и отчетность по двум способам размещения нужно показывать отдельно."
+            },
+            {
+              "q": "Как сравнить расходы на два формата?",
+              "a": "Выберите одну валюту и одинаковый период оценки. CPM означает стоимость тысячи показов. Бюджет и CPM для Telegram Ads позволяют рассчитать условные показы. Цена прямого поста и ожидаемые просмотры дают его условный CPM. Показы и просмотры поста не являются одинаковыми измерениями. Подготовку и прочие расходы учитывайте отдельно. Расчет не прогнозирует уникальную аудиторию или продажи."
+            },
+            {
+              "q": "Нужен ли готовый канал до начала работы?",
+              "a": "Сначала определяют, куда человек перейдет из рекламы и что должен там сделать. Допустимый адрес перехода проверяют по актуальным правилам выбранного формата. В канале или на другой посадочной странице должны быть понятное предложение, способ связи и ответственный за ответы."
+            }
+          ],
+          "briefPrompts": [
+            "Перечислите оборудование и ограничения его использования.",
+            "Кто проверяет даты начала аренды и возврата?",
+            "Укажите место получения в Карши, территорию доставки и обратного забора.",
+            "Уточните с заказчиком оплату, залог и условия отмены.",
+            "Кто обновляет рекламу и прямой пост при изменении расписания?",
+            "Задайте предел расходов, период и критерий подтвержденного бронирования."
+          ]
+        }
+      }
+    },
+    {
+      "cityId": "buxoro",
+      "locales": {
+        "uz": {
+          "title": "Buxoroda Telegram reklama: amaliy mashg'ulot | Muna Media",
+          "description": "Buxoro uchun Telegram Ads va pulli kanal postlari: amaliy mashg'ulotga yozilish, taklif tarkibi, sana, manzil va qatnashishni rejalashtirish.",
+          "h1": "Buxoroda Telegram reklama kampaniyasini tayyorlash",
+          "intro": "Pulli amaliy mashg'ulot reklamasida qatnashuvchi nima tayyorlashi, nimalar narxga kirishi va joy qanday tasdiqlanishi tushunarli bo'lsin. Buxoro uchun Telegram rejasini shu savollardan boshlang. Muna Media bilan muhokamada Telegram Ads va kanallardagi bevosita pulli postlar qatnashishga olib boradigan yo'l bo'yicha alohida baholanadi.",
+          "localContext": {
+            "heading": "Buxorodagi manzil va tadbirga yetib kelish",
+            "text": "Buxoro shahri Buxoro viloyatida joylashgan. Shahardagi mashg'ulotga kelish imkoniyatini kanalning viloyat nomi bilan atalishidan bilib bo'lmaydi. Manzil, boshlanish vaqti va qatnashish shaklini ochiq ko'rsating. Auditoriyani mahalliy aholi yoki mehmonlar deb oldindan tasvirlash o'rniga, tadbir kim uchun ochiq va qaysi tilda o'tishini buyurtmachidan so'rang."
+          },
+          "scenario": {
+            "heading": "Rejalashtirish misoli: kattalar uchun ijodiy mashg'ulot",
+            "text": "Taklif etilayotgan rejalashtirish misoli: Buxoroda kattalar uchun pulli ijodiy mashg'ulotga yozilish rejalashtiriladi. Sahifada qatnashuvchi bajaradigan ish, beriladigan materiallar va tayyor buyumni olib ketish sharti tushuntiriladi. Ariza yuborish bilan to'lov va joy tasdig'i ajratiladi. Guruh to'lsa, postdagi qabul holatini yangilash tartibi oldindan kelishiladi. Misol o'tkazilgan tadbir yoki agentlik natijasi emas.",
+            "questions": [
+              "Mashg'ulotda nimalar tayyorlanadi va materiallar taklifga kiradimi?",
+              "Qatnashish uchun qanday tayyorgarlik kerak va dars qaysi tilda o'tadi?",
+              "Joy qachon tasdiqlanadi va sana o'zgarsa yoki mijoz kelolmasa qanday javob beriladi?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Rasmiy Telegram Ads",
+              "check": "Reklama kabinetidagi amaldagi format, havola, auditoriyani tanlash imkoniyatlari va to'lov shartlarini tekshirish.",
+              "why": "Platformadagi reklama bilan kanal egasidan sotib olinadigan postning shartlari bir xil emas."
+            },
+            {
+              "criterion": "Kanalga bevosita pulli joylashtirish",
+              "check": "Kanal egasidan statistika davri, post sanasi, lentada turish muddati, tahrir va o'chirish shartlarini so'rash.",
+              "why": "Obunachilar sonining o'zi postni qancha odam ko'rishini yoki xarid qilishini ko'rsatmaydi."
+            },
+            {
+              "criterion": "Auditoriya geografiyasi",
+              "check": "Kanal nomidan tashqari, auditoriya joylashuviga doir mavjud dalilni va bu ma'lumot qanday olinganini tekshirish.",
+              "why": "Shahar nomi mahalliy auditoriyani isbotlamaydi. Telegram Ads orqali aynan shahar bo'yicha tanlash mumkinligini oldindan va'da qilmaymiz."
+            },
+            {
+              "criterion": "Matn va havola ochadigan sahifa",
+              "check": "Taklif, reklama tili, chaqiriq va o'tish sahifasidagi shartlarni bir-biriga solishtirish.",
+              "why": "Foydalanuvchi havolani ochgach reklamada aytilgan ishni ortiqcha izlanmasdan bajara olishi kerak."
+            },
+            {
+              "criterion": "Natijani o'lchash",
+              "check": "Har bir manba uchun alohida havola, mavjud statistika va murojaatni hisobga olish tartibini kelishish.",
+              "why": "Ko'rsatish, post ko'rilishi, o'tish va tasdiqlangan murojaat alohida natijalardir. Ularni bitta raqamga qo'shmaymiz."
+            },
+            {
+              "criterion": "Qatnashish tarkibi",
+              "check": "Materiallar, davomiylik, tayyor ish va qabul shartlarini sahifada ko'rsatish.",
+              "why": "Reklamadagi surat qatnashuvchi aynan nimalar olishini o'z-o'zidan tushuntirmaydi."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Vazifa va chegaralar",
+              "deliverable": "Taklif, xizmat hududi, asosiy maqsad va tekshiriladigan taxminlar yozilgan reja.",
+              "approval": "Buyurtmachi xizmat shartlari va murojaatga javob beradigan mas'ulni tasdiqlaydi."
+            },
+            {
+              "stage": "Format va xarajatlar",
+              "deliverable": "Telegram Ads hamda bevosita kanal postlari uchun alohida variantlar; media, tayyorlash va boshqarish xarajatlari ajratilgan hisob.",
+              "approval": "Buyurtmachi xarajat chegarasini, ijrochi esa platforma yoki kanalning amaldagi shartlarini tekshiradi."
+            },
+            {
+              "stage": "Matn, sahifa va tekshiruv",
+              "deliverable": "Reklama matni, ochiladigan sahifa va sinov havolalari. Moderatsiya uchun material topshiradigan hamda tuzatadigan mas'ul belgilanadi.",
+              "approval": "Buyurtmachi mahsulot haqidagi faktlarni tasdiqlaydi. Telegram Ads qarorini platforma, bevosita postni kanal egasi ko'rib chiqadi; tasdiq kafolatlanmaydi."
+            },
+            {
+              "stage": "Joylashtirish va hisobot",
+              "deliverable": "Kelishilgan davrdagi mavjud statistika, manbalar bo'yicha murojaatlar va keyingi sinov uchun tavsiyalar.",
+              "approval": "Mas'ullar ishga tushirishni kelishadi, buyurtmachi esa qaysi murojaatlar tegishli ekanini tekshiradi."
+            },
+            {
+              "stage": "Tadbirga yozilishni kelishish",
+              "deliverable": "Taklif tarkibi, joyni tasdiqlash va sana o'zgarishiga javob tartibi; qatnashganlar alohida hisobi.",
+              "approval": "Tadbir tashkilotchisi mazmun, materiallar, jadval va qabul shartlarini tasdiqlaydi."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Ariza kelishi joy sotilganini anglatadimi?",
+              "a": "Yo'q. Ariza, joy tasdig'i va to'lovni alohida belgilang. Qatnashishni ham keyin alohida hisoblang. To'lov va bekor qilish shartlarini tashkilotchi tasdiqlaydi; reklama ularning o'rniga yangi shart o'ylab topmasligi kerak."
+            },
+            {
+              "q": "Telegram Ads va kanaldagi pulli post o'rtasida qanday farq bor?",
+              "a": "Telegram Ads rasmiy reklama platformasi orqali rejalashtiriladi. Bevosita postning sanasi, matni va joylashtirish shartlari kanal egasi bilan kelishiladi. Bir format uchun berilgan rozilik ikkinchi formatni avtomatik tasdiqlamaydi; ularning xarajat va hisobotlarini alohida ko'rsatish kerak."
+            },
+            {
+              "q": "Ikki variantning xarajatini qanday solishtirish mumkin?",
+              "a": "Bir xil valyuta va davrni tanlang. CPM mingta ko'rsatish uchun xarajatni bildiradi. Telegram Ads byudjeti va CPM orqali hisobiy ko'rsatishlar, post narxi va kutilgan ko'rilishlar orqali esa kanal uchun hisobiy CPM olinadi. Ko'rsatish bilan post ko'rilishi bir xil o'lchov emas. Qo'shimcha xarajatlarni alohida kiriting. Bu hisob noyob auditoriya yoki sotuv prognozi emas."
+            },
+            {
+              "q": "Ishni boshlash uchun tayyor kanal kerakmi?",
+              "a": "Avval foydalanuvchi havoladan keyin qayerga borishi va nima qilishi aniqlanadi. Tanlangan format uchun qaysi manzilga havola berish mumkinligi amaldagi qoidalardan tekshiriladi. Kanal yoki boshqa o'tish sahifasida taklif, aloqa usuli va murojaatga javob beradigan mas'ul tayyor bo'lishi kerak."
+            }
+          ],
+          "briefPrompts": [
+            "Mashg'ulot mazmuni va qatnashuvchi olib ketadigan natijani yozing.",
+            "Materiallar, davomiylik va boshqa tarkibiy qismlarni tasdiqlang.",
+            "Buxorodagi manzil, sana, vaqt va mashg'ulot tilini ko'rsating.",
+            "Joy tasdig'i, to'lov va bekor qilish tartibini tashkilotchi bilan kelishing.",
+            "Guruh to'lsa yoki sana o'zgarsa matnni kim yangilaydi?",
+            "Reklama xarajati chegarasi va hisoblanadigan bosqichlarni belgilang."
+          ]
+        },
+        "ru": {
+          "title": "Telegram-реклама в Бухаре: практическое занятие | Muna Media",
+          "description": "Telegram Ads и платные посты для Бухары: запись на практическое занятие, состав предложения, дата, адрес и учет участия.",
+          "h1": "Подготовка Telegram-рекламы в Бухаре",
+          "intro": "В рекламе платного практического занятия нужно объяснить, что сделает участник, что включено в стоимость и как подтверждают место. Начните Telegram-план для Бухары с этих вопросов. При обсуждении с Muna Media официальную Telegram Ads и прямые платные публикации оценивают отдельно по пути от интереса к участию.",
+          "localContext": {
+            "heading": "Адрес в Бухаре и возможность приехать на занятие",
+            "text": "Город Бухара расположен в Бухарской области. Название областного канала не показывает, смогут ли читатели приехать на городское занятие. Открыто укажите адрес, время начала и формат участия. Вместо предположений о местных жителях или гостях спросите заказчика, кому доступно мероприятие и на каком языке его проводят."
+          },
+          "scenario": {
+            "heading": "Пример планирования: творческое занятие для взрослых",
+            "text": "Предлагаемый пример планирования: в Бухаре собирают записи на платное творческое занятие для взрослых. Страница описывает работу участника, предоставляемые материалы и условия получения готового изделия. Заявку отделяют от оплаты и подтверждения места. Порядок обновления статуса набора в посте при заполнении группы согласуют заранее. Это не проведенное мероприятие и не результат агентства.",
+            "questions": [
+              "Что участник изготовит и входят ли материалы в предложение?",
+              "Какая подготовка нужна и на каком языке проходит занятие?",
+              "Когда место подтверждено и как отвечают при переносе даты или отказе участника?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Официальная Telegram Ads",
+              "check": "Проверить актуальные форматы, допустимые ссылки, настройки аудитории и условия оплаты в рекламном кабинете.",
+              "why": "Реклама через платформу и пост, купленный у владельца канала, имеют разные условия размещения."
+            },
+            {
+              "criterion": "Прямое платное размещение в канале",
+              "check": "Запросить период статистики, дату публикации, срок сохранения поста, условия правок и удаления.",
+              "why": "Число подписчиков само по себе не доказывает будущие просмотры поста или покупки."
+            },
+            {
+              "criterion": "География аудитории",
+              "check": "Проверить доступные сведения о местоположении читателей и способ их получения, а не только название канала.",
+              "why": "Название города не подтверждает местную аудиторию. Возможность точного выбора города в Telegram Ads заранее не обещаем."
+            },
+            {
+              "criterion": "Креатив и посадочная страница",
+              "check": "Сопоставить предложение, язык объявления, призыв к действию и условия на странице перехода.",
+              "why": "После клика человек должен понимать, как выполнить обещанное действие и какие ограничения действуют."
+            },
+            {
+              "criterion": "Измерение",
+              "check": "Согласовать отдельные ссылки для источников, доступную статистику и порядок учета обращений.",
+              "why": "Показы, просмотры поста, переходы и подтвержденные заявки обозначают разные действия. Их нельзя складывать в один результат."
+            },
+            {
+              "criterion": "Состав участия",
+              "check": "Указать материалы, продолжительность, готовую работу и условия приема на странице перехода.",
+              "why": "Фотография в рекламе сама по себе не объясняет, что именно получит участник."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Задача и границы",
+              "deliverable": "План с предложением, территорией обслуживания, основной целью и гипотезами для проверки.",
+              "approval": "Заказчик подтверждает условия услуги и назначает ответственного за обращения."
+            },
+            {
+              "stage": "Форматы и расходы",
+              "deliverable": "Отдельные варианты Telegram Ads и прямых постов; расчет с разделением медиабюджета, подготовки и ведения.",
+              "approval": "Заказчик согласует предел расходов, исполнитель проверяет актуальные условия платформы или канала."
+            },
+            {
+              "stage": "Креатив, переход и проверка",
+              "deliverable": "Тексты, посадочная страница и тестовые ссылки. Назначены ответственные за подачу на модерацию и исправления.",
+              "approval": "Заказчик подтверждает факты о продукте. Решение по Telegram Ads принимает платформа, по прямому посту согласование идет с каналом; одобрение не гарантируется."
+            },
+            {
+              "stage": "Размещение и отчет",
+              "deliverable": "Доступная статистика за согласованный период, обращения по источникам и предложения для следующего теста.",
+              "approval": "Ответственные согласуют запуск, заказчик проверяет, какие обращения соответствуют задаче."
+            },
+            {
+              "stage": "Согласование записи",
+              "deliverable": "Состав предложения, подтверждение места и порядок ответа при переносе; отдельный учет посещений.",
+              "approval": "Организатор утверждает содержание, материалы, расписание и условия приема."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Означает ли заявка, что место продано?",
+              "a": "Нет. Заявку, подтверждение места и оплату отмечают отдельно. Фактическое участие также учитывают отдельным действием. Условия оплаты и отмены подтверждает организатор; реклама не должна придумывать вместо него новые обязательства."
+            },
+            {
+              "q": "Чем Telegram Ads отличается от платного поста в канале?",
+              "a": "Telegram Ads планируют через официальную рекламную платформу. Дату, текст и условия прямой публикации согласуют с владельцем канала. Согласование одного формата не означает автоматического допуска другого. Расходы и отчетность по двум способам размещения нужно показывать отдельно."
+            },
+            {
+              "q": "Как сравнить расходы на два формата?",
+              "a": "Выберите одну валюту и одинаковый период оценки. CPM означает стоимость тысячи показов. Бюджет и CPM для Telegram Ads позволяют рассчитать условные показы. Цена прямого поста и ожидаемые просмотры дают его условный CPM. Показы и просмотры поста не являются одинаковыми измерениями. Подготовку и прочие расходы учитывайте отдельно. Расчет не прогнозирует уникальную аудиторию или продажи."
+            },
+            {
+              "q": "Нужен ли готовый канал до начала работы?",
+              "a": "Сначала определяют, куда человек перейдет из рекламы и что должен там сделать. Допустимый адрес перехода проверяют по актуальным правилам выбранного формата. В канале или на другой посадочной странице должны быть понятное предложение, способ связи и ответственный за ответы."
+            }
+          ],
+          "briefPrompts": [
+            "Опишите содержание занятия и работу, которую участник заберет с собой.",
+            "Подтвердите материалы, продолжительность и остальные части предложения.",
+            "Укажите адрес в Бухаре, дату, время и язык занятия.",
+            "Согласуйте с организатором подтверждение места, оплату и отмену.",
+            "Кто изменит текст при заполнении группы или переносе даты?",
+            "Задайте предел расходов на рекламу и отдельные этапы учета."
+          ]
+        }
+      }
+    },
+    {
+      "cityId": "margilon",
+      "locales": {
+        "uz": {
+          "title": "Marg'ilonda Telegram reklama: mato namunalari | Muna Media",
+          "description": "Marg'ilon uchun Telegram Ads va kanal postlari: biznes xaridiga mato namunasi, mahsulot tavsifi, hudud va mazmunli so'rovlarni rejalashtirish.",
+          "h1": "Marg'ilonda Telegram orqali reklama rejalashtirish",
+          "intro": "Mato xaridi uchun reklama suratni ko'rsatishdan tashqari xarid shartlarini tekshirishga yordam berishi kerak. Marg'ilondagi loyiha uchun namuna so'rash, uchrashuv yoki mahsulot ro'yxatini olishdan bittasini asosiy maqsad tanlang. Muna Media bilan Telegram Ads va kanaldagi pulli postlarni muhokama qilishga tarkib, o'lchov birligi va buyurtma shartlarini tayyorlab keling.",
+          "localContext": {
+            "heading": "Marg'ilon uchun alohida xarid va topshirish yo'li",
+            "text": "Marg'ilon Farg'ona viloyatidagi alohida shahar. Viloyat nomidan Marg'ilondagi manzil yoki shu yerdagi o'quvchilar ulushini chiqarib bo'lmaydi. Namuna ko'rish shahardami, namuna jo'natiladimi va tayyor buyurtma qayerdan beriladi, bularni alohida so'rang. Quyidagi mato ssenariysi rejalash uchun tanlangan; u shahar iqtisodiyoti yoki mavjud mahalliy yetkazib beruvchilar haqidagi dalil emas."
+          },
+          "scenario": {
+            "heading": "Rejalashtirish misoli: korxona uchun mato namunasini so'rash",
+            "text": "Taklif etilayotgan rejalashtirish misoli: Marg'ilonda tikuv korxonalariga mato namunasini ko'rish taklif qilinadi. Mijoz kerakli tarkib, rang, foydalanish maqsadi va hajmni yozadi. Sotuvchi namuna mavjudligini tekshiradi hamda ko'rish yoki jo'natish shartlarini kelishadi. Suratdagi rang bilan haqiqiy namunani solishtirish imkoniyati tushuntiriladi. Bu bajarilgan savdo loyihasi yoki natija haqidagi da'vo emas.",
+            "questions": [
+              "Xaridorga qaysi tarkib, kenglik va o'lchov birligi bo'yicha ma'lumot kerak?",
+              "Namuna qanday ko'rsatiladi yoki yuboriladi va buning shartlarini kim tasdiqlaydi?",
+              "Bir dona mahsulot so'ragan odam bilan korxona uchun xarid qilayotgan mijoz qanday ajratiladi?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Rasmiy Telegram Ads",
+              "check": "Reklama kabinetidagi amaldagi format, havola, auditoriyani tanlash imkoniyatlari va to'lov shartlarini tekshirish.",
+              "why": "Platformadagi reklama bilan kanal egasidan sotib olinadigan postning shartlari bir xil emas."
+            },
+            {
+              "criterion": "Kanalga bevosita pulli joylashtirish",
+              "check": "Kanal egasidan statistika davri, post sanasi, lentada turish muddati, tahrir va o'chirish shartlarini so'rash.",
+              "why": "Obunachilar sonining o'zi postni qancha odam ko'rishini yoki xarid qilishini ko'rsatmaydi."
+            },
+            {
+              "criterion": "Auditoriya geografiyasi",
+              "check": "Kanal nomidan tashqari, auditoriya joylashuviga doir mavjud dalilni va bu ma'lumot qanday olinganini tekshirish.",
+              "why": "Shahar nomi mahalliy auditoriyani isbotlamaydi. Telegram Ads orqali aynan shahar bo'yicha tanlash mumkinligini oldindan va'da qilmaymiz."
+            },
+            {
+              "criterion": "Matn va havola ochadigan sahifa",
+              "check": "Taklif, reklama tili, chaqiriq va o'tish sahifasidagi shartlarni bir-biriga solishtirish.",
+              "why": "Foydalanuvchi havolani ochgach reklamada aytilgan ishni ortiqcha izlanmasdan bajara olishi kerak."
+            },
+            {
+              "criterion": "Natijani o'lchash",
+              "check": "Har bir manba uchun alohida havola, mavjud statistika va murojaatni hisobga olish tartibini kelishish.",
+              "why": "Ko'rsatish, post ko'rilishi, o'tish va tasdiqlangan murojaat alohida natijalardir. Ularni bitta raqamga qo'shmaymiz."
+            },
+            {
+              "criterion": "Biznes xaridiga mos so'rov",
+              "check": "Foydalanish maqsadi, mahsulot xususiyatlari va kerakli hajmni so'rash.",
+              "why": "Namunaga qiziqish bilan sotuvchi shartlariga mos tijorat so'rovi bir xil natija emas."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Vazifa va chegaralar",
+              "deliverable": "Taklif, xizmat hududi, asosiy maqsad va tekshiriladigan taxminlar yozilgan reja.",
+              "approval": "Buyurtmachi xizmat shartlari va murojaatga javob beradigan mas'ulni tasdiqlaydi."
+            },
+            {
+              "stage": "Format va xarajatlar",
+              "deliverable": "Telegram Ads hamda bevosita kanal postlari uchun alohida variantlar; media, tayyorlash va boshqarish xarajatlari ajratilgan hisob.",
+              "approval": "Buyurtmachi xarajat chegarasini, ijrochi esa platforma yoki kanalning amaldagi shartlarini tekshiradi."
+            },
+            {
+              "stage": "Matn, sahifa va tekshiruv",
+              "deliverable": "Reklama matni, ochiladigan sahifa va sinov havolalari. Moderatsiya uchun material topshiradigan hamda tuzatadigan mas'ul belgilanadi.",
+              "approval": "Buyurtmachi mahsulot haqidagi faktlarni tasdiqlaydi. Telegram Ads qarorini platforma, bevosita postni kanal egasi ko'rib chiqadi; tasdiq kafolatlanmaydi."
+            },
+            {
+              "stage": "Joylashtirish va hisobot",
+              "deliverable": "Kelishilgan davrdagi mavjud statistika, manbalar bo'yicha murojaatlar va keyingi sinov uchun tavsiyalar.",
+              "approval": "Mas'ullar ishga tushirishni kelishadi, buyurtmachi esa qaysi murojaatlar tegishli ekanini tekshiradi."
+            },
+            {
+              "stage": "Namuna so'rovini tayyorlash",
+              "deliverable": "Tarkib, rang, hajm va namuna usuli bo'yicha savollar; shartlari kelishilgan so'rovlar hisobi.",
+              "approval": "Sotuvchi tavsif, namuna mavjudligi va buyurtma shartlarini tasdiqlaydi."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Mato suratiga qiziqishning o'zi yetarlimi?",
+              "a": "Yo'q. Ishlatish maqsadi, kerakli xususiyat va hajm aniqlanmaguncha so'rovni mos xarid deb baholash qiyin. Namuna so'rash, namuna olish va buyurtmani kelishish alohida belgilanadi. Mahsulot xususiyatlari va narxga oid har qanday ma'lumotni sotuvchi tasdiqlaydi."
+            },
+            {
+              "q": "Telegram Ads va kanaldagi pulli post o'rtasida qanday farq bor?",
+              "a": "Telegram Ads rasmiy reklama platformasi orqali rejalashtiriladi. Bevosita postning sanasi, matni va joylashtirish shartlari kanal egasi bilan kelishiladi. Bir format uchun berilgan rozilik ikkinchi formatni avtomatik tasdiqlamaydi; ularning xarajat va hisobotlarini alohida ko'rsatish kerak."
+            },
+            {
+              "q": "Ikki variantning xarajatini qanday solishtirish mumkin?",
+              "a": "Bir xil valyuta va davrni tanlang. CPM mingta ko'rsatish uchun xarajatni bildiradi. Telegram Ads byudjeti va CPM orqali hisobiy ko'rsatishlar, post narxi va kutilgan ko'rilishlar orqali esa kanal uchun hisobiy CPM olinadi. Ko'rsatish bilan post ko'rilishi bir xil o'lchov emas. Qo'shimcha xarajatlarni alohida kiriting. Bu hisob noyob auditoriya yoki sotuv prognozi emas."
+            },
+            {
+              "q": "Ishni boshlash uchun tayyor kanal kerakmi?",
+              "a": "Avval foydalanuvchi havoladan keyin qayerga borishi va nima qilishi aniqlanadi. Tanlangan format uchun qaysi manzilga havola berish mumkinligi amaldagi qoidalardan tekshiriladi. Kanal yoki boshqa o'tish sahifasida taklif, aloqa usuli va murojaatga javob beradigan mas'ul tayyor bo'lishi kerak."
+            }
+          ],
+          "briefPrompts": [
+            "Mato tarkibi, kengligi, ranglari va o'lchov birliklarini yozing.",
+            "Taklif korxonalar xaridi uchunmi yoki chakana xarid uchunmi?",
+            "Marg'ilonda namuna ko'rish va boshqa manzilga yuborish shartlarini ajrating.",
+            "Namuna va asosiy buyurtma mavjudligini kim tasdiqlaydi?",
+            "Sotuvchi belgilagan buyurtma hajmi va hisoblash shartlarini ko'rsating.",
+            "Reklama davri, xarajat chegarasi va mos tijorat so'rovi mezonini belgilang."
+          ]
+        },
+        "ru": {
+          "title": "Telegram-реклама в Маргилане: образцы ткани | Muna Media",
+          "description": "Telegram Ads и посты в каналах для Маргилана: запрос образцов ткани для бизнеса, характеристики, территория и подходящие коммерческие обращения.",
+          "h1": "Планирование рекламы в Telegram в Маргилане",
+          "intro": "Реклама ткани должна помогать проверить условия закупки, а не только показать фотографию. Для проекта в Маргилане выберите основное действие: запрос образца, встречу или получение списка товаров. Для обсуждения Telegram Ads и прямых платных постов с Muna Media подготовьте состав, единицы измерения и условия заказа.",
+          "localContext": {
+            "heading": "Отдельный путь закупки и передачи для Маргилана",
+            "text": "Маргилан является отдельным городом Ферганской области. По названию области нельзя определить адрес в Маргилане или долю читателей из города. Отдельно выясните, где показывают образец, отправляют ли его и откуда выдают готовый заказ. Сценарий с тканью выбран для планирования: он не доказывает специализацию городской экономики или наличие местных поставщиков."
+          },
+          "scenario": {
+            "heading": "Пример планирования: запрос образцов ткани для предприятия",
+            "text": "Предлагаемый пример планирования: в Маргилане швейным предприятиям предлагают посмотреть образцы ткани. Клиент указывает состав, цвет, назначение и объем закупки. Продавец проверяет наличие образцов и согласует просмотр или отправку. Отдельно объясняют возможность сравнить цвет на фотографии с реальным образцом. Это не выполненный торговый проект и не заявление о результатах.",
+            "questions": [
+              "Какие сведения о составе, ширине и единице измерения нужны покупателю?",
+              "Как показывают или отправляют образец и кто подтверждает условия?",
+              "Как отличить запрос единичного товара от закупки для предприятия?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Официальная Telegram Ads",
+              "check": "Проверить актуальные форматы, допустимые ссылки, настройки аудитории и условия оплаты в рекламном кабинете.",
+              "why": "Реклама через платформу и пост, купленный у владельца канала, имеют разные условия размещения."
+            },
+            {
+              "criterion": "Прямое платное размещение в канале",
+              "check": "Запросить период статистики, дату публикации, срок сохранения поста, условия правок и удаления.",
+              "why": "Число подписчиков само по себе не доказывает будущие просмотры поста или покупки."
+            },
+            {
+              "criterion": "География аудитории",
+              "check": "Проверить доступные сведения о местоположении читателей и способ их получения, а не только название канала.",
+              "why": "Название города не подтверждает местную аудиторию. Возможность точного выбора города в Telegram Ads заранее не обещаем."
+            },
+            {
+              "criterion": "Креатив и посадочная страница",
+              "check": "Сопоставить предложение, язык объявления, призыв к действию и условия на странице перехода.",
+              "why": "После клика человек должен понимать, как выполнить обещанное действие и какие ограничения действуют."
+            },
+            {
+              "criterion": "Измерение",
+              "check": "Согласовать отдельные ссылки для источников, доступную статистику и порядок учета обращений.",
+              "why": "Показы, просмотры поста, переходы и подтвержденные заявки обозначают разные действия. Их нельзя складывать в один результат."
+            },
+            {
+              "criterion": "Соответствие бизнес-закупке",
+              "check": "Уточнить назначение, характеристики и необходимый объем.",
+              "why": "Интерес к образцу и коммерческий запрос, соответствующий условиям продавца, являются разными результатами."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Задача и границы",
+              "deliverable": "План с предложением, территорией обслуживания, основной целью и гипотезами для проверки.",
+              "approval": "Заказчик подтверждает условия услуги и назначает ответственного за обращения."
+            },
+            {
+              "stage": "Форматы и расходы",
+              "deliverable": "Отдельные варианты Telegram Ads и прямых постов; расчет с разделением медиабюджета, подготовки и ведения.",
+              "approval": "Заказчик согласует предел расходов, исполнитель проверяет актуальные условия платформы или канала."
+            },
+            {
+              "stage": "Креатив, переход и проверка",
+              "deliverable": "Тексты, посадочная страница и тестовые ссылки. Назначены ответственные за подачу на модерацию и исправления.",
+              "approval": "Заказчик подтверждает факты о продукте. Решение по Telegram Ads принимает платформа, по прямому посту согласование идет с каналом; одобрение не гарантируется."
+            },
+            {
+              "stage": "Размещение и отчет",
+              "deliverable": "Доступная статистика за согласованный период, обращения по источникам и предложения для следующего теста.",
+              "approval": "Ответственные согласуют запуск, заказчик проверяет, какие обращения соответствуют задаче."
+            },
+            {
+              "stage": "Подготовка запроса образца",
+              "deliverable": "Вопросы о составе, цвете, объеме и способе просмотра; учет запросов с согласованными условиями.",
+              "approval": "Продавец подтверждает характеристики, наличие образца и условия заказа."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Достаточно ли интереса к фотографии ткани?",
+              "a": "Нет. Без назначения, нужных характеристик и объема трудно оценить соответствие запросу на закупку. Запрос образца, его получение и согласование заказа отмечают отдельно. Любые сведения о характеристиках и стоимости подтверждает продавец."
+            },
+            {
+              "q": "Чем Telegram Ads отличается от платного поста в канале?",
+              "a": "Telegram Ads планируют через официальную рекламную платформу. Дату, текст и условия прямой публикации согласуют с владельцем канала. Согласование одного формата не означает автоматического допуска другого. Расходы и отчетность по двум способам размещения нужно показывать отдельно."
+            },
+            {
+              "q": "Как сравнить расходы на два формата?",
+              "a": "Выберите одну валюту и одинаковый период оценки. CPM означает стоимость тысячи показов. Бюджет и CPM для Telegram Ads позволяют рассчитать условные показы. Цена прямого поста и ожидаемые просмотры дают его условный CPM. Показы и просмотры поста не являются одинаковыми измерениями. Подготовку и прочие расходы учитывайте отдельно. Расчет не прогнозирует уникальную аудиторию или продажи."
+            },
+            {
+              "q": "Нужен ли готовый канал до начала работы?",
+              "a": "Сначала определяют, куда человек перейдет из рекламы и что должен там сделать. Допустимый адрес перехода проверяют по актуальным правилам выбранного формата. В канале или на другой посадочной странице должны быть понятное предложение, способ связи и ответственный за ответы."
+            }
+          ],
+          "briefPrompts": [
+            "Опишите состав, ширину, цвета и единицы измерения ткани.",
+            "Предложение рассчитано на закупки предприятий или розницу?",
+            "Разделите просмотр образца в Маргилане и отправку по другому адресу.",
+            "Кто подтверждает наличие образцов и основного заказа?",
+            "Укажите заданные продавцом условия объема и расчета.",
+            "Задайте период, предел расходов и критерий подходящего коммерческого запроса."
+          ]
+        }
+      }
+    },
+    {
+      "cityId": "termiz",
+      "locales": {
+        "uz": {
+          "title": "Termizda Telegram reklama: yuk tashish so'rovi | Muna Media",
+          "description": "Termiz uchun Telegram Ads va kanal postlari rejasi: ichki yuk tashish yo'nalishi, yuk ma'lumoti, hisob so'rovi va murojaatlarni tekshirish.",
+          "h1": "Termizda Telegram reklama va kanallarda pulli postlar",
+          "intro": "Yuk tashish reklamasi qaysi yo'nalish va yuk turi qabul qilinishini aniq aytsin. Termiz uchun Telegram rejasida avval hisob so'roviga kerakli ma'lumotlar, keyin reklama formatlari belgilanadi. Muna Media bilan rasmiy Telegram Ads va bevosita kanal postlarini muhokama qilishga tasdiqlangan xizmat doirasi hamda javob beradigan mas'ul haqida ma'lumot tayyorlang.",
+          "localContext": {
+            "heading": "Termizdagi manzil va tashish yo'nalishi boshqa-boshqa ma'lumot",
+            "text": "Termiz shahri Surxondaryo viloyatida joylashgan. Shaharga oid reklama barcha viloyat manzillari yoki har qanday tashish yo'nalishi uchun xizmat borligini anglatmaydi. Yukni olish va topshirish nuqtalari buyurtmachidan olinadi. Shaharning nomidan xalqaro tashish, chegaradan o'tkazish yoki maxsus ruxsatlar haqida xulosa chiqarmaymiz. Bu misolda faqat buyurtmachi tasdiqlaydigan ichki yo'nalishlar muhokama qilinadi."
+          },
+          "scenario": {
+            "heading": "Rejalashtirish misoli: ichki yuk tashish hisobini so'rash",
+            "text": "Taklif etilayotgan rejalashtirish misoli: Termiz bilan bog'liq ichki yuk tashish xizmatiga korxonalardan hisob so'rovi yig'iladi. Mijoz olish va topshirish manzili, sana, yuk turi, vazni va hajmini yuboradi. Xizmat mas'uli yo'nalish hamda yukni qabul qilish imkoniyatini tekshirgach hisob tayyorlaydi. Transport yoki bo'sh sana oldindan bor deb ko'rsatilmaydi. Misol bajarilgan tashish yoki kampaniya natijasi emas.",
+            "questions": [
+              "Yuk qayerdan olinadi, qayerga topshiriladi va qaysi sanaga kerak?",
+              "Yukning vazni, hajmi, qadoqlanishi va yuklash usuli haqida nimalar so'raladi?",
+              "Yo'nalish va yuk turini qabul qilish imkoniyatini kim tasdiqlaydi?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Rasmiy Telegram Ads",
+              "check": "Reklama kabinetidagi amaldagi format, havola, auditoriyani tanlash imkoniyatlari va to'lov shartlarini tekshirish.",
+              "why": "Platformadagi reklama bilan kanal egasidan sotib olinadigan postning shartlari bir xil emas."
+            },
+            {
+              "criterion": "Kanalga bevosita pulli joylashtirish",
+              "check": "Kanal egasidan statistika davri, post sanasi, lentada turish muddati, tahrir va o'chirish shartlarini so'rash.",
+              "why": "Obunachilar sonining o'zi postni qancha odam ko'rishini yoki xarid qilishini ko'rsatmaydi."
+            },
+            {
+              "criterion": "Auditoriya geografiyasi",
+              "check": "Kanal nomidan tashqari, auditoriya joylashuviga doir mavjud dalilni va bu ma'lumot qanday olinganini tekshirish.",
+              "why": "Shahar nomi mahalliy auditoriyani isbotlamaydi. Telegram Ads orqali aynan shahar bo'yicha tanlash mumkinligini oldindan va'da qilmaymiz."
+            },
+            {
+              "criterion": "Matn va havola ochadigan sahifa",
+              "check": "Taklif, reklama tili, chaqiriq va o'tish sahifasidagi shartlarni bir-biriga solishtirish.",
+              "why": "Foydalanuvchi havolani ochgach reklamada aytilgan ishni ortiqcha izlanmasdan bajara olishi kerak."
+            },
+            {
+              "criterion": "Natijani o'lchash",
+              "check": "Har bir manba uchun alohida havola, mavjud statistika va murojaatni hisobga olish tartibini kelishish.",
+              "why": "Ko'rsatish, post ko'rilishi, o'tish va tasdiqlangan murojaat alohida natijalardir. Ularni bitta raqamga qo'shmaymiz."
+            },
+            {
+              "criterion": "Yo'nalishga moslik",
+              "check": "Qabul qilinadigan yo'nalishlar, yuk turlari va hisob uchun kerakli ma'lumotlarni tekshirish.",
+              "why": "Umumiy yuk tashish qiziqishi bajarish mumkin bo'lgan tijorat so'rovi bilan teng emas."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Vazifa va chegaralar",
+              "deliverable": "Taklif, xizmat hududi, asosiy maqsad va tekshiriladigan taxminlar yozilgan reja.",
+              "approval": "Buyurtmachi xizmat shartlari va murojaatga javob beradigan mas'ulni tasdiqlaydi."
+            },
+            {
+              "stage": "Format va xarajatlar",
+              "deliverable": "Telegram Ads hamda bevosita kanal postlari uchun alohida variantlar; media, tayyorlash va boshqarish xarajatlari ajratilgan hisob.",
+              "approval": "Buyurtmachi xarajat chegarasini, ijrochi esa platforma yoki kanalning amaldagi shartlarini tekshiradi."
+            },
+            {
+              "stage": "Matn, sahifa va tekshiruv",
+              "deliverable": "Reklama matni, ochiladigan sahifa va sinov havolalari. Moderatsiya uchun material topshiradigan hamda tuzatadigan mas'ul belgilanadi.",
+              "approval": "Buyurtmachi mahsulot haqidagi faktlarni tasdiqlaydi. Telegram Ads qarorini platforma, bevosita postni kanal egasi ko'rib chiqadi; tasdiq kafolatlanmaydi."
+            },
+            {
+              "stage": "Joylashtirish va hisobot",
+              "deliverable": "Kelishilgan davrdagi mavjud statistika, manbalar bo'yicha murojaatlar va keyingi sinov uchun tavsiyalar.",
+              "approval": "Mas'ullar ishga tushirishni kelishadi, buyurtmachi esa qaysi murojaatlar tegishli ekanini tekshiradi."
+            },
+            {
+              "stage": "Tashish so'rovini tekshirish",
+              "deliverable": "Manzillar, sana va yuk tavsifi bo'yicha savollar; yo'nalishi tasdiqlangan so'rov belgisi.",
+              "approval": "Xizmat mas'uli yo'nalish, yukni qabul qilish va hisob shartlarini tasdiqlaydi."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Termiz sahifasi xalqaro tashish xizmatini ham anglatadimi?",
+              "a": "Yo'q. Shahar nomi xizmat yo'nalishi yoki ruxsatlarning dalili emas. Bu misol ichki yo'nalish bo'yicha so'rov tayyorlashni tushuntiradi. Har bir hisobdan oldin aniq manzillar, yuk xususiyatlari va ijro imkoniyati xizmat mas'uli bilan tekshiriladi."
+            },
+            {
+              "q": "Telegram Ads va kanaldagi pulli post o'rtasida qanday farq bor?",
+              "a": "Telegram Ads rasmiy reklama platformasi orqali rejalashtiriladi. Bevosita postning sanasi, matni va joylashtirish shartlari kanal egasi bilan kelishiladi. Bir format uchun berilgan rozilik ikkinchi formatni avtomatik tasdiqlamaydi; ularning xarajat va hisobotlarini alohida ko'rsatish kerak."
+            },
+            {
+              "q": "Ikki variantning xarajatini qanday solishtirish mumkin?",
+              "a": "Bir xil valyuta va davrni tanlang. CPM mingta ko'rsatish uchun xarajatni bildiradi. Telegram Ads byudjeti va CPM orqali hisobiy ko'rsatishlar, post narxi va kutilgan ko'rilishlar orqali esa kanal uchun hisobiy CPM olinadi. Ko'rsatish bilan post ko'rilishi bir xil o'lchov emas. Qo'shimcha xarajatlarni alohida kiriting. Bu hisob noyob auditoriya yoki sotuv prognozi emas."
+            },
+            {
+              "q": "Ishni boshlash uchun tayyor kanal kerakmi?",
+              "a": "Avval foydalanuvchi havoladan keyin qayerga borishi va nima qilishi aniqlanadi. Tanlangan format uchun qaysi manzilga havola berish mumkinligi amaldagi qoidalardan tekshiriladi. Kanal yoki boshqa o'tish sahifasida taklif, aloqa usuli va murojaatga javob beradigan mas'ul tayyor bo'lishi kerak."
+            }
+          ],
+          "briefPrompts": [
+            "Buyurtmachi tasdiqlagan ichki yo'nalishlar va qabul qilinmaydigan yuklarni yozing.",
+            "Olish va topshirish manzillari bo'yicha qanday aniqlik kerak?",
+            "Vazn, hajm, qadoqlash va yuklash uchun zarur savollarni belgilang.",
+            "Sana va yo'nalish imkoniyatini kim tekshiradi?",
+            "Hisobga qaysi xarajatlar kirishi va nimalar alohida aniqlanishini yozing.",
+            "Reklama davri, xarajat chegarasi va mos tashish so'rovi mezonini belgilang."
+          ]
+        },
+        "ru": {
+          "title": "Telegram-реклама в Термезе: запрос на перевозку | Muna Media",
+          "description": "Telegram Ads и посты в каналах для Термеза: внутренний маршрут, сведения о грузе, запрос расчета и проверка подходящих обращений.",
+          "h1": "Telegram-реклама и платные посты в каналах в Термезе",
+          "intro": "Реклама перевозки должна точно объяснять, какие маршруты и грузы принимаются. Для Telegram-плана в Термезе сначала определяют данные для расчета, затем рекламные форматы. Для обсуждения официальной Telegram Ads и прямых постов с Muna Media подготовьте подтвержденные границы услуги и сведения об ответственном за ответы.",
+          "localContext": {
+            "heading": "Адрес в Термезе и маршрут перевозки не одно и то же",
+            "text": "Город Термез расположен в Сурхандарьинской области. Городская реклама не означает обслуживание всех адресов области или любых маршрутов. Точки погрузки и выгрузки получают у заказчика. Из названия города нельзя выводить наличие международной перевозки, пограничных услуг или специальных разрешений. В примере обсуждаются только внутренние маршруты, которые подтвердит заказчик."
+          },
+          "scenario": {
+            "heading": "Пример планирования: запрос расчета внутренней перевозки",
+            "text": "Предлагаемый пример планирования: для внутренней перевозки, связанной с Термезом, собирают запросы предприятий на расчет. Клиент сообщает адреса погрузки и выгрузки, дату, вид, вес и объем груза. Ответственный проверяет маршрут и возможность принять груз, затем готовит расчет. Наличие транспорта или свободной даты заранее не заявляют. Это не выполненная перевозка и не результат кампании.",
+            "questions": [
+              "Откуда забрать груз, куда доставить и на какую дату нужна перевозка?",
+              "Что нужно узнать о весе, объеме, упаковке и способе погрузки?",
+              "Кто подтверждает возможность принять маршрут и вид груза?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Официальная Telegram Ads",
+              "check": "Проверить актуальные форматы, допустимые ссылки, настройки аудитории и условия оплаты в рекламном кабинете.",
+              "why": "Реклама через платформу и пост, купленный у владельца канала, имеют разные условия размещения."
+            },
+            {
+              "criterion": "Прямое платное размещение в канале",
+              "check": "Запросить период статистики, дату публикации, срок сохранения поста, условия правок и удаления.",
+              "why": "Число подписчиков само по себе не доказывает будущие просмотры поста или покупки."
+            },
+            {
+              "criterion": "География аудитории",
+              "check": "Проверить доступные сведения о местоположении читателей и способ их получения, а не только название канала.",
+              "why": "Название города не подтверждает местную аудиторию. Возможность точного выбора города в Telegram Ads заранее не обещаем."
+            },
+            {
+              "criterion": "Креатив и посадочная страница",
+              "check": "Сопоставить предложение, язык объявления, призыв к действию и условия на странице перехода.",
+              "why": "После клика человек должен понимать, как выполнить обещанное действие и какие ограничения действуют."
+            },
+            {
+              "criterion": "Измерение",
+              "check": "Согласовать отдельные ссылки для источников, доступную статистику и порядок учета обращений.",
+              "why": "Показы, просмотры поста, переходы и подтвержденные заявки обозначают разные действия. Их нельзя складывать в один результат."
+            },
+            {
+              "criterion": "Соответствие маршруту",
+              "check": "Проверить принимаемые маршруты, виды груза и сведения для расчета.",
+              "why": "Общий интерес к перевозке не равен коммерческому запросу, который можно выполнить."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Задача и границы",
+              "deliverable": "План с предложением, территорией обслуживания, основной целью и гипотезами для проверки.",
+              "approval": "Заказчик подтверждает условия услуги и назначает ответственного за обращения."
+            },
+            {
+              "stage": "Форматы и расходы",
+              "deliverable": "Отдельные варианты Telegram Ads и прямых постов; расчет с разделением медиабюджета, подготовки и ведения.",
+              "approval": "Заказчик согласует предел расходов, исполнитель проверяет актуальные условия платформы или канала."
+            },
+            {
+              "stage": "Креатив, переход и проверка",
+              "deliverable": "Тексты, посадочная страница и тестовые ссылки. Назначены ответственные за подачу на модерацию и исправления.",
+              "approval": "Заказчик подтверждает факты о продукте. Решение по Telegram Ads принимает платформа, по прямому посту согласование идет с каналом; одобрение не гарантируется."
+            },
+            {
+              "stage": "Размещение и отчет",
+              "deliverable": "Доступная статистика за согласованный период, обращения по источникам и предложения для следующего теста.",
+              "approval": "Ответственные согласуют запуск, заказчик проверяет, какие обращения соответствуют задаче."
+            },
+            {
+              "stage": "Проверка запроса на перевозку",
+              "deliverable": "Вопросы об адресах, дате и грузе; статус запроса с подтвержденным маршрутом.",
+              "approval": "Ответственный службы подтверждает маршрут, прием груза и условия расчета."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Означает ли страница Термеза предложение международных перевозок?",
+              "a": "Нет. Название города не доказывает маршрут услуги или наличие разрешений. Пример объясняет подготовку запроса по внутреннему маршруту. До каждого расчета точные адреса, свойства груза и возможность выполнения проверяют с ответственным за услугу."
+            },
+            {
+              "q": "Чем Telegram Ads отличается от платного поста в канале?",
+              "a": "Telegram Ads планируют через официальную рекламную платформу. Дату, текст и условия прямой публикации согласуют с владельцем канала. Согласование одного формата не означает автоматического допуска другого. Расходы и отчетность по двум способам размещения нужно показывать отдельно."
+            },
+            {
+              "q": "Как сравнить расходы на два формата?",
+              "a": "Выберите одну валюту и одинаковый период оценки. CPM означает стоимость тысячи показов. Бюджет и CPM для Telegram Ads позволяют рассчитать условные показы. Цена прямого поста и ожидаемые просмотры дают его условный CPM. Показы и просмотры поста не являются одинаковыми измерениями. Подготовку и прочие расходы учитывайте отдельно. Расчет не прогнозирует уникальную аудиторию или продажи."
+            },
+            {
+              "q": "Нужен ли готовый канал до начала работы?",
+              "a": "Сначала определяют, куда человек перейдет из рекламы и что должен там сделать. Допустимый адрес перехода проверяют по актуальным правилам выбранного формата. В канале или на другой посадочной странице должны быть понятное предложение, способ связи и ответственный за ответы."
+            }
+          ],
+          "briefPrompts": [
+            "Перечислите подтвержденные заказчиком внутренние маршруты и непринимаемые грузы.",
+            "Какая точность нужна для адресов погрузки и выгрузки?",
+            "Определите вопросы о весе, объеме, упаковке и погрузке.",
+            "Кто проверяет доступность даты и возможность перевозки по маршруту?",
+            "Укажите включенные расходы и позиции, которые уточняют отдельно.",
+            "Задайте период, предел расходов и критерий подходящего запроса на перевозку."
+          ]
+        }
+      }
+    },
+    {
+      "cityId": "jizzax",
+      "locales": {
+        "uz": {
+          "title": "Jizzaxda Telegram reklama: ofis tozalash xizmati | Muna Media",
+          "description": "Jizzax uchun Telegram Ads va pulli kanal postlari: ofis tozalash hisobi, maydon, jadval, xizmat hududi va mos tijorat murojaatlarini rejalashtirish.",
+          "h1": "Jizzaxda Telegram Ads va kanal reklamasi",
+          "intro": "Ofis tozalash xizmati reklamasi mijozdan kerakli ish hajmini olishga yordam bersin. Jizzax uchun Telegram rejasida maydon, tozalash jadvali va ko'rik zaruratini oldindan belgilang. Muna Media bilan Telegram Ads yoki bevosita kanal postlarini muhokama qilishda asosiy maqsadni tanlang: ko'rikka yozilishmi yoki hisob uchun yetarli ma'lumot yig'ishmi?",
+          "localContext": {
+            "heading": "Jizzaxdagi obyekt va xizmat jadvali",
+            "text": "Jizzax shahri Jizzax viloyatida joylashgan. Shahardagi ofisga muntazam borish bilan viloyatdagi boshqa obyektga bir marta chiqish uchun alohida hisob kerak bo'lishi mumkin. Hudud va ish jadvalini xizmat egasi tasdiqlasin. Kanal tanlashda uning nomi emas, mavzu va mavjud auditoriya dalillari tekshiriladi. Obyekt manzili hamda xizmatga kirish tartibini murojaatni saralashda aniqlang."
+          },
+          "scenario": {
+            "heading": "Rejalashtirish misoli: muntazam ofis tozalash hisobini so'rash",
+            "text": "Taklif etilayotgan rejalashtirish misoli: Jizzaxda ofislarni muntazam tozalash xizmati hisob so'rovlarini yig'adi. Mijoz maydonni, xonalar turini, haftada necha marta tozalash kerakligini va qulay ish vaqtini yuboradi. Mas'ul ko'rik kerakligini aniqlaydi, so'ng vazifalar tarkibini kelishadi. Oddiy narx savoli, ko'rik va hisob yuborilgan so'rov alohida belgilanadi. Bu bajarilgan xizmat yoki natija haqidagi da'vo emas.",
+            "questions": [
+              "Qaysi xonalar va ishlar taklifga kiradi, nimalar alohida hisoblanadi?",
+              "Ish ofis ochiq paytdami yoki boshqa vaqtdami bajarilishi kerak?",
+              "Maydon haqidagi ma'lumot hisob uchun yetarlimi yoki obyekt ko'rigi zarurmi?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Rasmiy Telegram Ads",
+              "check": "Reklama kabinetidagi amaldagi format, havola, auditoriyani tanlash imkoniyatlari va to'lov shartlarini tekshirish.",
+              "why": "Platformadagi reklama bilan kanal egasidan sotib olinadigan postning shartlari bir xil emas."
+            },
+            {
+              "criterion": "Kanalga bevosita pulli joylashtirish",
+              "check": "Kanal egasidan statistika davri, post sanasi, lentada turish muddati, tahrir va o'chirish shartlarini so'rash.",
+              "why": "Obunachilar sonining o'zi postni qancha odam ko'rishini yoki xarid qilishini ko'rsatmaydi."
+            },
+            {
+              "criterion": "Auditoriya geografiyasi",
+              "check": "Kanal nomidan tashqari, auditoriya joylashuviga doir mavjud dalilni va bu ma'lumot qanday olinganini tekshirish.",
+              "why": "Shahar nomi mahalliy auditoriyani isbotlamaydi. Telegram Ads orqali aynan shahar bo'yicha tanlash mumkinligini oldindan va'da qilmaymiz."
+            },
+            {
+              "criterion": "Matn va havola ochadigan sahifa",
+              "check": "Taklif, reklama tili, chaqiriq va o'tish sahifasidagi shartlarni bir-biriga solishtirish.",
+              "why": "Foydalanuvchi havolani ochgach reklamada aytilgan ishni ortiqcha izlanmasdan bajara olishi kerak."
+            },
+            {
+              "criterion": "Natijani o'lchash",
+              "check": "Har bir manba uchun alohida havola, mavjud statistika va murojaatni hisobga olish tartibini kelishish.",
+              "why": "Ko'rsatish, post ko'rilishi, o'tish va tasdiqlangan murojaat alohida natijalardir. Ularni bitta raqamga qo'shmaymiz."
+            },
+            {
+              "criterion": "Ish hajmi va kirish tartibi",
+              "check": "Maydon, xonalar turi, jadval va obyektga kirish shartlarini so'rash.",
+              "why": "Bir xil maydonli ofislar ham boshqa tarkib va jadvaldagi tozalashni talab qilishi mumkin."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Vazifa va chegaralar",
+              "deliverable": "Taklif, xizmat hududi, asosiy maqsad va tekshiriladigan taxminlar yozilgan reja.",
+              "approval": "Buyurtmachi xizmat shartlari va murojaatga javob beradigan mas'ulni tasdiqlaydi."
+            },
+            {
+              "stage": "Format va xarajatlar",
+              "deliverable": "Telegram Ads hamda bevosita kanal postlari uchun alohida variantlar; media, tayyorlash va boshqarish xarajatlari ajratilgan hisob.",
+              "approval": "Buyurtmachi xarajat chegarasini, ijrochi esa platforma yoki kanalning amaldagi shartlarini tekshiradi."
+            },
+            {
+              "stage": "Matn, sahifa va tekshiruv",
+              "deliverable": "Reklama matni, ochiladigan sahifa va sinov havolalari. Moderatsiya uchun material topshiradigan hamda tuzatadigan mas'ul belgilanadi.",
+              "approval": "Buyurtmachi mahsulot haqidagi faktlarni tasdiqlaydi. Telegram Ads qarorini platforma, bevosita postni kanal egasi ko'rib chiqadi; tasdiq kafolatlanmaydi."
+            },
+            {
+              "stage": "Joylashtirish va hisobot",
+              "deliverable": "Kelishilgan davrdagi mavjud statistika, manbalar bo'yicha murojaatlar va keyingi sinov uchun tavsiyalar.",
+              "approval": "Mas'ullar ishga tushirishni kelishadi, buyurtmachi esa qaysi murojaatlar tegishli ekanini tekshiradi."
+            },
+            {
+              "stage": "Tozalash vazifasini aniqlash",
+              "deliverable": "Maydon, xonalar, davriylik va kirish bo'yicha savollar; ko'rik hamda hisob bosqichlarining alohida hisobi.",
+              "approval": "Xizmat rahbari ishlar ro'yxati, jadval va ko'rikka chiqish imkoniyatini tasdiqlaydi."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Faqat kvadrat metr bilan reklama hisobini baholasa bo'ladimi?",
+              "a": "Maydon foydali, lekin yakka mezon emas. Xonalar tarkibi, tozalash davriyligi, ish vaqti va qo'shimcha vazifalarni aniqlang. Reklama uchun mos murojaat mezoni shu ma'lumotlardan tuziladi. Hisob yoki ko'rik bosqichini xizmat shartnomasi bilan tenglashtirmang."
+            },
+            {
+              "q": "Telegram Ads va kanaldagi pulli post o'rtasida qanday farq bor?",
+              "a": "Telegram Ads rasmiy reklama platformasi orqali rejalashtiriladi. Bevosita postning sanasi, matni va joylashtirish shartlari kanal egasi bilan kelishiladi. Bir format uchun berilgan rozilik ikkinchi formatni avtomatik tasdiqlamaydi; ularning xarajat va hisobotlarini alohida ko'rsatish kerak."
+            },
+            {
+              "q": "Ikki variantning xarajatini qanday solishtirish mumkin?",
+              "a": "Bir xil valyuta va davrni tanlang. CPM mingta ko'rsatish uchun xarajatni bildiradi. Telegram Ads byudjeti va CPM orqali hisobiy ko'rsatishlar, post narxi va kutilgan ko'rilishlar orqali esa kanal uchun hisobiy CPM olinadi. Ko'rsatish bilan post ko'rilishi bir xil o'lchov emas. Qo'shimcha xarajatlarni alohida kiriting. Bu hisob noyob auditoriya yoki sotuv prognozi emas."
+            },
+            {
+              "q": "Ishni boshlash uchun tayyor kanal kerakmi?",
+              "a": "Avval foydalanuvchi havoladan keyin qayerga borishi va nima qilishi aniqlanadi. Tanlangan format uchun qaysi manzilga havola berish mumkinligi amaldagi qoidalardan tekshiriladi. Kanal yoki boshqa o'tish sahifasida taklif, aloqa usuli va murojaatga javob beradigan mas'ul tayyor bo'lishi kerak."
+            }
+          ],
+          "briefPrompts": [
+            "Tozalanadigan obyekt turlari va taklifga kirmaydigan ishlarni yozing.",
+            "Maydon, xonalar va davriylik haqidagi zarur savollarni belgilang.",
+            "Jizzax shahri va viloyatdagi obyektlar uchun xizmat chegaralarini ajrating.",
+            "Obyektga kirish va ish vaqtini kim kelishadi?",
+            "Ko'rikni o'tkazish va hisobni tasdiqlashga mas'ulni ko'rsating.",
+            "Reklama davri, xarajat chegarasi va hisobga tayyor murojaat mezonini belgilang."
+          ]
+        },
+        "ru": {
+          "title": "Telegram-реклама в Джизаке: уборка офисов | Muna Media",
+          "description": "Telegram Ads и платные посты для Джизака: расчет уборки офиса, площадь, расписание, территория обслуживания и подходящие коммерческие обращения.",
+          "h1": "Telegram Ads и реклама в каналах в Джизаке",
+          "intro": "Реклама уборки офиса должна помогать получить понятный объем работ. Для Telegram-плана в Джизаке заранее определите нужные сведения о площади, расписании и необходимости осмотра. При обсуждении Telegram Ads или прямых постов с Muna Media выберите основную цель: записать на осмотр или собрать достаточно данных для расчета.",
+          "localContext": {
+            "heading": "Объект в Джизаке и расписание обслуживания",
+            "text": "Город Джизак расположен в Джизакской области. Регулярный выезд в городской офис и разовая работа на другом объекте области могут требовать разных расчетов. Территорию и рабочее расписание подтверждает владелец услуги. При выборе канала проверяют тематику и доступные сведения об аудитории, а не только название. Адрес объекта и порядок доступа уточняют при отборе обращений."
+          },
+          "scenario": {
+            "heading": "Пример планирования: расчет регулярной уборки офиса",
+            "text": "Предлагаемый пример планирования: служба регулярной уборки офисов в Джизаке собирает запросы на расчет. Клиент указывает площадь, типы помещений, частоту и удобное время работ. Ответственный определяет необходимость осмотра, затем согласует перечень задач. Вопрос о цене, осмотр и запрос с отправленным расчетом учитывают отдельно. Это не выполненная услуга и не заявление о результатах.",
+            "questions": [
+              "Какие помещения и работы входят в предложение, а что рассчитывают отдельно?",
+              "Нужна уборка во время работы офиса или в другое время?",
+              "Достаточно ли данных о площади для расчета или требуется осмотр объекта?"
+            ]
+          },
+          "selectionRows": [
+            {
+              "criterion": "Официальная Telegram Ads",
+              "check": "Проверить актуальные форматы, допустимые ссылки, настройки аудитории и условия оплаты в рекламном кабинете.",
+              "why": "Реклама через платформу и пост, купленный у владельца канала, имеют разные условия размещения."
+            },
+            {
+              "criterion": "Прямое платное размещение в канале",
+              "check": "Запросить период статистики, дату публикации, срок сохранения поста, условия правок и удаления.",
+              "why": "Число подписчиков само по себе не доказывает будущие просмотры поста или покупки."
+            },
+            {
+              "criterion": "География аудитории",
+              "check": "Проверить доступные сведения о местоположении читателей и способ их получения, а не только название канала.",
+              "why": "Название города не подтверждает местную аудиторию. Возможность точного выбора города в Telegram Ads заранее не обещаем."
+            },
+            {
+              "criterion": "Креатив и посадочная страница",
+              "check": "Сопоставить предложение, язык объявления, призыв к действию и условия на странице перехода.",
+              "why": "После клика человек должен понимать, как выполнить обещанное действие и какие ограничения действуют."
+            },
+            {
+              "criterion": "Измерение",
+              "check": "Согласовать отдельные ссылки для источников, доступную статистику и порядок учета обращений.",
+              "why": "Показы, просмотры поста, переходы и подтвержденные заявки обозначают разные действия. Их нельзя складывать в один результат."
+            },
+            {
+              "criterion": "Объем работ и доступ",
+              "check": "Запросить площадь, типы помещений, расписание и условия доступа на объект.",
+              "why": "Офисы одинаковой площади могут требовать разного состава работ и графика уборки."
+            }
+          ],
+          "executionRows": [
+            {
+              "stage": "Задача и границы",
+              "deliverable": "План с предложением, территорией обслуживания, основной целью и гипотезами для проверки.",
+              "approval": "Заказчик подтверждает условия услуги и назначает ответственного за обращения."
+            },
+            {
+              "stage": "Форматы и расходы",
+              "deliverable": "Отдельные варианты Telegram Ads и прямых постов; расчет с разделением медиабюджета, подготовки и ведения.",
+              "approval": "Заказчик согласует предел расходов, исполнитель проверяет актуальные условия платформы или канала."
+            },
+            {
+              "stage": "Креатив, переход и проверка",
+              "deliverable": "Тексты, посадочная страница и тестовые ссылки. Назначены ответственные за подачу на модерацию и исправления.",
+              "approval": "Заказчик подтверждает факты о продукте. Решение по Telegram Ads принимает платформа, по прямому посту согласование идет с каналом; одобрение не гарантируется."
+            },
+            {
+              "stage": "Размещение и отчет",
+              "deliverable": "Доступная статистика за согласованный период, обращения по источникам и предложения для следующего теста.",
+              "approval": "Ответственные согласуют запуск, заказчик проверяет, какие обращения соответствуют задаче."
+            },
+            {
+              "stage": "Уточнение задачи уборки",
+              "deliverable": "Вопросы о площади, помещениях, частоте и доступе; отдельные этапы осмотра и отправленного расчета.",
+              "approval": "Руководитель службы подтверждает работы, расписание и возможность осмотра."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Достаточно ли квадратных метров для оценки обращения?",
+              "a": "Площадь полезна, но не является единственным критерием. Уточните состав помещений, частоту, время и дополнительные задачи. Из этих данных складывается признак подходящего обращения из рекламы. Отправленный расчет или осмотр не приравнивают к заключенному договору на обслуживание."
+            },
+            {
+              "q": "Чем Telegram Ads отличается от платного поста в канале?",
+              "a": "Telegram Ads планируют через официальную рекламную платформу. Дату, текст и условия прямой публикации согласуют с владельцем канала. Согласование одного формата не означает автоматического допуска другого. Расходы и отчетность по двум способам размещения нужно показывать отдельно."
+            },
+            {
+              "q": "Как сравнить расходы на два формата?",
+              "a": "Выберите одну валюту и одинаковый период оценки. CPM означает стоимость тысячи показов. Бюджет и CPM для Telegram Ads позволяют рассчитать условные показы. Цена прямого поста и ожидаемые просмотры дают его условный CPM. Показы и просмотры поста не являются одинаковыми измерениями. Подготовку и прочие расходы учитывайте отдельно. Расчет не прогнозирует уникальную аудиторию или продажи."
+            },
+            {
+              "q": "Нужен ли готовый канал до начала работы?",
+              "a": "Сначала определяют, куда человек перейдет из рекламы и что должен там сделать. Допустимый адрес перехода проверяют по актуальным правилам выбранного формата. В канале или на другой посадочной странице должны быть понятное предложение, способ связи и ответственный за ответы."
+            }
+          ],
+          "briefPrompts": [
+            "Опишите типы объектов и работы, которые не входят в предложение.",
+            "Определите нужные вопросы о площади, помещениях и частоте уборки.",
+            "Разделите территорию обслуживания города Джизака и объектов области.",
+            "Кто согласует доступ на объект и время работ?",
+            "Назначьте ответственных за осмотр и подтверждение расчета.",
+            "Задайте период, предел расходов и критерий обращения, готового к расчету."
+          ]
+        }
+      }
+    }
+  ]
+}

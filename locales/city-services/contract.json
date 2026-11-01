@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "editorial": {
+    "filePattern": "locales/city-services/{service.id}.json",
+    "root": {
+      "version": 1,
+      "serviceId": "<exact service.id>",
+      "pages": "array of exactly 12 records"
+    },
+    "page": {
+      "cityId": "<exact catalog city.id>",
+      "locales": {
+        "uz": "localeObject",
+        "ru": "localeObject"
+      }
+    },
+    "localeObject": {
+      "title": "string, localized title with Muna Media suffix",
+      "description": "string",
+      "h1": "string",
+      "intro": "string",
+      "localContext": {
+        "heading": "string",
+        "text": "string"
+      },
+      "scenario": {
+        "heading": "string",
+        "text": "string; explicitly a proposed planning example",
+        "questions": "array of >=3 unique concrete strings"
+      },
+      "selectionRows": "array >=5 records {criterion:string,check:string,why:string}",
+      "executionRows": "array >=4 records {stage:string,deliverable:string,approval:string}",
+      "faq": "array >=4 records {q:string,a:string}",
+      "briefPrompts": "array >=5 strings"
+    },
+    "forbidden": "HTML strings, unsupported local-office/inventory/results/rates/precise-targeting/legal claims; placeholders and untranslated source prose"
+  },
+  "visuals": {
+    "file": "assets/city-services/manifest.json",
+    "root": {
+      "version": 1,
+      "services": "object keyed by all three service.id values, each contains {uz:imageArray,ru:imageArray}",
+      "hub": "{uz:imageArray,ru:imageArray}, at least 5 meaningful images per locale"
+    },
+    "imageArray": "array >=5 image objects; >=5 distinct content src URLs, not icons/logos/hidden images",
+    "imageObject": {
+      "id": "stable editorial role key",
+      "src": "root-absolute /assets/city-services/<content-hashed filename>",
+      "alt": "localized descriptive string",
+      "caption": "localized explanatory string, never claiming real case/platform screenshot",
+      "width": "positive integer",
+      "height": "positive integer"
+    },
+    "staging": "Copy only manifest-referenced image files; do not publish authoring scripts/private reports. Artwork must decode, external SVG images/scripts forbidden, raw SVG safe to embed as img."
+  },
+  "routes": {
+    "cityId": "explicit catalog id",
+    "serviceId": "explicit catalog id",
+    "uz": "/shaharlar/{city.id}-{service.id}",
+    "ru": "/ru/shaharlar/{city.id}-{service.id}",
+    "ctaUZ": "/?soato={city.soato}#contact",
+    "ctaRU": "/ru/?soato={city.soato}#contact"
+  },
+  "expected": {
+    "cities": 12,
+    "services": 3,
+    "newLocalePages": 72,
+    "originalRoutes": 74,
+    "totalRoutes": 146,
+    "minimumEditorialImagesPerNewPage": 5,
+    "minimumTablesPerNewPage": 2,
+    "minimumToolsPerNewPage": 2
+  }
+}

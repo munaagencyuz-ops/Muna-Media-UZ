@@ -61,6 +61,8 @@ module.exports=function generate(root,dist,files){
   // Canonical/alternate are absolute; assets stay shared and root-absolute.
   write(file,uz);write('ru/'+file,ru);
  }
+ const expansion=require('./city-services/render.cjs').generate(root,dist,write);
+ routes.push(...expansion.routes);
  const template=fs.readFileSync(path.join(dist,'index.html'),'utf8');
  function cityPage(p,uz,title,desc,body){
   let html=seo(template.replace(/<link rel="alternate"[^>]*>/g,''),p,uz,title,desc);
@@ -74,7 +76,7 @@ module.exports=function generate(root,dist,files){
  for(const uz of [true,false]){
   const prefix=uz?'':'/ru',hub=prefix+'/shaharlar';routes.push(hub);
   const nav=`<nav class="city-nav" aria-label="${uz?'Asosiy bo\'limlar':'Основные разделы'}"><a href="${prefix}/"><img src="/assets/logo/muna-media-navbar-logo.jpg" alt="MUNA MEDIA" width="156" height="60" style="object-fit:contain;display:block"></a><a href="${prefix}/services-uzbekistan">${uz?'Xizmatlar':'Услуги'}</a><a href="${prefix}/#contact">${uz?'Brif yuborish':'Отправить бриф'}</a><a href="${uz?'/ru/shaharlar':'/shaharlar'}" lang="${uz?'ru':'uz'}">${uz?'Русский':"O'zbekcha"}</a></nav>`;
-  const rendered=renderHub(roster,cities,uz);
+  const rendered=renderHub(roster,cities,uz,expansion.data);
   // Hub-only assets are content addressed: /assets/* is immutable for one year.
   const hubAssets={};
   for(const ext of ['css','js']){
