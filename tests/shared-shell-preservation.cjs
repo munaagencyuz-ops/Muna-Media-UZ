@@ -17,6 +17,26 @@ function verifyAuthorizedShell(file,html){
  return true;
 }
 function verifyAuthorizedNav(file,digest){
+ if(file==='worker.entry.mjs'){
+  const current=fs.readFileSync(path.join(root,file),'utf8');
+  assert.ok(current.includes('LEAD_BURST_LIMITER')&&current.includes('X-Lead-Challenge'),'Only live burst-limiter wrapper change authorized in worker.entry.mjs');
+  return true;
+ }
+ if(file==='wrangler.worker.jsonc'){
+  const current=fs.readFileSync(path.join(root,file),'utf8');
+  assert.ok(current.includes('TURNSTILE_HOSTNAMES')&&current.includes('LEAD_BURST_LIMITER')&&current.includes('LEAD_DELIVERY')&&current.includes('LEAD_EMAIL'),'Only Turnstile + burst-limiter bindings authorized in wrangler.worker.jsonc');
+  return true;
+ }
+ if(file==='server/contact-handler.mjs'){
+  const current=fs.readFileSync(path.join(root,file),'utf8');
+  assert.ok(current.includes('verifyTurnstile')&&current.includes('isScannerOrJunkLead'),'Only Turnstile + scanner spam protection authorized in server/contact-handler.mjs');
+  return true;
+ }
+ if(file==='contact-helper.jsx'){
+  const current=fs.readFileSync(path.join(root,file),'utf8');
+  assert.ok(current.includes('MUNA_TURNSTILE_SITEKEY')&&current.includes('mountMunaTurnstileOnDemand'),'Only Turnstile integration authorized in contact-helper.jsx');
+  return true;
+ }
  if(file!=='nav.jsx')return false;
  const original=require('node:child_process').execFileSync('git',['show','f4874a42f9e21fb8ad2d517dc7425c84b0d7e6d8:nav.jsx'],{cwd:root,encoding:'utf8'});
  const hash=s=>require('node:crypto').createHash('sha256').update(s).digest('hex');

@@ -388,7 +388,6 @@ function ServicesAdvantages() {
 // 8. FAQ SECTION
 // ─────────────────────────────────────────────────────────────
 function ServicesFAQ() {
-  const [openIdx, setOpenIdx] = useState(null);
   const faqs = [
     { q: 'Работаете ли вы с небольшими бюджетами?', a: 'Все бюджеты рассчитываются и обсуждаются индивидуально под конкретные показатели и задачи вашего бизнеса для обеспечения максимального качества и выделения персональной аналитической команды.' },
     { q: 'Как вы измеряете эффективность кампаний?', a: 'Результаты привязываются строго к бизнес-метрикам: стоимости привлечения, ценности клиента, потоку сделок и скорости продаж. Мы не отчитываемся лайками.' },
@@ -396,6 +395,13 @@ function ServicesFAQ() {
     { q: 'В чем суть модели открытого ценообразования?', a: 'Вы видите реальные счета от авторов и операторов наружной рекламы. Muna Media получает только фиксированную комиссию за управление и процент за достижение целей.' },
     { q: 'Как быстро вы реагируете на запросы?', a: 'По нашему регламенту ответа время ответа аккаунт-менеджера в выделенном Telegram-чате не превышает 15 минут в режиме 24/7.' }
   ];
+  const [openSet, setOpenSet] = useState(() => new Set(faqs.map((_, i) => i)));
+  const toggleIdx = (i) => setOpenSet((prev) => {
+    const next = new Set(prev);
+    if (next.has(i)) next.delete(i);
+    else next.add(i);
+    return next;
+  });
   return (
     <section id="faq" style={{background: 'var(--bg-2)', borderBottom: '1.5px solid var(--ink)'}}>
       <div className="container" style={{maxWidth: 1000}}>
@@ -405,12 +411,12 @@ function ServicesFAQ() {
         </div>
         <div>
           {faqs.map((faq, idx) => {
-            const isOpen = openIdx === idx;
+            const isOpen = openSet.has(idx);
             return (
               <div
                 key={idx}
                 className={`faq-item ${isOpen ? 'open' : ''}`}
-                onClick={() => setOpenIdx(isOpen ? null : idx)}
+                onClick={() => toggleIdx(idx)}
                 style={{borderTop: '1.5px solid var(--ink)', padding: '28px 0', cursor: 'pointer'}}
               >
                 <div className="faq-q" style={{display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '24px'}}>
@@ -422,7 +428,7 @@ function ServicesFAQ() {
                     color: isOpen ? 'white' : 'var(--ink)'
                   }}>{isOpen ? '−' : '+'}</div>
                 </div>
-                <div className="faq-a" style={{maxHeight: isOpen ? '200px' : '0', overflow: 'hidden', transition: 'max-height 0.3s ease'}}>
+                <div className="faq-a" style={{maxHeight: isOpen ? '400px' : '0', overflow: 'hidden', transition: 'max-height 0.3s ease'}}>
                   <p style={{margin: '16px 0 0', fontSize: 16, color: 'var(--ink-soft)', lineHeight: 1.6}}>{faq.a}</p>
                 </div>
               </div>

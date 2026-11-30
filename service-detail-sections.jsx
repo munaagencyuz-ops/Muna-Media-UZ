@@ -227,7 +227,13 @@ function ServiceTestimonial() {
 
 function ServiceFAQ() {
   const s = getServicePage();
-  const [open, setOpen] = React.useState(0);
+  const [openSet, setOpenSet] = React.useState(() => new Set(s.qa.map((_, i) => i)));
+  const toggleIdx = (i) => setOpenSet((prev) => {
+    const next = new Set(prev);
+    if (next.has(i)) next.delete(i);
+    else next.add(i);
+    return next;
+  });
   return (
     <section id="qa" style={{background: 'var(--bg-2)', borderBottom: '1.5px solid var(--ink)'}}>
       <div className="container">
@@ -241,7 +247,7 @@ function ServiceFAQ() {
           {s.qa.map(([q, a], i) => (
             <div key={q} className="card" style={{boxShadow: 'none', overflow: 'hidden'}}>
               <button
-                onClick={() => setOpen(open === i ? -1 : i)}
+                onClick={() => toggleIdx(i)}
                 style={{
                   width: '100%', background: 'transparent', border: 0, padding: '22px 26px',
                   display: 'flex', justifyContent: 'space-between', alignItems: 'center',
@@ -249,9 +255,9 @@ function ServiceFAQ() {
                 }}
               >
                 <span className="display" style={{fontSize: 24, lineHeight: 1.1}}>{q}</span>
-                <span className="glyph" style={{flexShrink: 0}}>{open === i ? '-' : '+'}</span>
+                <span className="glyph" style={{flexShrink: 0}}>{openSet.has(i) ? '-' : '+'}</span>
               </button>
-              {open === i && (
+              {openSet.has(i) && (
                 <p style={{margin: 0, padding: '0 26px 24px', maxWidth: 880, color: 'var(--ink-soft)', fontSize: 17, lineHeight: 1.6}}>
                   {a}
                 </p>
@@ -338,7 +344,13 @@ function InfluenceMarketingPage() {
     ['Кто отвечает, если блогер сорвал сроки или выпустил не тот контент?', 'Мы. В кампании есть ТЗ, согласования, договор и контроль выхода. Если что-то идет не по плану, команда решает вопрос с блогером и защищает интерес клиента.'],
     ['Можно ли запустить кампанию официально, без серых выплат?', 'Да. Мы берем на себя договоры, закрывающие документы и легальные расчеты с инфлюенсерами, чтобы налоговые и финансовые риски не оставались на стороне бренда.']
   ];
-  const [openFaq, setOpenFaq] = React.useState(0);
+  const [openFaqSet, setOpenFaqSet] = React.useState(() => new Set(faq.map((_, i) => i)));
+  const toggleFaqIdx = (i) => setOpenFaqSet((prev) => {
+    const next = new Set(prev);
+    if (next.has(i)) next.delete(i);
+    else next.add(i);
+    return next;
+  });
 
   return (
     <>
@@ -498,7 +510,7 @@ function InfluenceMarketingPage() {
             {faq.map(([question, answer], i) => (
               <div key={question} className="card" style={{boxShadow: 'none', overflow: 'hidden'}}>
                 <button
-                  onClick={() => setOpenFaq(openFaq === i ? -1 : i)}
+                  onClick={() => toggleFaqIdx(i)}
                   style={{
                     width: '100%',
                     background: 'transparent',
@@ -523,13 +535,13 @@ function InfluenceMarketingPage() {
                     placeItems: 'center',
                     flexShrink: 0,
                     fontWeight: 800,
-                    background: openFaq === i ? 'var(--accent)' : 'var(--bg)',
-                    color: openFaq === i ? 'white' : 'var(--ink)'
+                    background: openFaqSet.has(i) ? 'var(--accent)' : 'var(--bg)',
+                    color: openFaqSet.has(i) ? 'white' : 'var(--ink)'
                   }}>
-                    {openFaq === i ? '-' : '+'}
+                    {openFaqSet.has(i) ? '-' : '+'}
                   </span>
                 </button>
-                {openFaq === i && (
+                {openFaqSet.has(i) && (
                   <p style={{margin: 0, padding: '0 26px 24px', maxWidth: 900, color: 'var(--ink-soft)', fontSize: 17, lineHeight: 1.65}}>
                     {answer}
                   </p>

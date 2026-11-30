@@ -753,7 +753,6 @@ function Testimonials() {
 // FAQ
 // ─────────────────────────────────────────────────────────────
 function FAQ() {
-  const [open, setOpen] = useState(0);
   const items = [
     {
       q: 'Как вы обеспечиваете прозрачность маркетингового бюджета?',
@@ -768,6 +767,13 @@ function FAQ() {
       a: 'Синтез глобальных методологий с глубоким пониманием локальных культурных кодов.'
     },
   ];
+  const [openSet, setOpenSet] = useState(() => new Set(items.map((_, i) => i)));
+  const toggleIdx = (i) => setOpenSet((prev) => {
+    const next = new Set(prev);
+    if (next.has(i)) next.delete(i);
+    else next.add(i);
+    return next;
+  });
 
   return (
     <section id="faq">
@@ -790,8 +796,8 @@ function FAQ() {
           {items.map((it, i) => (
             <div
               key={i}
-              className={'faq-item ' + (open === i ? 'open' : '')}
-              onClick={() => setOpen(open === i ? -1 : i)}
+              className={'faq-item ' + (openSet.has(i) ? 'open' : '')}
+              onClick={() => toggleIdx(i)}
             >
               <div className="faq-q">
                 <div style={{display:'flex', alignItems:'center', gap: 20}}>

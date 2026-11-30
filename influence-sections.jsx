@@ -392,7 +392,6 @@ function InfluencePricing() {
 // 11. FAQ (OBJECTION CRUSHER)
 // ─────────────────────────────────────────────────────────────
 function InfluenceFAQ() {
-  const [openIdx, setOpenIdx] = useState(null);
   const faqs = [
     { q: 'Как вы измеряете успех?', a: 'Мы фокусируемся на стоимости привлечения, ценности клиента и росте продаж, а не только на лайках или охватах.' },
     { q: 'Что такое открытое ценообразование?', a: 'Вы оплачиваете точную стоимость инфлюенсера плюс нашу прозрачную комиссию за сопровождение и бонус за достижение результата.' },
@@ -400,6 +399,13 @@ function InfluenceFAQ() {
     { q: 'Как вы обеспечиваете безопасность бренда?', a: 'Мы проводим строгий аудит репутации всех потенциальных партнеров-инфлюенсеров.' },
     { q: 'Можете ли вы взять на себя финансовую логистику?', a: 'Да, мы управляем всеми локальными платежами и предлагаем постоплату до 120 дней.' }
   ];
+  const [openSet, setOpenSet] = useState(() => new Set(faqs.map((_, i) => i)));
+  const toggleIdx = (i) => setOpenSet((prev) => {
+    const next = new Set(prev);
+    if (next.has(i)) next.delete(i);
+    else next.add(i);
+    return next;
+  });
   return (
     <section id="influence-faq" style={{background: 'var(--bg-2)', borderBottom: '1.5px solid var(--ink)'}}>
       <div className="container" style={{maxWidth: 1000}}>
@@ -409,12 +415,12 @@ function InfluenceFAQ() {
         </div>
         <div>
           {faqs.map((faq, idx) => {
-            const isOpen = openIdx === idx;
+            const isOpen = openSet.has(idx);
             return (
               <div
                 key={idx}
                 className={`faq-item ${isOpen ? 'open' : ''}`}
-                onClick={() => setOpenIdx(isOpen ? null : idx)}
+                onClick={() => toggleIdx(idx)}
                 style={{borderTop: '1.5px solid var(--ink)', padding: '28px 0', cursor: 'pointer'}}
               >
                 <div className="faq-q" style={{display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '24px'}}>
@@ -426,7 +432,7 @@ function InfluenceFAQ() {
                     color: isOpen ? 'white' : 'var(--ink)'
                   }}>{isOpen ? '−' : '+'}</div>
                 </div>
-                <div className="faq-a" style={{maxHeight: isOpen ? '200px' : '0', overflow: 'hidden', transition: 'max-height 0.3s ease'}}>
+                <div className="faq-a" style={{maxHeight: isOpen ? '400px' : '0', overflow: 'hidden', transition: 'max-height 0.3s ease'}}>
                   <p style={{margin: '16px 0 0', fontSize: 16, color: 'var(--ink-soft)', lineHeight: 1.6}}>{faq.a}</p>
                 </div>
               </div>
