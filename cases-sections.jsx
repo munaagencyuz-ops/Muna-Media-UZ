@@ -54,6 +54,126 @@ function CasesGrid() {
       metrics: [['344 762', 'просмотра'], ['4 918', 'взаимодействий'], ['2 486', 'кликов']],
       href: '/koronapay',
       tags: ['Финтех', 'Инфлюенсеры', 'Наружка']
+    },
+    {
+      brand: 'MIRATORG',
+      glyph: 'MT',
+      tag: 'Ритейл / Шоурум',
+      title: 'Кейс MIRATORG Signature',
+      desc: 'Запуск флагманского шоурума в Ташкенте с 5 фуд- и лайфстайл-блогерами на русском и узбекском языках с нативными видеорецептами.',
+      metrics: [['690 422', 'просмотров у блогеров'], ['10 524', 'взаимодействий'], ['2 103', 'кликов по интеграциям']],
+      href: '/#contact',
+      tags: ['Фуд-блогеры', 'UGC', 'Ритейл']
+    },
+    {
+      brand: 'SalamPay',
+      glyph: 'SP',
+      tag: 'Финтех / Амбассадор',
+      title: 'Кейс SalamPay',
+      desc: 'Вывод мобильного приложения денежных переводов: амбассадорство Хабиба Нурмагомедова и Eagles MMA, YouTube-интеграции, таргет и Telegram.',
+      metrics: [['27M+', 'общий охват'], ['430K+', 'скачиваний'], ['YouTube', 'спонсорские выходы']],
+      href: '/#contact',
+      tags: ['Амбассадоры', 'Финтех', 'Мобильное приложение']
+    },
+    {
+      brand: 'Unistream',
+      glyph: 'US',
+      tag: 'Финтех / 5 городов',
+      title: 'Кейс Юнистрим',
+      desc: 'Синхронизация узбекоязычных YouTube-интеграций с уличными LED-экранами и вокзальными баннерами в 5 городах Узбекистана.',
+      metrics: [['1 542 450', 'просмотров у блогеров'], ['14', 'LED-экранов по стране'], ['8', 'баннеров на вокзалах']],
+      href: '/#contact',
+      tags: ['YouTube', 'Наружка', 'Финтех']
+    },
+    {
+      brand: 'Huawei',
+      glyph: 'HW',
+      tag: 'Гаджеты / Performance',
+      title: 'Кейс Huawei Band 6',
+      desc: 'Запуск фитнес-трекера через лидеров мнений и мультиканальный performance-баинг в Google Search, GDN, YouTube и Meta.',
+      metrics: [['459 344', 'просмотров у блогеров'], ['3 485', 'кликов от блогеров'], ['234,8%', 'среднее выполнение KPI']],
+      href: '/#contact',
+      tags: ['Инфлюенсеры', 'Google Ads', 'Электроника']
+    },
+    {
+      brand: 'Kabrita',
+      glyph: 'KB',
+      tag: 'FMCG / Telegram',
+      title: 'Кейс Kabrita',
+      desc: 'Точечные посевы в 20 проверенных Telegram-каналах для мам и семей Узбекистана с отбором по качеству аудитории.',
+      metrics: [['20', 'тематических каналов'], ['235K+', 'совокупная аудитория'], ['100%', 'проверка каналов']],
+      href: '/#contact',
+      tags: ['Telegram', 'Посевы', 'FMCG']
+    },
+    {
+      brand: 'Uzbekistan Airways',
+      glyph: 'HY',
+      tag: 'Авиа / Срочный PR',
+      title: 'Кейс Uzbekistan Airways',
+      desc: 'Оперативное размещение стратегической новости о сделке с SITA Mission Watch в 3 крупнейших деловых и новостных Telegram-каналах.',
+      metrics: [['3', 'крупных канала'], ['180K+', 'аудитория охвачена'], ['24ч', 'оперативный запуск']],
+      href: '/#contact',
+      tags: ['Telegram', 'Корпоративный PR', 'Авиация']
+    },
+    {
+      brand: 'Open Card',
+      glyph: 'OC',
+      tag: 'Финтех / UGC + Поиск',
+      title: 'Кейс Open Card',
+      desc: 'Серия коротких видео-Reels на русском и узбекском языках и поисковый трафик Google Ads по запросам сервисов рассрочки.',
+      metrics: [['UZ + RU', 'двуязычные Reels'], ['Google Ads', 'поисковый спрос'], ['BNPL', 'сегмент рассрочки']],
+      href: '/#contact',
+      tags: ['UGC', 'Reels', 'Контекстная реклама']
+    },
+    {
+      brand: 'NL International',
+      glyph: 'NL',
+      tag: 'Ритейл / Локализация',
+      title: 'Кейс NL International',
+      desc: 'От аудита присутствия до системного ведения Instagram и визуальной сетки бренда на узбекском языке на горизонте более двух лет.',
+      metrics: [['UZ + RU', 'локализация контента'], ['2+ года', 'сопровождение бренда'], ['SMM', 'регулярный контент']],
+      href: '/#contact',
+      tags: ['SMM', 'Локализация', 'Ритейл']
+    },
+    {
+      brand: 'Yandex Eats',
+      glyph: 'YE',
+      tag: 'Доставка / Промо СНГ',
+      title: 'Кейс Яндекс Еда',
+      desc: 'Юридическое сопровождение промо-акции в Узбекистане и Казахстане, закупка призов и проведение 8 прямых эфиров с розыгрышами.',
+      metrics: [['888 239', 'заказов за акцию'], ['8', 'прямых эфиров'], ['79', 'победителей']],
+      href: '/#contact',
+      tags: ['Промо', 'Прямые эфиры', 'Юридика СНГ']
+    },
+    {
+      brand: 'Yadea',
+      glyph: 'YD',
+      tag: 'Электротранспорт / OOH',
+      title: 'Кейс Yadea',
+      desc: 'Наружные размещения на трафиковых перекрёстках в Самарканде и Коканде под открытие новых шоурумов электротранспорта.',
+      metrics: [['2 города', 'Самарканд и Коканд'], ['OOH', 'трафиковые перекрёстки'], ['Запуск', 'поддержка открытий']],
+      href: '/#contact',
+      tags: ['Наружка', 'Регионы', 'Авто и мото']
+    },
+    {
+      brand: 'UniSat (UNICEF)',
+      glyph: 'UN',
+      tag: 'Видеопродакшн / STEM',
+      title: 'Кейс UniSat (UNICEF)',
+      desc: 'Полный цикл видеопродакшна для образовательной STEM-программы: сценарий, съёмка на кинокамеры, цветокоррекция и звук.',
+      metrics: [['Полный цикл', 'сценарий и монтаж'], ['Киносъёмка', 'продакшн под ключ'], ['UNICEF', 'программа UniSat']],
+      href: '/#contact',
+      tags: ['Видеопродакшн', 'Образование', 'Под ключ']
+    },
+    {
+      brand: 'Jōja',
+      glyph: 'JJ',
+      tag: 'HoReCa / BTL-дегустация',
+      title: 'Кейс Jōja',
+      desc: 'Вывод нового бренда на семейную аудиторию Ташкента через живую горячую дегустацию и фирменный стенд на фестивале еды.',
+      metrics: [['BTL', 'стенд на фестивале'], ['Дегустация', 'горячая подача'], ['Ташкент', 'семейная аудитория']],
+      href: '/#contact',
+      tags: ['BTL', 'Ивенты', 'HoReCa']
     }
   ];
 
@@ -67,8 +187,8 @@ function CasesGrid() {
             </div>
             <h2 className="display sec-title" style={{margin: 0}}>Хаб кейсов</h2>
           </div>
-          <p style={{maxWidth: 420, color: 'var(--ink-soft)', margin: 0}}>
-            Детальные страницы доступны для Xiaomi, UnionPay и KoronaPay: можно открыть каждый кейс и посмотреть задачи, механику и результаты.
+          <p style={{maxWidth: 460, color: 'var(--ink-soft)', margin: 0}}>
+            Детальные разборы доступны для Xiaomi, UnionPay и KoronaPay, а также ещё 12 подтверждённых проектов для брендов в Узбекистане и СНГ.
           </p>
         </div>
 
@@ -76,31 +196,31 @@ function CasesGrid() {
           {cases.map((item, idx) => (
             <article key={idx} className="card" style={{padding: 32, display: 'flex', flexDirection: 'column', gap: 18, minHeight: 440}}>
               <div style={{display: 'flex', justifyContent: 'space-between', gap: 16, alignItems: 'flex-start'}}>
-                <div className="logo-chip" style={{fontSize: 24, opacity: 1}}>
+                <div className="logo-chip" style={{fontSize: 22, opacity: 1}}>
                   <span className="glyph">{item.glyph}</span>
                   {item.brand}
                 </div>
                 <span className="mono" style={{color: 'var(--muted)', textAlign: 'right'}}>{item.tag}</span>
               </div>
-              <h3 className="display" style={{fontSize: 30, margin: 0}}>{item.title}</h3>
+              <h3 className="display" style={{fontSize: 28, margin: 0}}>{item.title}</h3>
               <p style={{margin: 0, color: 'var(--ink-soft)', fontSize: 16, lineHeight: 1.6}}>{item.desc}</p>
               <div style={{display: 'flex', gap: 8, flexWrap: 'wrap'}}>
                 {item.tags.map(tag => <span key={tag} className="tag">{tag}</span>)}
               </div>
               <div className="cases-list-metrics" style={{display: 'grid', gridTemplateColumns: 'repeat(3, minmax(0, 1fr))', gap: 0, borderTop: '1.5px solid var(--ink)', paddingTop: 18, marginTop: 'auto'}}>
                 {item.metrics.map(([n, label], i) => (
-                  <div key={i} style={{paddingRight: 12, paddingLeft: i > 0 ? 12 : 0, borderRight: i < 2 ? '1px dashed var(--ink)' : 'none'}}>
-                    <div className="num-big" style={{fontSize: 30, color: 'var(--accent)'}}>{n}</div>
+                  <div key={i} style={{paddingRight: 10, paddingLeft: i > 0 ? 10 : 0, borderRight: i < 2 ? '1px dashed var(--ink)' : 'none'}}>
+                    <div className="num-big" style={{fontSize: 24, color: 'var(--accent)', lineHeight: 1.1}}>{n}</div>
                     <div className="mono" style={{fontSize: 10, color: 'var(--muted)', marginTop: 8}}>{label}</div>
                   </div>
                 ))}
               </div>
               <a
                 href={item.href}
-                className={item.disabled ? 'btn ghost' : 'btn lime'}
-                style={{justifyContent: 'center', pointerEvents: item.disabled ? 'none' : 'auto', opacity: item.disabled ? .55 : 1}}
+                className={item.href === '/#contact' ? 'btn ghost' : 'btn lime'}
+                style={{justifyContent: 'center'}}
               >
-                {item.disabled ? 'Скоро' : 'Открыть кейс'}
+                {item.href === '/#contact' ? 'Обсудить похожий кейс' : 'Открыть кейс'}
                 <span className="arrow">→</span>
               </a>
             </article>

@@ -140,6 +140,7 @@ function ServicesFormats() {
       id: 'service-led',
       href: '/led-screens',
       title: 'LED-экраны',
+      price: 'от 6 800 000 сум/мес',
       desc: 'Городские LED-размещения для сильного визуального охвата.',
       deliverables: ['Подбор экранов', 'Медиаплан', 'Адаптация роликов'],
       outcomes: 'Высокая частота контакта в ключевых городских точках.'
@@ -148,6 +149,7 @@ function ServicesFormats() {
       id: 'service-gas',
       href: '/gas-station-ads',
       title: 'Реклама на АЗС',
+      price: 'по адресной программе (АК 15%)',
       desc: 'Носители на заправках для аудитории автомобилистов.',
       deliverables: ['Выбор сети', 'Макеты', 'Контроль размещений'],
       outcomes: 'Регулярный контакт с платежеспособной городской аудиторией.'
@@ -156,6 +158,7 @@ function ServicesFormats() {
       id: 'service-malls',
       href: '/mall-ads',
       title: 'Реклама в торговых центрах',
+      price: 'от 12 000 000 сум/мес',
       desc: 'Внутренние форматы, навигация и промо-точки рядом с покупкой.',
       deliverables: ['Подбор ТЦ', 'План размещений', 'Промо-механика'],
       outcomes: 'Рост узнаваемости в местах принятия решения.'
@@ -164,6 +167,7 @@ function ServicesFormats() {
       id: 'service-buses',
       href: '/bus-ads',
       title: 'Реклама на автобусах',
+      price: 'от 1 430 000 сум/борт',
       desc: 'Брендирование транспорта для массового городского охвата.',
       deliverables: ['Маршруты', 'Дизайн адаптация', 'Фотоотчет'],
       outcomes: 'Широкая видимость бренда на ежедневных маршрутах.'
@@ -172,6 +176,7 @@ function ServicesFormats() {
       id: 'service-bus-stops',
       href: '/bus-stop-ads',
       title: 'Реклама на автобусных остановках',
+      price: 'от 3 700 000 сум/мес',
       desc: 'Сити-форматы и остановочные павильоны в точках ожидания.',
       deliverables: ['Карта локаций', 'Макеты', 'Контроль выхода'],
       outcomes: 'Частый контакт с пешеходной и транспортной аудиторией.'
@@ -180,6 +185,7 @@ function ServicesFormats() {
       id: 'service-metro',
       href: '/metro-ads',
       title: 'Реклама в метро',
+      price: 'от 15 000 000 сум/мес (пакет)',
       desc: 'Размещения на станциях и в переходах с высоким потоком.',
       deliverables: ['Станции', 'Форматы', 'Период размещения'],
       outcomes: 'Стабильная частота контакта в транспортной среде.'
@@ -188,6 +194,7 @@ function ServicesFormats() {
       id: 'service-airport',
       href: '/airport-ads',
       title: 'Реклама в аэропорту',
+      price: 'от 22 000 000 сум/мес',
       desc: 'Премиальные форматы для деловой и туристической аудитории.',
       deliverables: ['Зоны аэропорта', 'Форматы', 'Производство макетов'],
       outcomes: 'Имиджевое присутствие среди международной аудитории.'
@@ -196,6 +203,7 @@ function ServicesFormats() {
       id: 'service-seo',
       href: '/seo-optimization',
       title: 'SEO-оптимизация',
+      price: '60 000 000 сум/мес (этап 90 дней)',
       desc: 'Техническая, контентная и локальная оптимизация сайта.',
       deliverables: ['Аудит сайта', 'Семантика', 'Контент-план'],
       outcomes: 'Рост органического спроса и заявок из поиска.'
@@ -204,6 +212,7 @@ function ServicesFormats() {
       id: 'service-context',
       href: '/context-ads',
       title: 'Контекстная реклама',
+      price: '15% от бюджета (от $3 000/мес)',
       desc: 'Поисковые и медийные кампании с прозрачной аналитикой.',
       deliverables: ['Настройка кампаний', 'Креативы', 'Оптимизация заявок'],
       outcomes: 'Управляемый поток обращений и понятная стоимость привлечения.'
@@ -212,6 +221,7 @@ function ServicesFormats() {
       id: 'service-smm',
       href: '/smm',
       title: 'SMM',
+      price: '33 587 000 – 87 459 000 сум/мес',
       desc: 'Ведение соцсетей, контент-план и визуальная система бренда.',
       deliverables: ['Стратегия', 'Контент', 'Комьюнити-менеджмент'],
       outcomes: 'Регулярная коммуникация и рост доверия к бренду.'
@@ -220,6 +230,7 @@ function ServicesFormats() {
       id: 'service-influence',
       href: '/influencer-marketing',
       title: 'Инфлюенс-маркетинг',
+      price: 'АК 15% Open-Book от бюджета',
       desc: 'Подбор блогеров, закупка и аналитика.',
       deliverables: ['Аудит аудитории', 'Контрактование', 'Контроль публикаций'],
       outcomes: 'Максимальный охват чистой целевой аудитории.'
@@ -228,6 +239,7 @@ function ServicesFormats() {
       id: 'service-telegram',
       href: '/telegram-marketing',
       title: 'Telegram-маркетинг',
+      price: 'АК 15% Open-Book от бюджета',
       desc: 'Посевы и реклама в ключевом канале региона.',
       deliverables: ['Подбор каналов', 'Прямая закупка', 'Отчетность'],
       outcomes: 'Локальное доминирование бренда в Telegram-сообществах.'
@@ -236,6 +248,7 @@ function ServicesFormats() {
       id: 'service-events',
       href: '/event-management',
       title: 'Ивент-менеджмент',
+      price: 'от $4 000 (конференции, BTL) до $5 500+',
       desc: 'Презентации, промо-мероприятия и запуски продуктов.',
       deliverables: ['Сценарий', 'Подрядчики', 'Координация события'],
       outcomes: 'Сильный офлайн-контакт с аудиторией и партнерами.'
@@ -251,7 +264,10 @@ function ServicesFormats() {
         <div className="grid-2" style={{gap: 32}}>
           {formats.map((f, idx) => (
             <div id={f.id} key={idx} className="card" style={{padding: 40, display: 'flex', flexDirection: 'column', gap: 20, scrollMarginTop: 110}}>
-              <span className="mono" style={{color: 'var(--accent)', fontWeight: 700}}>ФОРМАТ 0{idx+1} //</span>
+              <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 12, flexWrap: 'wrap'}}>
+                <span className="mono" style={{color: 'var(--accent)', fontWeight: 700}}>ФОРМАТ 0{idx+1} //</span>
+                <span className="tag" style={{background: 'var(--bg-2)', fontWeight: 700}}>{f.price}</span>
+              </div>
               <h3 className="display" style={{fontSize: 28, margin: 0}}>{f.title}</h3>
               <p style={{margin: 0, color: 'var(--ink-soft)', fontSize: 16, lineHeight: 1.5}}>{f.desc}</p>
               <div style={{borderTop: '1px solid var(--bg-2)', paddingTop: 16}}>
@@ -288,14 +304,41 @@ function ServicesIncluded() {
     { title: 'Легализация процессов', desc: 'Полный аудит субподрядчиков и налоговая безопасность.' },
     { title: 'Стратегическое планирование', desc: 'Регулярный пересмотр юнит-экономики.' }
   ];
+  const priceTiers = [
+    {
+      name: 'SMM под ключ',
+      range: '33 587 000 – 87 459 000 сум/мес',
+      details: 'Пакеты Start (33 587 000 сум), Growth (61 457 000 сум) и Enterprise (87 459 000 сум). 100% предоплата, 3 раунда правок, таргет Meta до $5 000 включён (свыше $5 000 – 15% с превышения). Продажи и CRM остаются на стороне клиента.'
+    },
+    {
+      name: 'Наружная реклама (OOH и DOOH)',
+      range: 'от 1 430 000 до 22 000 000+ сум/мес',
+      details: 'LED-экраны от 6,8 млн, медиафасады от 10,7 млн, билборды от 8,5 млн (+ печать/монтаж), метро от 15 млн, автобусы от 1,43 млн/борт, остановки от 3,7 млн, ТРЦ от 12 млн, аэропорт от 22 млн, Aquabox от 615 тыс. сум. АК 15% Open-Book, Без НДС.'
+    },
+    {
+      name: 'Контекстная реклама',
+      range: '15% от бюджета (старт от $3 000/мес)',
+      details: 'Пример расчёта комиссии Open-Book: при бюджете $3 000/мес комиссия $450/мес, при $5 000/мес — $750/мес, при $10 000/мес — $1 500/мес. Рекламные кабинеты принадлежат клиенту.'
+    },
+    {
+      name: 'SEO, AEO и GEO',
+      range: '60 000 000 сум/мес (этап 90 дней: 180 млн)',
+      details: '1 рынок (Узбекистан), 1 категория, до 2 языков: 9 страниц решений, до 18 ч/мес внедрения в CMS, до 8 ч/мес CRM-атрибуции, замер 30 промптов в ChatGPT, Gemini и Perplexity, договор с ООО «MAERO».'
+    },
+    {
+      name: 'Ивент-менеджмент',
+      range: 'от $4 000 до $5 500+ за проект',
+      details: 'Конференции и форумы от $4 000 (~48 млн сум), открытия и BTL-активации от $4 000 (~48 млн сум), выставки и стенды от $4 500 (~54 млн сум), презентации и запуски продуктов от $5 500 (~66 млн сум).'
+    }
+  ];
   return (
     <section id="whats-included" style={{borderBottom: '1.5px solid var(--ink)'}}>
       <div className="container">
         <div style={{textAlign: 'center', marginBottom: 56}}>
           <div className="pill solid" style={{marginBottom: 16}}><span className="dot" /> 05 — Комплекс</div>
-          <h2 className="display" style={{fontSize: 'clamp(36px, 5vw, 64px)', margin: 0}}>Что входит в стоимость</h2>
+          <h2 className="display" style={{fontSize: 'clamp(36px, 5vw, 64px)', margin: 0}}>Что входит в стоимость и ориентиры цен</h2>
         </div>
-        <div className="grid-3" style={{gap: 32}}>
+        <div className="grid-3" style={{gap: 32, marginBottom: 40}}>
           {inclusions.map((inc, idx) => (
             <div key={idx} className="card" style={{padding: 32, display: 'flex', flexDirection: 'column', gap: 14}}>
               <div style={{
@@ -305,6 +348,17 @@ function ServicesIncluded() {
               }}>✓</div>
               <h3 className="display" style={{fontSize: 20, margin: 0, fontWeight: 700}}>{inc.title}</h3>
               <p style={{margin: 0, color: 'var(--ink-soft)', fontSize: 14, lineHeight: 1.5}}>{inc.desc}</p>
+            </div>
+          ))}
+        </div>
+        <div className="grid-2" style={{gap: 24}}>
+          {priceTiers.map((tier, idx) => (
+            <div key={idx} className="card" style={{padding: 28, display: 'flex', flexDirection: 'column', gap: 10, background: 'var(--bg-2)'}}>
+              <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', gap: 12, flexWrap: 'wrap'}}>
+                <h3 className="display" style={{fontSize: 22, margin: 0}}>{tier.name}</h3>
+                <span className="mono" style={{color: 'var(--accent)', fontWeight: 700}}>{tier.range}</span>
+              </div>
+              <p style={{margin: 0, fontSize: 15, lineHeight: 1.55, color: 'var(--ink-soft)'}}>{tier.details}</p>
             </div>
           ))}
         </div>

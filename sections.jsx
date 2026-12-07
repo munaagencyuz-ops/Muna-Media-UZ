@@ -214,6 +214,35 @@ function TopCases() {
             </article>
           ))}
         </div>
+
+        <div className="card" style={{marginTop: 28, padding: 28, background: 'var(--bg-2)'}}>
+          <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 16, flexWrap: 'wrap', marginBottom: 20}}>
+            <div>
+              <div className="mono" style={{color: 'var(--accent)', fontWeight: 700}}>Ещё подтверждённые проекты</div>
+              <h3 className="display" style={{fontSize: 26, margin: '6px 0 0'}}>15 кейсов в портфолио Muna Media</h3>
+            </div>
+            <a href="/cases" className="btn lime">
+              Смотреть все 15 кейсов
+              <span className="arrow">→</span>
+            </a>
+          </div>
+          <div className="grid-3" style={{gap: 16}}>
+            {[
+              { b: 'KoronaPay', r: '344 762 просмотра, 2 486 кликов', s: '6 блогеров, Telegram и городская наружка' },
+              { b: 'MIRATORG Signature', r: '690 422 просмотра, 2 103 клика', s: '5 фуд-блогеров к открытию шоурума в Ташкенте' },
+              { b: 'SalamPay', r: '27M+ охват, 430K+ установок', s: 'Амбассадор Хабиб Нурмагомедов и YouTube' },
+              { b: 'Юнистрим', r: '1 542 450 просмотров, 14 LED', s: 'Узбекоязычный YouTube и экраны в 5 городах' },
+              { b: 'Huawei Band 6', r: '234,8% выполнения KPI', s: 'Блогеры и performance в Google, YouTube и Meta' },
+              { b: 'Яндекс Еда', r: '888 239 заказов, 8 эфиров', s: 'Промо-акция и юридическое сопровождение в СНГ' },
+            ].map((extra, idx) => (
+              <div key={idx} style={{border: '1.5px solid var(--ink)', borderRadius: 16, padding: 18, background: 'var(--bg)'}}>
+                <div style={{fontWeight: 700, fontSize: 17}}>{extra.b}</div>
+                <div className="mono" style={{color: 'var(--accent)', fontSize: 12, margin: '6px 0'}}>{extra.r}</div>
+                <div style={{fontSize: 14, color: 'var(--ink-soft)', lineHeight: 1.45}}>{extra.s}</div>
+              </div>
+            ))}
+          </div>
+        </div>
       </div>
     </section>
   );
@@ -343,7 +372,7 @@ function Services() {
         'PR и GR поддержка в местных СМИ и Telegram-каналах',
       ],
       timeline: '6–8 недель',
-      from: 'индивидуально',
+      from: '33,6 млн сум',
       bg: 'var(--accent)',
     },
     {
@@ -357,7 +386,7 @@ function Services() {
         'Интеграция с локальными LED-экранами и наружной рекламой',
       ],
       timeline: '30 дней',
-      from: 'индивидуально',
+      from: '15% Open-Book',
       bg: 'var(--accent-2)',
     },
     {
@@ -371,7 +400,7 @@ function Services() {
         'Постоянная поддержка и выделенная команда 24/7',
       ],
       timeline: 'от 3 месяцев',
-      from: 'индивидуально',
+      from: '60 млн сум/мес',
       bg: 'var(--ink)',
       dark: true,
     },
@@ -512,6 +541,34 @@ function Services() {
               </div>
             </article>
           ))}
+        </div>
+
+        <div className="card" style={{marginTop: 28, padding: 28, background: 'var(--bg)'}}>
+          <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 16, flexWrap: 'wrap', marginBottom: 18}}>
+            <div>
+              <div className="mono" style={{color: 'var(--accent)', fontWeight: 700}}>Открытые ориентиры стоимости</div>
+              <h3 className="display" style={{fontSize: 26, margin: '6px 0 0'}}>Тарифы и модель 15% Open-Book</h3>
+            </div>
+            <a href="/services-uzbekistan" className="btn ghost">
+              Все условия и услуги
+              <span className="arrow">→</span>
+            </a>
+          </div>
+          <div className="grid-3" style={{gap: 16}}>
+            {[
+              { title: 'SMM под ключ', price: '33 587 000 – 87 459 000 сум/мес', note: 'Start 33,6 млн, Growth 61,5 млн, Enterprise 87,5 млн. Meta до $5 000 включён (свыше – 15% с превышения), 100% предоплата.' },
+              { title: 'Наружная реклама (OOH)', price: 'от 1 430 000 до 22 000 000+ сум/мес', note: 'LED от 6,8 млн, медиафасады от 10,7 млн, билборды от 8,5 млн, метро от 15 млн, автобусы от 1,43 млн/борт, остановки от 3,7 млн, ТРЦ от 12 млн, аэропорт от 22 млн, Aquabox от 615 тыс. сум. АК 15% Open-Book, Без НДС.' },
+              { title: 'Контекстная реклама', price: '15% от бюджета (от $3 000/мес)', note: 'При бюджете $3 000/мес комиссия $450/мес, при $5 000/мес – $750/мес, при $10 000/мес – $1 500/мес. Кабинеты у клиента.' },
+              { title: 'SEO, AEO и GEO', price: '60 000 000 сум/мес (90 дней – 180 млн)', note: '1 рынок (Узбекистан), 1 категория, до 2 языков: 9 страниц решений, до 18 ч/мес CMS, до 8 ч/мес CRM-атрибуции, 30 AI-промптов.' },
+              { title: 'Ивент-менеджмент', price: 'от $4 000 до $5 500+ за событие', note: 'Конференции, форумы и BTL-активации от $4 000 (~48 млн сум), выставки и стенды от $4 500 (~54 млн сум), запуски продуктов от $5 500 (~66 млн сум).' },
+            ].map((item, idx) => (
+              <div key={idx} style={{border: '1.5px solid var(--ink)', borderRadius: 16, padding: 18, background: 'var(--bg-2)'}}>
+                <div style={{fontWeight: 700, fontSize: 17}}>{item.title}</div>
+                <div className="mono" style={{color: 'var(--accent)', fontSize: 12, margin: '6px 0'}}>{item.price}</div>
+                <div style={{fontSize: 14, color: 'var(--ink-soft)', lineHeight: 1.45}}>{item.note}</div>
+              </div>
+            ))}
+          </div>
         </div>
 
         <div className="service-catalog" style={{marginTop: 64}}>
