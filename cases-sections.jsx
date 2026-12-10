@@ -27,6 +27,7 @@ function CasesGrid() {
   const cases = [
     {
       brand: 'Xiaomi',
+      logo: '/assets/cases/logos/xiaomi.svg',
       glyph: 'Mi',
       tag: 'Запуск продукта',
       title: 'Кейс Xiaomi',
@@ -37,6 +38,7 @@ function CasesGrid() {
     },
     {
       brand: 'UnionPay',
+      logo: '/assets/cases/logos/unionpay.svg',
       glyph: 'UP',
       tag: 'Промо / Ритейл',
       title: 'Кейс UnionPay',
@@ -47,6 +49,7 @@ function CasesGrid() {
     },
     {
       brand: 'KoronaPay',
+      logo: '/assets/cases/logos/koronapay.png',
       glyph: 'KP',
       tag: 'Финтех / Кейс',
       title: 'Кейс Золотая Корона',
@@ -57,6 +60,7 @@ function CasesGrid() {
     },
     {
       brand: 'MIRATORG',
+      logo: '/assets/cases/logos/miratorg.svg',
       glyph: 'MT',
       tag: 'Ритейл / Шоурум',
       title: 'Кейс MIRATORG Signature',
@@ -67,6 +71,7 @@ function CasesGrid() {
     },
     {
       brand: 'SalamPay',
+      logo: '/assets/cases/logos/salampay.webp',
       glyph: 'SP',
       tag: 'Финтех / Амбассадор',
       title: 'Кейс SalamPay',
@@ -77,6 +82,7 @@ function CasesGrid() {
     },
     {
       brand: 'Unistream',
+      logo: '/assets/cases/logos/unistream.png',
       glyph: 'US',
       tag: 'Финтех / 5 городов',
       title: 'Кейс Юнистрим',
@@ -87,6 +93,7 @@ function CasesGrid() {
     },
     {
       brand: 'Huawei',
+      logo: '/assets/cases/logos/huawei.svg',
       glyph: 'HW',
       tag: 'Гаджеты / Performance',
       title: 'Кейс Huawei Band 6',
@@ -97,6 +104,7 @@ function CasesGrid() {
     },
     {
       brand: 'Kabrita',
+      logo: '/assets/cases/logos/kabrita.webp',
       glyph: 'KB',
       tag: 'FMCG / Telegram',
       title: 'Кейс Kabrita',
@@ -107,6 +115,7 @@ function CasesGrid() {
     },
     {
       brand: 'Uzbekistan Airways',
+      logo: '/assets/cases/logos/uzairways.webp',
       glyph: 'HY',
       tag: 'Авиа / Срочный PR',
       title: 'Кейс Uzbekistan Airways',
@@ -117,6 +126,7 @@ function CasesGrid() {
     },
     {
       brand: 'Open Card',
+      logo: '/assets/cases/logos/open-card.webp',
       glyph: 'OC',
       tag: 'Финтех / UGC + Поиск',
       title: 'Кейс Open Card',
@@ -127,6 +137,7 @@ function CasesGrid() {
     },
     {
       brand: 'NL International',
+      logo: '/assets/cases/logos/nl-international.webp',
       glyph: 'NL',
       tag: 'Ритейл / Локализация',
       title: 'Кейс NL International',
@@ -137,6 +148,7 @@ function CasesGrid() {
     },
     {
       brand: 'Yandex Eats',
+      logo: '/assets/cases/logos/yandex-eats.svg',
       glyph: 'YE',
       tag: 'Доставка / Промо СНГ',
       title: 'Кейс Яндекс Еда',
@@ -147,6 +159,7 @@ function CasesGrid() {
     },
     {
       brand: 'Yadea',
+      logo: '/assets/cases/logos/yadea.svg',
       glyph: 'YD',
       tag: 'Электротранспорт / OOH',
       title: 'Кейс Yadea',
@@ -157,6 +170,7 @@ function CasesGrid() {
     },
     {
       brand: 'UniSat (UNICEF)',
+      logo: '/assets/cases/logos/unicef.png',
       glyph: 'UN',
       tag: 'Видеопродакшн / STEM',
       title: 'Кейс UniSat (UNICEF)',
@@ -167,6 +181,7 @@ function CasesGrid() {
     },
     {
       brand: 'Jōja',
+      logo: '/assets/cases/logos/joja.svg',
       glyph: 'JJ',
       tag: 'HoReCa / BTL-дегустация',
       title: 'Кейс Jōja',
@@ -195,10 +210,14 @@ function CasesGrid() {
         <div className="grid-3" style={{gap: 28}}>
           {cases.map((item, idx) => (
             <article key={idx} className="card" style={{padding: 32, display: 'flex', flexDirection: 'column', gap: 18, minHeight: 440}}>
-              <div style={{display: 'flex', justifyContent: 'space-between', gap: 16, alignItems: 'flex-start'}}>
-                <div className="logo-chip" style={{fontSize: 22, opacity: 1}}>
-                  <span className="glyph">{item.glyph}</span>
-                  {item.brand}
+              <div style={{display: 'flex', justifyContent: 'space-between', gap: 16, alignItems: 'center'}}>
+                <div style={{display: 'inline-flex', alignItems: 'center', justifyContent: 'center', background: '#ffffff', border: '1.5px solid var(--ink)', borderRadius: 12, padding: '6px 14px', height: 46, maxWidth: 168}}>
+                  <img
+                    src={item.logo}
+                    alt={`${item.brand} logo`}
+                    loading="lazy"
+                    style={{maxHeight: 28, maxWidth: 136, width: 'auto', height: 'auto', objectFit: 'contain', display: 'block'}}
+                  />
                 </div>
                 <span className="mono" style={{color: 'var(--muted)', textAlign: 'right'}}>{item.tag}</span>
               </div>
