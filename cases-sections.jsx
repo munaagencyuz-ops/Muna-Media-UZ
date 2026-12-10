@@ -211,12 +211,13 @@ function CasesGrid() {
           {cases.map((item, idx) => (
             <article key={idx} className="card" style={{padding: 32, display: 'flex', flexDirection: 'column', gap: 18, minHeight: 440}}>
               <div style={{display: 'flex', justifyContent: 'space-between', gap: 16, alignItems: 'center'}}>
-                <div style={{display: 'inline-flex', alignItems: 'center', justifyContent: 'center', background: '#ffffff', border: '1.5px solid var(--ink)', borderRadius: 12, padding: '6px 14px', height: 46, maxWidth: 168}}>
+                <div style={{display: 'inline-flex', alignItems: 'center', justifyContent: 'center', background: '#ffffff', border: '1.5px solid var(--ink)', borderRadius: 12, padding: '8px 14px', height: 48, minWidth: 88, maxWidth: 176}}>
                   <img
                     src={item.logo}
                     alt={`${item.brand} logo`}
-                    loading="lazy"
-                    style={{maxHeight: 28, maxWidth: 136, width: 'auto', height: 'auto', objectFit: 'contain', display: 'block'}}
+                    loading="eager"
+                    decoding="sync"
+                    style={{height: 28, width: 'auto', maxWidth: 144, objectFit: 'contain', display: 'block'}}
                   />
                 </div>
                 <span className="mono" style={{color: 'var(--muted)', textAlign: 'right'}}>{item.tag}</span>
