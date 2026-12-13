@@ -374,8 +374,8 @@ function AboutCTA() {
               }}>
                 <div style={{fontSize: 16, lineHeight: 1.5, color: 'rgba(255,255,255,0.85)'}}>
                   <strong>Головной офис Ташкент:</strong><br />
-                  Узбекистан, г. Ташкент, ул. Амира Темура, 107Б<br />
-                  Бизнес-центр «International», 4 этаж
+                  Узбекистан, 100100, г. Ташкент, ул. Кичик Бешагач, 70<br />
+                  ООО «MAERO» (ИНН 310905670)
                 </div>
                 <div>
                   <div className="mono" style={{opacity:.6, fontSize: 11}}>Прямая линия</div>

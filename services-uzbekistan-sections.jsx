@@ -21,9 +21,14 @@ function ServicesHero() {
           Рекламные услуги полного цикла в Узбекистане | Muna Media
         </h1>
         <div style={{display: 'flex', alignItems: 'flex-start', gap: 40, flexWrap: 'wrap', marginBottom: 44}}>
-          <p style={{fontSize: 22, lineHeight: 1.5, maxWidth: 840, margin: 0, color: 'var(--ink-soft)'}}>
-            Muna Media помогает брендам Узбекистана планировать и запускать рекламу: наружные размещения, digital, SMM, Telegram, инфлюенс-маркетинг и мероприятия.
-          </p>
+          <div style={{maxWidth: 840, display: 'grid', gap: 12}}>
+            <p style={{fontSize: 22, lineHeight: 1.5, margin: 0, color: 'var(--ink-soft)'}}>
+              Muna Media помогает брендам Узбекистана планировать и запускать рекламу: наружные размещения, digital, SMM, Telegram, инфлюенс-маркетинг и мероприятия.
+            </p>
+            <p style={{fontSize: 18, lineHeight: 1.5, margin: 0, color: 'var(--ink-soft)', fontWeight: 500}}>
+              Агентская комиссия 15% Open-Book (ООО «MAERO», без НДС): OOH от 1 430 000 сум/мес, LED от 6 800 000 сум/мес, SMM от 33 587 000 сум/мес, контекст от $3 000/мес, SEO 60 000 000 сум/мес, ивенты от $4 000; расчёт за 48 часов, запуск за 5–10 рабочих дней.
+            </p>
+          </div>
           <div style={{display: 'flex', gap: 14, flexWrap: 'wrap', marginTop: 6}}>
             <a href="#contact" className="btn lime" style={{background: 'var(--accent)', color: 'white', borderColor: 'var(--accent)'}}>
               Забронировать встречу
@@ -288,6 +293,50 @@ function ServicesFormats() {
               </a>
             </div>
           ))}
+        </div>
+
+        <div className="card" style={{marginTop: 40, padding: 'clamp(24px, 4vw, 36px)', background: 'var(--bg)'}}>
+          <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 16, flexWrap: 'wrap', marginBottom: 22}}>
+            <div>
+              <div className="mono" style={{color: 'var(--accent)', fontWeight: 700}}>
+                {munaText('География кампаний', 'Kampaniya geografiyasi')}
+              </div>
+              <h3 className="display" style={{fontSize: 'clamp(24px, 3.2vw, 34px)', margin: '6px 0 0'}}>
+                {munaText('Региональные планы по 12 городам Узбекистана', "O'zbekistonning 12 shahri bo'yicha reklama rejalari")}
+              </h3>
+            </div>
+            <a href="/shaharlar" className="btn ghost">
+              {munaText('Открыть все 12 городов и 36 планов', 'Barcha 12 shahar va 36 ta rejani ochish')}
+              <span className="arrow">→</span>
+            </a>
+          </div>
+          <div className="grid-3" style={{gap: 16}}>
+            {[
+              { id: 'toshkent', ru: 'Ташкент', uz: 'Toshkent' },
+              { id: 'samarqand', ru: 'Самарканд', uz: 'Samarqand' },
+              { id: 'namangan', ru: 'Наманган', uz: 'Namangan' },
+              { id: 'andijon', ru: 'Андижан', uz: 'Andijon' },
+              { id: 'buxoro', ru: 'Бухара', uz: 'Buxoro' },
+              { id: 'fargona', ru: 'Фергана', uz: "Farg'ona" },
+            ].map((city) => (
+              <div key={city.id} style={{border: '1.5px solid var(--ink)', borderRadius: 16, padding: 18, background: 'var(--bg-2)', display: 'grid', gap: 10}}>
+                <a href={`/shaharlar/${city.id}`} style={{fontWeight: 700, fontSize: 18, color: 'var(--ink)', textDecoration: 'none'}}>
+                  {munaText(city.ru, city.uz)} →
+                </a>
+                <div style={{display: 'flex', flexWrap: 'wrap', gap: 8}}>
+                  <a href={`/shaharlar/${city.id}-outdoor-advertising`} className="tag" style={{textDecoration: 'none', color: 'var(--ink)'}}>
+                    {munaText('Наружная', 'Tashqi reklama')}
+                  </a>
+                  <a href={`/shaharlar/${city.id}-telegram-marketing`} className="tag" style={{textDecoration: 'none', color: 'var(--ink)'}}>
+                    Telegram
+                  </a>
+                  <a href={`/shaharlar/${city.id}-influencer-marketing`} className="tag" style={{textDecoration: 'none', color: 'var(--ink)'}}>
+                    {munaText('Блогеры', 'Blogerlar')}
+                  </a>
+                </div>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </section>

@@ -21,9 +21,14 @@ function InfluenceHero() {
           Инфлюенс-маркетинг | <span className="serif" style={{fontFamily: 'Instrument Serif', fontStyle: 'italic'}}>Muna Media</span>
         </h1>
         <div style={{display: 'flex', alignItems: 'flex-start', gap: 40, flexWrap: 'wrap', marginBottom: 44}}>
-          <p style={{fontSize: 20, lineHeight: 1.5, maxWidth: 780, margin: 0, color: 'var(--ink-soft)'}}>
-            Muna Media обеспечивает оптимизацию ценности клиента и стоимости привлечения для инфлюенс-маркетинга. Мы защищаем вашу репутацию, гарантируем прозрачное ценообразование и результаты.
-          </p>
+          <div style={{maxWidth: 780, display: 'grid', gap: 12}}>
+            <p style={{fontSize: 20, lineHeight: 1.5, margin: 0, color: 'var(--ink-soft)'}}>
+              Подбираем и проверяем блогеров в Узбекистане, оформляем официальные договоры, контролируем выход интеграций и считаем охват, переходы и CAC.
+            </p>
+            <p style={{fontSize: 17, lineHeight: 1.5, margin: 0, color: 'var(--ink-soft)', fontWeight: 500}}>
+              Комиссия 15% Open-Book от бюджета (договор с ООО «MAERO», прозрачные счета креаторов); запуск кампании за 5–10 рабочих дней, ответ команды за 15 минут (24/7).
+            </p>
+          </div>
           <div style={{display: 'flex', gap: 14, flexWrap: 'wrap', marginTop: 6}}>
             <a href="#influence-cta" className="btn lime" style={{background: 'var(--accent)', color: 'white'}}>
               Заказать медиаплан
@@ -444,6 +449,58 @@ function InfluenceFAQ() {
   );
 }
 
+function InfluenceRegionalLinks() {
+  const cities = [
+    { id: 'toshkent', ru: 'Ташкент', uz: 'Toshkent' },
+    { id: 'samarqand', ru: 'Самарканд', uz: 'Samarqand' },
+    { id: 'namangan', ru: 'Наманган', uz: 'Namangan' },
+    { id: 'andijon', ru: 'Андижан', uz: 'Andijon' },
+    { id: 'buxoro', ru: 'Бухара', uz: 'Buxoro' },
+    { id: 'fargona', ru: 'Фергана', uz: "Farg'ona" },
+    { id: 'nukus', ru: 'Нукус', uz: 'Nukus' },
+    { id: 'qarshi', ru: 'Карши', uz: 'Qarshi' },
+    { id: 'qoqon', ru: 'Коканд', uz: "Qo'qon" },
+    { id: 'margilon', ru: 'Маргилан', uz: "Marg'ilon" },
+    { id: 'termiz', ru: 'Термез', uz: 'Termiz' },
+    { id: 'jizzax', ru: 'Джизак', uz: 'Jizzax' },
+  ];
+  return (
+    <section id="influence-regions" style={{paddingBottom: 36}}>
+      <div className="container">
+        <div className="card" style={{padding: 'clamp(24px, 4vw, 34px)', background: 'var(--bg-2)'}}>
+          <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 16, flexWrap: 'wrap', marginBottom: 18}}>
+            <div>
+              <div className="mono" style={{color: 'var(--accent)', fontWeight: 700}}>
+                {munaText('Регионы Узбекистана', "O'zbekiston hududlari")}
+              </div>
+              <h2 className="display" style={{fontSize: 'clamp(24px, 3.2vw, 34px)', margin: '6px 0 0'}}>
+                {munaText('Инфлюенс-маркетинг по городам', "Shaharlar bo'yicha influencer marketing")}
+              </h2>
+            </div>
+            <a href="/shaharlar" className="btn ghost">
+              {munaText('Все города и 36 планов', 'Barcha shaharlar va 36 ta reja')}
+              <span className="arrow">→</span>
+            </a>
+          </div>
+          <div style={{display: 'flex', flexWrap: 'wrap', gap: 10}}>
+            {cities.map((city) => (
+              <a
+                key={city.id}
+                href={`/shaharlar/${city.id}-influencer-marketing`}
+                className="btn ghost"
+                style={{padding: '10px 16px', fontSize: 14}}
+              >
+                {munaText(city.ru, city.uz)}
+                <span className="arrow">→</span>
+              </a>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 // ─────────────────────────────────────────────────────────────
 // 12. FINAL CTA & BOOKING WIDGET
 // ─────────────────────────────────────────────────────────────
@@ -468,6 +525,8 @@ function InfluenceCTA() {
     }
   }
   return (
+    <>
+    <InfluenceRegionalLinks />
     <section id="influence-cta" style={{paddingBottom: 60}}>
       <div className="container">
         <div className="card" style={{background: 'var(--ink)', color: 'var(--bg)', padding: 'clamp(40px, 6vw, 80px)', position: 'relative', overflow: 'hidden'}}>
@@ -534,6 +593,7 @@ function InfluenceCTA() {
         </div>
       </div>
     </section>
+    </>
   );
 }
 

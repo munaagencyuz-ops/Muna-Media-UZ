@@ -112,6 +112,62 @@ function renderError(locale, pathname, status, post) {
   // Never forward an invalid/raw incoming URL to the shared shell.
   return layout({locale, pathname: blogPath(locale), title: `${title} | Muna Media`, description: status === 503 ? c.retry : c.missingDescription, noindex: true, body: `<section class="muna-blog-hero"><h1>${escapeHtml(title)}</h1><p>${escapeHtml(status === 503 ? c.retry : other ? c.untranslated : c.missingDescription)}</p>${other ? `<p><a href="${escapeHtml(other)}" lang="${otherLocale}">${escapeHtml(c.otherPost)}</a></p>` : ''}<p><a href="${blogPath(locale)}">${escapeHtml(c.back)}</a></p></section>`})
 }
+function blogJsonLd(locale, title, description, canonical) {
+  const organization = {
+    '@context': 'https://schema.org',
+    '@type': 'AdvertisingAgency',
+    '@id': `${ORIGIN}/#organization`,
+    name: 'Muna Media',
+    legalName: 'MAERO LLC',
+    taxID: '310905670',
+    url: `${ORIGIN}/`,
+    logo: `${ORIGIN}/assets/logo/muna-media-navbar-logo.png`,
+    telephone: '+998 90 138 13 13',
+    email: 'info@munamedia.me',
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: '70 Kichik Beshagach St',
+      addressLocality: 'Tashkent',
+      postalCode: '100100',
+      addressCountry: 'UZ',
+    },
+    areaServed: [{ '@type': 'Country', name: 'Uzbekistan' }, { '@type': 'City', name: 'Tashkent' }],
+    contactPoint: [{ '@type': 'ContactPoint', telephone: '+998 90 138 13 13', email: 'info@munamedia.me', contactType: 'sales', availableLanguage: ['ru', 'uz', 'en'] }],
+    sameAs: [
+      'https://munamedia.uz',
+      'https://munaagency.com',
+      'https://munaagency.uz',
+      'https://munaads.uz',
+      'https://munadigital.uz',
+      'https://munaooh.uz',
+      'https://munaevent.uz',
+      'https://munavisibility.uz',
+      'https://t.me/munamedia',
+      'https://www.linkedin.com/company/munamedia',
+      'https://www.instagram.com/munamedia.me/',
+    ],
+  }
+  const website = {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    '@id': `${ORIGIN}/#website`,
+    url: `${ORIGIN}/`,
+    name: 'Muna Media',
+    publisher: { '@id': `${ORIGIN}/#organization` },
+    inLanguage: ['uz', 'ru'],
+  }
+  const webpage = {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    url: `${ORIGIN}${canonical}`,
+    name: title,
+    description,
+    isPartOf: { '@id': `${ORIGIN}/#website` },
+    publisher: { '@id': `${ORIGIN}/#organization` },
+    inLanguage: locale,
+  }
+  return `<script type="application/ld+json" data-static-seo>${JSON.stringify([organization, website, webpage]).replaceAll('<', '\\u003c')}</script>`
+}
 function layout({locale, pathname, title, description, canonical = '', alternates = {}, body, noindex = false}) {
   const localeUrls = {uz: alternates.uz || '/blog', ru: alternates.ru || '/ru/blog'}
   // Header active state is Blog on every article. The frozen shell's two-arg
@@ -122,7 +178,8 @@ function layout({locale, pathname, title, description, canonical = '', alternate
   for (const key of ['header', 'footer']) shell[key] = shell[key].replace(/<a\b[^>]*\bdata-locale-switch="true"[^>]*>/g, anchor => anchor.replace(/\shref="[^"]*"/, ` href="${escapeHtml(switchTarget)}"`))
   const links = Object.entries(alternates).map(([lang, path]) => `<link rel="alternate" hreflang="${lang}" href="${escapeHtml(ORIGIN + path)}">`).join('')
   const defaultPath = alternates.uz || alternates.ru
-  return `<!DOCTYPE html><html lang="${locale}"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>${escapeHtml(title)}</title><meta name="description" content="${escapeHtml(description)}">${canonical ? `<link rel="canonical" href="${escapeHtml(ORIGIN + canonical)}">` : ''}${links}${defaultPath ? `<link rel="alternate" hreflang="x-default" href="${escapeHtml(ORIGIN + defaultPath)}">` : ''}${noindex ? '<meta name="robots" content="noindex,follow">' : ''}<style>${BLOG_CSS}</style>
+  const jsonLd = !noindex && canonical ? blogJsonLd(locale, title, description, canonical) : ''
+  return `<!DOCTYPE html><html lang="${locale}"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>${escapeHtml(title)}</title><meta name="description" content="${escapeHtml(description)}">${canonical ? `<link rel="canonical" href="${escapeHtml(ORIGIN + canonical)}">` : ''}${links}${defaultPath ? `<link rel="alternate" hreflang="x-default" href="${escapeHtml(ORIGIN + defaultPath)}">` : ''}${noindex ? '<meta name="robots" content="noindex,follow">' : ''}${jsonLd}<style>${BLOG_CSS}</style>
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
     (function(m,e,t,r,i,k,a){

@@ -21,11 +21,26 @@ const special={
  koronapay:["KoronaPay loyihasi arxivi | Muna Media","KoronaPay tarixiy loyihasi: blogerlar va reklama natijalari. Arxiv raqamlari yangi kampaniya uchun kafolat emas."],
  blog:["Marketing va reklama blogi | Muna Media","O'zbekistonda reklamani rejalashtirish va boshqarish haqida maqolalar."]
 };
+const specialLine2={
+ index:"Agentlik komissiyasi 15% Open-Book («MAERO» MChJ, QQSsiz): tashqi reklama oyiga 1 430 000 so'mdan, LED ekranlar oyiga 6 800 000 so'mdan, SMM oyiga 33 587 000 so'mdan, kontekst oyiga $3 000 dan; smeta 48 soatda, ishga tushirish 5-10 ish kunida.",
+ 'services-uzbekistan':"Agentlik komissiyasi 15% Open-Book («MAERO» MChJ, QQSsiz): tashqi reklama oyiga 1 430 000 so'mdan, LED ekranlar oyiga 6 800 000 so'mdan, SMM oyiga 33 587 000 so'mdan, kontekst oyiga $3 000 dan, SEO oyiga 60 000 000 so'm, tadbirlar $4 000 dan; smeta 48 soatda, ishga tushirish 5-10 ish kunida.",
+ influence:"Budjetdan 15% Open-Book komissiyasi («MAERO» MChJ shartnomasi, ijodkorlar hisobi ochiq); kampaniyani ishga tushirish 5-10 ish kunida, jamoa javobi 15 daqiqada (24/7).",
+ 'influencer-marketing':"Budjetdan 15% Open-Book komissiyasi («MAERO» MChJ shartnomasi, ijodkorlar hisobi ochiq); kampaniyani ishga tushirish 5-10 ish kunida, jamoa javobi 15 daqiqada (24/7)."
+};
+const REGIONAL_CITIES=[['toshkent','Toshkent','Ташкент'],['samarqand','Samarqand','Самарканд'],['namangan','Namangan','Наманган'],['andijon','Andijon','Андижан'],['buxoro','Buxoro','Бухара'],['fargona',"Farg'ona",'Фергана'],['nukus','Nukus','Нукус'],['qarshi','Qarshi','Карши'],['qoqon',"Qo'qon",'Коканд'],['margilon',"Marg'ilon",'Маргилан'],['termiz','Termiz','Термез'],['jizzax','Jizzax','Джизак']];
+const OOH_KEYS=new Set(['led-screens','gas-station-ads','mall-ads','bus-ads','bus-stop-ads','metro-ads','airport-ads']);
+function uzRegionalFallback(file){
+ const key=file.replace('.html','');
+ const cs=OOH_KEYS.has(key)?'outdoor-advertising':key==='telegram-marketing'?'telegram-marketing':(key==='influence'||key==='influencer-marketing')?'influencer-marketing':null;
+ if(cs)return '<nav aria-label="Shaharlar rejasi">'+REGIONAL_CITIES.map(([id,uz])=>`<a href="/shaharlar/${id}-${cs}">${esc(uz)}</a>`).join(' ')+'</nav>';
+ if(key==='index'||key==='services-uzbekistan')return '<nav aria-label="Shaharlar rejasi">'+[['toshkent-outdoor-advertising','Toshkent: tashqi reklama'],['toshkent-telegram-marketing','Toshkent: Telegram'],['toshkent-influencer-marketing','Toshkent: blogerlar'],['samarqand-outdoor-advertising','Samarqand'],['namangan-telegram-marketing','Namangan'],['andijon-influencer-marketing','Andijon'],['buxoro-outdoor-advertising','Buxoro'],['fargona-telegram-marketing',"Farg'ona"]].map(([slug,label])=>`<a href="/shaharlar/${slug}">${esc(label)}</a>`).join(' ')+'</nav>';
+ return '';
+}
 function metadata(file,html){
- const key=file.replace('.html','');if(special[key])return special[key];
+ const key=file.replace('.html','');if(special[key])return [...special[key],specialLine2[key]||''];
  const serviceKey=html.match(/window\.SERVICE_KEY\s*=\s*['"]([^'"]+)/)?.[1];
  const service=services[serviceKey];if(!service)throw Error('Missing locale metadata: '+file);
- return [service.title+" O'zbekistonda | Muna Media",service.intro];
+ return [service.title+" O'zbekistonda | Muna Media",service.intro,service.summaryLine2||''];
 }
 function seo(html,p,uz,title,description){
  const canonical=ORIGIN+(uz?p:'/ru'+(p==='/'?'/':p));
@@ -49,11 +64,11 @@ module.exports=function generate(root,dist,files){
  for(const file of pages){
   const p=file==='index.html'?'/':'/'+file.replace('.html','');routes.push(p,'/ru'+(p==='/'?'/':p));
   const raw=fs.readFileSync(path.join(root,file),'utf8').replaceAll('webvisor:true','webvisor:false').replace(/((?:src|href)=")assets\//g,'$1/assets/');
-  const [title,description]=metadata(file,raw);
+  const [title,description,line2]=metadata(file,raw);
   const ruTitle=raw.match(/<title>([\s\S]*?)<\/title>/)[1],ruDescription=raw.match(/<meta name="description" content="([^"]*)"/)?.[1]||'';
   let uz=seo(raw,p,true,title,description),ru=seo(raw,p,false,ruTitle,ruDescription);
   // The original full React block hierarchy remains. This fallback is available before JS and without it.
-  const fallback=`<main class="seo-fallback"><h1>${esc(title.replace(' | Muna Media',''))}</h1><p>${esc(description)}</p><nav aria-label="Asosiy bo'limlar"><a href="/services-uzbekistan">Xizmatlar</a><a href="/shaharlar">Shaharlar</a><a href="/cases">Loyihalar</a><a href="/about">Biz haqimizda</a><a href="mailto:info@munamedia.me">Email orqali yozish</a><a href="/ru${p==='/'?'/':p}" lang="ru">Русский</a></nav></main>`;
+  const fallback=`<main class="seo-fallback"><h1>${esc(title.replace(' | Muna Media',''))}</h1><p>${esc(description)}</p>${line2?`<p>${esc(line2)}</p>`:''}${uzRegionalFallback(file)}<nav aria-label="Asosiy bo'limlar"><a href="/services-uzbekistan">Xizmatlar</a><a href="/shaharlar">Shaharlar</a><a href="/cases">Loyihalar</a><a href="/about">Biz haqimizda</a><a href="mailto:info@munamedia.me">Email orqali yozish</a><a href="/ru${p==='/'?'/':p}" lang="ru">Русский</a></nav></main>`;
   uz=uz.replace(/<main class="seo-fallback"[\s\S]*?<\/main>/,fallback);
   if(file==='blog.html'){
    uz=uz.replace(/<meta http-equiv="refresh"[^>]*>/,'').replace(/<body>[\s\S]*?<\/body>/,'<body>'+fallback+'</body>');

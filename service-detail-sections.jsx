@@ -23,9 +23,16 @@ function ServiceHero() {
           {s.hero}
         </h1>
         <div style={{display: 'flex', gap: 32, alignItems: 'flex-start', flexWrap: 'wrap'}}>
-          <p style={{fontSize: 22, lineHeight: 1.5, maxWidth: 820, margin: 0, color: 'var(--ink-soft)'}}>
-            {s.intro}
-          </p>
+          <div style={{maxWidth: 820, display: 'grid', gap: 10}}>
+            <p style={{fontSize: 22, lineHeight: 1.5, margin: 0, color: 'var(--ink-soft)'}}>
+              {s.intro}
+            </p>
+            {s.summaryLine2 && (
+              <p style={{fontSize: 18, lineHeight: 1.5, margin: 0, color: 'var(--ink-soft)', fontWeight: 500}}>
+                {s.summaryLine2}
+              </p>
+            )}
+          </div>
           <div style={{display: 'flex', gap: 12, flexWrap: 'wrap'}}>
             <a href="#contact" className="btn lime" style={{background: 'var(--accent)', color: 'white', borderColor: 'var(--accent)'}}>
               Запустить проект
@@ -270,9 +277,188 @@ function ServiceFAQ() {
   );
 }
 
+function ServiceConfidencePack() {
+  const [copied, setCopied] = React.useState(false);
+
+  const summaryText = [
+    'Muna Media (ООО «MAERO», ИНН 310905670) — сводка для согласования',
+    '• Формат работы: 15% Open-Book от бюджета без скрытых наценок (прямые счета площадок, кабинеты у клиента, Без НДС)',
+    '• Договор и ЭДО: официальный договор с ООО «MAERO», закрывающие документы через Didox / ЭДО',
+    '• Ориентиры бюджетов: OOH от 1 430 000 сум/мес, LED от 6 800 000 сум/мес, SMM 33,6–87,5 млн сум/мес, контекст от $3 000/мес, SEO/AEO/GEO 60 млн сум/мес, ивенты от $4 000',
+    '• Сроки: предварительная смета и медиаплан за 24–48 часов, запуск кампании за 5–10 рабочих дней',
+    '• Контакты: info@munamedia.me · +998 90 138 13 13 · https://t.me/munamedia',
+  ].join('\n');
+
+  function handleCopySummary() {
+    const markCopied = () => {
+      setCopied(true);
+      window.setTimeout(() => setCopied(false), 2500);
+    };
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+      navigator.clipboard.writeText(summaryText).then(markCopied).catch(() => {
+        try {
+          const el = document.createElement('textarea');
+          el.value = summaryText;
+          el.setAttribute('readonly', '');
+          el.style.position = 'fixed';
+          el.style.opacity = '0';
+          document.body.appendChild(el);
+          el.select();
+          document.execCommand('copy');
+          document.body.removeChild(el);
+          markCopied();
+        } catch {}
+      });
+    } else {
+      try {
+        const el = document.createElement('textarea');
+        el.value = summaryText;
+        el.setAttribute('readonly', '');
+        el.style.position = 'fixed';
+        el.style.opacity = '0';
+        document.body.appendChild(el);
+        el.select();
+        document.execCommand('copy');
+        document.body.removeChild(el);
+        markCopied();
+      } catch {}
+    }
+  }
+
+  return (
+    <section id="confidence" style={{paddingBottom: 36}}>
+      <div className="container">
+        <div className="sec-head" style={{marginBottom: 32}}>
+          <div>
+            <div className="sec-eyebrow">
+              <span className="pill"><span className="dot" /> Перед заявкой</span>
+            </div>
+            <h2 className="display sec-title" style={{margin: 0, maxWidth: 920}}>
+              Условия работы без скрытых рисков
+            </h2>
+          </div>
+          <p style={{maxWidth: 380, color: 'var(--ink-soft)', fontSize: 16, margin: 0}}>
+            Три опоры, чтобы решение было удобно защитить перед командой, юристами и финансами.
+          </p>
+        </div>
+
+        <div className="grid-3" style={{gap: 24}}>
+          <article className="card" style={{padding: 28, border: '1.5px solid var(--ink)', borderRadius: 24, display: 'flex', flexDirection: 'column', gap: 14, background: 'var(--cream-card)'}}>
+            <span className="mono" style={{color: 'var(--accent)', fontWeight: 700}}>01 / Защита плана</span>
+            <h3 className="display" style={{fontSize: 24, margin: 0, lineHeight: 1.15}}>Что если пойдёт не по плану</h3>
+            <ul style={{margin: 0, padding: 0, listStyle: 'none', display: 'flex', flexDirection: 'column', gap: 10, color: 'var(--ink-soft)', fontSize: 15, lineHeight: 1.5}}>
+              <li>• Официальный договор с ООО «MAERO» и документооборот через Didox / ЭДО.</li>
+              <li>• До старта фиксируем адресную программу, KPI и права на UGC-материалы.</li>
+              <li>• Фото- и видеоотчёты по размещениям, резервная замена слота или блогера при срыве сроков.</li>
+            </ul>
+          </article>
+
+          <article className="card" style={{padding: 28, border: '1.5px solid var(--ink)', borderRadius: 24, display: 'flex', flexDirection: 'column', gap: 14, background: 'var(--cream-card)'}}>
+            <span className="mono" style={{color: 'var(--accent)', fontWeight: 700}}>02 / Прозрачность</span>
+            <h3 className="display" style={{fontSize: 24, margin: 0, lineHeight: 1.15}}>15% Open-Book без скрытых наценок</h3>
+            <ul style={{margin: 0, padding: 0, listStyle: 'none', display: 'flex', flexDirection: 'column', gap: 10, color: 'var(--ink-soft)', fontSize: 15, lineHeight: 1.5}}>
+              <li>• Клиент видит реальные входящие счета площадок, OOH-операторов и блогеров отдельно от комиссии.</li>
+              <li>• Фиксированная комиссия 15% (Без НДС), рекламные кабинеты и доступы всегда у клиента.</li>
+              <li>• При $3 000/мес комиссия $450/мес, при $5 000/мес — $750/мес, при $10 000/мес — $1 500/мес.</li>
+            </ul>
+          </article>
+
+          <article className="card" style={{padding: 28, border: '1.5px solid var(--ink)', borderRadius: 24, display: 'flex', flexDirection: 'column', gap: 14, background: 'var(--cream-card)'}}>
+            <span className="mono" style={{color: 'var(--accent)', fontWeight: 700}}>03 / Для руководства</span>
+            <h3 className="display" style={{fontSize: 24, margin: 0, lineHeight: 1.15}}>Сводка для согласования с руководством</h3>
+            <ul style={{margin: 0, padding: 0, listStyle: 'none', display: 'flex', flexDirection: 'column', gap: 10, color: 'var(--ink-soft)', fontSize: 15, lineHeight: 1.5}}>
+              <li>• Готовая выжимка для CEO и финансового директора: диапазоны бюджетов, расчёт за 24–48 часов и реквизиты.</li>
+              <li>• Юрлицо: ООО «MAERO», ИНН 310905670, ЭДО Didox, без НДС.</li>
+            </ul>
+            <button
+              type="button"
+              onClick={handleCopySummary}
+              className="btn lime"
+              style={{marginTop: 'auto', justifyContent: 'center', padding: '14px 18px', fontSize: 14}}
+            >
+              {copied ? 'Сводка скопирована ✓' : 'Скопировать сводку для CEO/финдира'}
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+const REGIONAL_CITY_LINKS = [
+  { id: 'toshkent', ru: 'Ташкент', uz: 'Toshkent', guide: true },
+  { id: 'samarqand', ru: 'Самарканд', uz: 'Samarqand', guide: true },
+  { id: 'namangan', ru: 'Наманган', uz: 'Namangan', guide: true },
+  { id: 'andijon', ru: 'Андижан', uz: 'Andijon', guide: true },
+  { id: 'buxoro', ru: 'Бухара', uz: 'Buxoro', guide: true },
+  { id: 'fargona', ru: 'Фергана', uz: "Farg'ona", guide: true },
+  { id: 'nukus', ru: 'Нукус', uz: 'Nukus', guide: true },
+  { id: 'qarshi', ru: 'Карши', uz: 'Qarshi', guide: true },
+  { id: 'qoqon', ru: 'Коканд', uz: "Qo'qon", guide: false },
+  { id: 'margilon', ru: 'Маргилан', uz: "Marg'ilon", guide: false },
+  { id: 'termiz', ru: 'Термез', uz: 'Termiz', guide: true },
+  { id: 'jizzax', ru: 'Джизак', uz: 'Jizzax', guide: true },
+];
+
+function ServiceRegionalLinks({ serviceKeyOverride }) {
+  const key = serviceKeyOverride || (typeof window !== 'undefined' ? window.SERVICE_KEY : '') || '';
+  const oohKeys = ['led', 'gas', 'malls', 'buses', 'busStops', 'metro', 'airport'];
+  const cityServiceSlug = oohKeys.includes(key)
+    ? 'outdoor-advertising'
+    : key === 'telegram'
+      ? 'telegram-marketing'
+      : key === 'influence'
+        ? 'influencer-marketing'
+        : null;
+  const items = cityServiceSlug
+    ? REGIONAL_CITY_LINKS.map((c) => ({ ...c, href: `/shaharlar/${c.id}-${cityServiceSlug}` }))
+    : REGIONAL_CITY_LINKS.filter((c) => c.guide).map((c) => ({ ...c, href: `/shaharlar/${c.id}` }));
+
+  return (
+    <section id="regional-coverage" style={{paddingBottom: 36}}>
+      <div className="container">
+        <div className="card" style={{padding: 'clamp(24px, 4vw, 34px)', background: 'var(--bg-2)'}}>
+          <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 16, flexWrap: 'wrap', marginBottom: 18}}>
+            <div>
+              <div className="mono" style={{color: 'var(--accent)', fontWeight: 700}}>
+                {munaText('География по Узбекистану', "O'zbekiston bo'yicha geografiya")}
+              </div>
+              <h2 className="display" style={{fontSize: 'clamp(24px, 3.2vw, 34px)', margin: '6px 0 0'}}>
+                {cityServiceSlug
+                  ? munaText('Региональные планы запуска по городам', "Shaharlar bo'yicha ishga tushirish rejalari")
+                  : munaText('Планы рекламных кампаний по городам', "Shaharlar bo'yicha reklama rejalari")}
+              </h2>
+            </div>
+            <a href="/shaharlar" className="btn ghost">
+              {munaText('Все города и 36 планов', 'Barcha shaharlar va 36 ta reja')}
+              <span className="arrow">→</span>
+            </a>
+          </div>
+          <div style={{display: 'flex', flexWrap: 'wrap', gap: 10}}>
+            {items.map((city) => (
+              <a
+                key={city.href}
+                href={city.href}
+                className="btn ghost"
+                style={{padding: '10px 16px', fontSize: 14}}
+              >
+                {munaText(city.ru, city.uz)}
+                <span className="arrow">→</span>
+              </a>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function ServiceCTA() {
   const s = getServicePage();
   return (
+    <>
+    <ServiceRegionalLinks />
+    <ServiceConfidencePack />
     <section id="contact" style={{paddingBottom: 60}}>
       <div className="container">
         <div className="card" style={{padding: 'clamp(38px, 6vw, 72px)', textAlign: 'center', background: 'var(--accent)', color: 'white'}}>
@@ -289,6 +475,7 @@ function ServiceCTA() {
         </div>
       </div>
     </section>
+    </>
   );
 }
 
@@ -364,9 +551,14 @@ function InfluenceMarketingPage() {
           <h1 className="display" style={{fontSize: 'clamp(44px, 7.5vw, 96px)', margin: '0 0 28px', maxWidth: 1160, lineHeight: 1.03}}>
             Инфлюенс-маркетинг для брендов, которым важен результат
           </h1>
-          <p style={{fontSize: 22, lineHeight: 1.5, maxWidth: 900, margin: '0 0 34px', color: 'var(--ink-soft)'}}>
-            Мы не размещаем рекламу у блогеров. Мы строим управляемый канал влияния на покупателя в Узбекистане - с аудитом, метриками и финансовой ответственностью за результат.
-          </p>
+          <div style={{maxWidth: 900, display: 'grid', gap: 12, margin: '0 0 34px'}}>
+            <p style={{fontSize: 22, lineHeight: 1.5, margin: 0, color: 'var(--ink-soft)'}}>
+              Подбираем и проверяем блогеров в Узбекистане, оформляем официальные договоры, контролируем выход интеграций и считаем охват, переходы и CAC.
+            </p>
+            <p style={{fontSize: 18, lineHeight: 1.5, margin: 0, color: 'var(--ink-soft)', fontWeight: 500}}>
+              Комиссия 15% Open-Book от бюджета (договор с ООО «MAERO», прозрачные счета креаторов); запуск кампании за 5–10 рабочих дней, ответ команды за 15 минут (24/7).
+            </p>
+          </div>
           <a href="#contact" className="btn lime" style={{background: 'var(--accent)', color: 'white', borderColor: 'var(--accent)'}}>
             Получить подборку
             <span className="arrow">→</span>
@@ -552,6 +744,9 @@ function InfluenceMarketingPage() {
         </div>
       </section>
 
+      <ServiceRegionalLinks serviceKeyOverride="influence" />
+      <ServiceConfidencePack />
+
       <section id="contact" style={{paddingBottom: 60}}>
         <div className="container">
           <div className="card" style={{padding: 'clamp(38px, 6vw, 72px)', textAlign: 'center', background: 'var(--accent)', color: 'white'}}>
@@ -582,6 +777,7 @@ Object.assign(window, {
   ServiceCase,
   ServiceTestimonial,
   ServiceFAQ,
+  ServiceConfidencePack,
   ServiceCTA,
   ServiceFooter,
   InfluenceMarketingPage

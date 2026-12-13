@@ -1,6 +1,7 @@
 const fs = require('node:fs'), path = require('node:path'), {createHash} = require('node:crypto');
 const copy = require('./copy.cjs');
 const shell=require('../site-shell/build.cjs');
+const cityGuideSlugs = new Set(require('../../locales/cities.cjs').map(c => c.slug));
 const ORIGIN = 'https://munamedia.uz';
 const esc = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
 const hash = b => createHash('sha256').update(b).digest('hex');
@@ -77,7 +78,7 @@ function renderPage({city, service, page, images, locale, assets, catalog}) {
  const breadcrumbs = [{name:t.home,item:ORIGIN+home},{name:t.cities,item:ORIGIN+hub},{name:p.h1,item:canonical}];
  const graph = [
   {'@context':'https://schema.org','@type':'WebPage','@id':canonical+'#page',url:canonical,name:p.title,description:p.description,inLanguage:locale,primaryImageOfPage:{'@type':'ImageObject',url:ORIGIN+images[0].src},mainEntity:{'@id':canonical+'#service'}},
-  {'@context':'https://schema.org','@type':'Service','@id':canonical+'#service',url:canonical,name:p.h1,serviceType:service.label[locale],description:p.intro,areaServed:{'@type':'City',name:city.name[locale]},provider:{'@type':'Organization',name:'Muna Media',url:ORIGIN,telephone:'+998901381313',email:'info@munamedia.me'}},
+  {'@context':'https://schema.org','@type':'Service','@id':canonical+'#service',url:canonical,name:p.h1,serviceType:service.label[locale],description:p.intro,areaServed:{'@type':'City',name:city.name[locale]},provider:{'@type':'Organization','@id':ORIGIN+'/#organization',name:'Muna Media',legalName:'MAERO LLC',taxID:'310905670',url:ORIGIN+'/',logo:ORIGIN+'/assets/logo/muna-media-navbar-logo.png',telephone:'+998 90 138 13 13',email:'info@munamedia.me',address:{'@type':'PostalAddress',streetAddress:'70 Kichik Beshagach St',addressLocality:'Tashkent',postalCode:'100100',addressCountry:'UZ'},sameAs:['https://munamedia.uz','https://munaagency.com','https://munaagency.uz','https://munaads.uz','https://munadigital.uz','https://munaooh.uz','https://munaevent.uz','https://munavisibility.uz','https://t.me/munamedia','https://www.linkedin.com/company/munamedia','https://www.instagram.com/munamedia.me/']}},
   {'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:breadcrumbs.map((b,i)=>({'@type':'ListItem',position:i+1,...b}))}
  ];
  const button = (href,label,secondary=false) => `<a class="cs-button${secondary?' cs-secondary':''}" href="${href}">${esc(label)} <span aria-hidden="true">↗</span></a>`;
@@ -92,7 +93,7 @@ function renderPage({city, service, page, images, locale, assets, catalog}) {
  <section id="execution" class="cs-section cs-wrap"><div class="cs-editorial-pair cs-compact">${figure(images[3])}<div><p class="cs-eyebrow">03 / ${esc(t.plan)}</p><h2>${esc(t.execution)}</h2></div></div>${table(t.executionCaption,t.executionHeads,p.executionRows,['stage','deliverable','approval'])}</section>
  ${tools(service,city,p,locale)}
  <section class="cs-section cs-wrap cs-faq"><div><p class="cs-eyebrow">06 / FAQ</p><h2>${esc(t.faq)}</h2></div><div>${p.faq.map(f=>`<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</div></section>
- <section class="cs-section cs-wrap cs-related"><h2>${esc(t.related)}</h2><div>${catalog.services.filter(s=>s.id!==service.id).map(s=>button(route(city,s,locale),s.label[locale],true)).join('')}</div><details class="cs-source"><summary>${esc(t.source)}</summary><p>${esc(city.name[locale])} · ${esc(city.region[locale])}. ${esc(t.population)}: ${new Intl.NumberFormat(locale==='ru'?'ru-RU':'uz-UZ',{maximumFractionDigits:1}).format(city.populationThousands)} ${esc(t.thousand)}.</p><p>${esc(t.populationNote)}</p><a href="${esc(catalog.source.population_source)}" rel="noopener">stat.uz · 01.01.2026</a></details></section>
+ <section class="cs-section cs-wrap cs-related"><h2>${esc(t.related)}</h2><div>${catalog.services.filter(s=>s.id!==service.id).map(s=>button(route(city,s,locale),s.label[locale],true)).join('')}${button(prefix+service.parentPath,`${service.label[locale]} — ${t.parentService}`,false)}${cityGuideSlugs.has(city.id)?button(`${hub}/${city.id}`,`${t.cityGuide}: ${city.name[locale]}`,true):''}${button(hub,t.allCities,true)}</div><h3>${esc(t.peerCities)}</h3><div>${catalog.cities.filter(c=>c.id!==city.id).map(c=>button(route(c,service,locale),c.name[locale],true)).join('')}</div><details class="cs-source"><summary>${esc(t.source)}</summary><p>${esc(city.name[locale])} · ${esc(city.region[locale])}. ${esc(t.population)}: ${new Intl.NumberFormat(locale==='ru'?'ru-RU':'uz-UZ',{maximumFractionDigits:1}).format(city.populationThousands)} ${esc(t.thousand)}.</p><p>${esc(t.populationNote)}</p><a href="${esc(catalog.source.population_source)}" rel="noopener">stat.uz · 01.01.2026</a></details></section>
  <section class="cs-close"><div class="cs-wrap"><p class="cs-eyebrow">MUNA MEDIA / ${esc(city.name[locale])}</p><h2>${esc(t.closeTitle)}</h2><p>${esc(t.closeText)}</p>${button(cta,t.contact,true)}</div></section></main>
  </body></html>\n`,locale,url);
 }

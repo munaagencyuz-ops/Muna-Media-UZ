@@ -18,3 +18,11 @@ test('city prefill included once and all six exact fields passed to real backend
  let sent;const city='SOATO: 1726266',submit=helper(async(url,options)=>{sent=JSON.parse(options.body);return h.post(sent,options.headers['Idempotency-Key']);},city);
  await submit({...payload,task:city+'\nOriginal task'},'/');assert.equal(sent.task,city+'\nOriginal task');assert.deepEqual(Object.keys(sent),['name','company','phone','email','task','page']);
 }));
+test('optional focus chips fold cleanly into task with exact six fields and pass backend validation',()=>isolated(async h=>{
+ let sent;const submit=helper(async(url,options)=>{sent=JSON.parse(options.body);return h.post(sent,options.headers['Idempotency-Key']);});
+ const result=await submit({...payload,focus:['Aniq budjet','Loyihalar va kafolatlar']},'/');
+ assert.equal(result.ok,true);assert.equal(result.stored,true);
+ assert.deepEqual(Object.keys(sent),['name','company','phone','email','task','page']);
+ assert.ok(sent.task.includes('Ustuvor savol: Aniq budjet, Loyihalar va kafolatlar'));
+ assert.ok(sent.task.includes(payload.task));
+}));

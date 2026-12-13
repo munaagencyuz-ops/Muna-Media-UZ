@@ -66,13 +66,17 @@ function mountMunaTurnstileOnDemand() {
 const pendingLeadSubmissions = new Map();
 async function submitLeadForm(form, page) {
   const city = munaCityTask();
+  const focusRaw = Array.isArray(form.focus) ? form.focus.join(', ') : (typeof form.focus === 'string' ? form.focus : '');
+  const focus = focusRaw.trim();
+  const focusLine = focus ? `${munaText('Приоритет', 'Ustuvor savol')}: ${focus}` : '';
   const task = form.task || form.budget || '';
+  const combinedTask = [city && !task.startsWith(city) ? city : '', focusLine, task].filter(Boolean).join('\n');
   const payload = {
     name: form.name || '',
     company: form.company || '',
     phone: form.phone || '',
     email: form.email || '',
-    task: [city && !task.startsWith(city) ? city : '', task].filter(Boolean).join('\n'),
+    task: combinedTask.length > 4000 ? combinedTask.slice(0, 4000) : combinedTask,
     page: page || (typeof window !== 'undefined' ? window.location.pathname : ''),
   };
   const body = JSON.stringify(payload);

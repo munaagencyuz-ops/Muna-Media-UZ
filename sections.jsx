@@ -28,9 +28,14 @@ function Hero({ variant }) {
         </h1>
 
         <div className="hero-main-row" style={{display:'flex', alignItems:'flex-start', gap: 40, flexWrap:'wrap', marginBottom: 44}}>
-          <p style={{fontSize: 20, lineHeight: 1.5, maxWidth: 720, margin: 0, color:'var(--ink-soft)'}}>
-            Muna Media помогает брендам Узбекистана планировать и запускать рекламу: наружные размещения, digital, SMM, Telegram, инфлюенс-маркетинг и мероприятия.
-          </p>
+          <div style={{maxWidth: 720, display:'grid', gap: 12}}>
+            <p style={{fontSize: 20, lineHeight: 1.5, margin: 0, color:'var(--ink-soft)'}}>
+              Muna Media помогает брендам Узбекистана планировать и запускать рекламу: наружные размещения, digital, SMM, Telegram, инфлюенс-маркетинг и мероприятия.
+            </p>
+            <p style={{fontSize: 17, lineHeight: 1.5, margin: 0, color:'var(--ink-soft)', fontWeight: 500}}>
+              Агентская комиссия 15% Open-Book (ООО «MAERO», без НДС): OOH от 1 430 000 сум/мес, LED от 6 800 000 сум/мес, SMM от 33 587 000 сум/мес, контекст от $3 000/мес; расчёт сметы за 48 часов, запуск за 5–10 рабочих дней.
+            </p>
+          </div>
           <div className="hero-actions" style={{display:'flex', gap: 14, flexWrap:'wrap', marginTop: 6}}>
             <a href="#cases" className="btn ghost">
               Смотреть кейсы
@@ -722,6 +727,51 @@ function Services() {
             }
           ` }} />
         </div>
+
+        <div className="card" style={{marginTop: 28, padding: 'clamp(24px, 4vw, 34px)', background: 'var(--bg)'}}>
+          <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 16, flexWrap: 'wrap', marginBottom: 18}}>
+            <div>
+              <div className="mono" style={{color: 'var(--accent)', fontWeight: 700}}>
+                {munaText('География по Узбекистану', "O'zbekiston bo'yicha geografiya")}
+              </div>
+              <h3 className="display" style={{fontSize: 'clamp(24px, 3vw, 32px)', margin: '6px 0 0'}}>
+                {munaText('Планы запуска по 12 городам', "12 shahar bo'yicha ishga tushirish rejalari")}
+              </h3>
+            </div>
+            <a href="/shaharlar" className="btn ghost">
+              {munaText('Все города и 36 планов', 'Barcha shaharlar va 36 ta reja')}
+              <span className="arrow">→</span>
+            </a>
+          </div>
+          <div style={{display: 'flex', flexWrap: 'wrap', gap: 10}}>
+            {[
+              { href: '/shaharlar/toshkent-outdoor-advertising', ru: 'Ташкент: наружная реклама', uz: 'Toshkent: tashqi reklama' },
+              { href: '/shaharlar/toshkent-telegram-marketing', ru: 'Ташкент: Telegram', uz: 'Toshkent: Telegram' },
+              { href: '/shaharlar/toshkent-influencer-marketing', ru: 'Ташкент: инфлюенс', uz: 'Toshkent: influencer' },
+              { href: '/shaharlar/samarqand-outdoor-advertising', ru: 'Самарканд: наружная', uz: 'Samarqand: tashqi reklama' },
+              { href: '/shaharlar/namangan-telegram-marketing', ru: 'Наманган: Telegram', uz: 'Namangan: Telegram' },
+              { href: '/shaharlar/andijon-influencer-marketing', ru: 'Андижан: инфлюенс', uz: 'Andijon: influencer' },
+              { href: '/shaharlar/buxoro-outdoor-advertising', ru: 'Бухара: наружная', uz: 'Buxoro: tashqi reklama' },
+              { href: '/shaharlar/fargona-telegram-marketing', ru: 'Фергана: Telegram', uz: "Farg'ona: Telegram" },
+              { href: '/shaharlar/nukus-outdoor-advertising', ru: 'Нукус: наружная', uz: 'Nukus: tashqi reklama' },
+              { href: '/shaharlar/qarshi-telegram-marketing', ru: 'Карши: Telegram', uz: 'Qarshi: Telegram' },
+              { href: '/shaharlar/qoqon-outdoor-advertising', ru: 'Коканд: наружная', uz: "Qo'qon: tashqi reklama" },
+              { href: '/shaharlar/margilon-influencer-marketing', ru: 'Маргилан: инфлюенс', uz: "Marg'ilon: influencer" },
+              { href: '/shaharlar/termiz-telegram-marketing', ru: 'Термез: Telegram', uz: 'Termiz: Telegram' },
+              { href: '/shaharlar/jizzax-outdoor-advertising', ru: 'Джизак: наружная', uz: 'Jizzax: tashqi reklama' },
+            ].map((item) => (
+              <a
+                key={item.href}
+                href={item.href}
+                className="btn ghost"
+                style={{padding: '10px 16px', fontSize: 14}}
+              >
+                {munaText(item.ru, item.uz)}
+                <span className="arrow">→</span>
+              </a>
+            ))}
+          </div>
+        </div>
       </div>
     </section>
   );
@@ -879,6 +929,117 @@ function FAQ() {
 }
 
 // ─────────────────────────────────────────────────────────────
+// CONFIDENCE PACK
+// ─────────────────────────────────────────────────────────────
+function ConfidencePack() {
+  const [copied, setCopied] = useState(false);
+
+  const summaryText = [
+    'Muna Media (ООО «MAERO», ИНН 310905670) — сводка для согласования',
+    '• Формат работы: 15% Open-Book от бюджета без скрытых наценок (прямые счета площадок, кабинеты у клиента, Без НДС)',
+    '• Договор и ЭДО: официальный договор с ООО «MAERO», закрывающие документы через Didox / ЭДО',
+    '• Ориентиры бюджетов: OOH от 1 430 000 сум/мес, LED от 6 800 000 сум/мес, SMM 33,6–87,5 млн сум/мес, контекст от $3 000/мес, SEO/AEO/GEO 60 млн сум/мес, ивенты от $4 000',
+    '• Сроки: предварительная смета и медиаплан за 24–48 часов, запуск кампании за 5–10 рабочих дней',
+    '• Контакты: info@munamedia.me · +998 90 138 13 13 · https://t.me/munamedia',
+  ].join('\n');
+
+  function handleCopySummary() {
+    const markCopied = () => {
+      setCopied(true);
+      window.setTimeout(() => setCopied(false), 2500);
+    };
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+      navigator.clipboard.writeText(summaryText).then(markCopied).catch(() => {
+        try {
+          const el = document.createElement('textarea');
+          el.value = summaryText;
+          el.setAttribute('readonly', '');
+          el.style.position = 'fixed';
+          el.style.opacity = '0';
+          document.body.appendChild(el);
+          el.select();
+          document.execCommand('copy');
+          document.body.removeChild(el);
+          markCopied();
+        } catch {}
+      });
+    } else {
+      try {
+        const el = document.createElement('textarea');
+        el.value = summaryText;
+        el.setAttribute('readonly', '');
+        el.style.position = 'fixed';
+        el.style.opacity = '0';
+        document.body.appendChild(el);
+        el.select();
+        document.execCommand('copy');
+        document.body.removeChild(el);
+        markCopied();
+      } catch {}
+    }
+  }
+
+  return (
+    <section id="confidence" style={{paddingBottom: 36}}>
+      <div className="container">
+        <div className="sec-head" style={{marginBottom: 32}}>
+          <div>
+            <div className="sec-eyebrow">
+              <span className="pill"><span className="dot" /> Перед заявкой</span>
+            </div>
+            <h2 className="display sec-title" style={{margin: 0, maxWidth: 920}}>
+              Условия работы без скрытых рисков
+            </h2>
+          </div>
+          <p style={{maxWidth: 380, color: 'var(--ink-soft)', fontSize: 16, margin: 0}}>
+            Три опоры, чтобы решение было удобно защитить перед командой, юристами и финансами.
+          </p>
+        </div>
+
+        <div className="grid-3" style={{gap: 24}}>
+          <article className="card" style={{padding: 28, border: '1.5px solid var(--ink)', borderRadius: 24, display: 'flex', flexDirection: 'column', gap: 14, background: 'var(--cream-card)'}}>
+            <span className="mono" style={{color: 'var(--accent)', fontWeight: 700}}>01 / Защита плана</span>
+            <h3 className="display" style={{fontSize: 24, margin: 0, lineHeight: 1.15}}>Что если пойдёт не по плану</h3>
+            <ul style={{margin: 0, padding: 0, listStyle: 'none', display: 'flex', flexDirection: 'column', gap: 10, color: 'var(--ink-soft)', fontSize: 15, lineHeight: 1.5}}>
+              <li>• Официальный договор с ООО «MAERO» и документооборот через Didox / ЭДО.</li>
+              <li>• До старта фиксируем адресную программу, KPI и права на UGC-материалы.</li>
+              <li>• Фото- и видеоотчёты по размещениям, резервная замена слота или блогера при срыве сроков.</li>
+            </ul>
+          </article>
+
+          <article className="card" style={{padding: 28, border: '1.5px solid var(--ink)', borderRadius: 24, display: 'flex', flexDirection: 'column', gap: 14, background: 'var(--cream-card)'}}>
+            <span className="mono" style={{color: 'var(--accent)', fontWeight: 700}}>02 / Прозрачность</span>
+            <h3 className="display" style={{fontSize: 24, margin: 0, lineHeight: 1.15}}>15% Open-Book без скрытых наценок</h3>
+            <ul style={{margin: 0, padding: 0, listStyle: 'none', display: 'flex', flexDirection: 'column', gap: 10, color: 'var(--ink-soft)', fontSize: 15, lineHeight: 1.5}}>
+              <li>• Клиент видит реальные входящие счета площадок, OOH-операторов и блогеров отдельно от комиссии.</li>
+              <li>• Фиксированная комиссия 15% (Без НДС), рекламные кабинеты и доступы всегда у клиента.</li>
+              <li>• При $3 000/мес комиссия $450/мес, при $5 000/мес — $750/мес, при $10 000/мес — $1 500/мес.</li>
+            </ul>
+          </article>
+
+          <article className="card" style={{padding: 28, border: '1.5px solid var(--ink)', borderRadius: 24, display: 'flex', flexDirection: 'column', gap: 14, background: 'var(--cream-card)'}}>
+            <span className="mono" style={{color: 'var(--accent)', fontWeight: 700}}>03 / Для руководства</span>
+            <h3 className="display" style={{fontSize: 24, margin: 0, lineHeight: 1.15}}>Сводка для согласования с руководством</h3>
+            <ul style={{margin: 0, padding: 0, listStyle: 'none', display: 'flex', flexDirection: 'column', gap: 10, color: 'var(--ink-soft)', fontSize: 15, lineHeight: 1.5}}>
+              <li>• Готовая выжимка для CEO и финансового директора: диапазоны бюджетов, расчёт за 24–48 часов и реквизиты.</li>
+              <li>• Юрлицо: ООО «MAERO», ИНН 310905670, ЭДО Didox, без НДС.</li>
+            </ul>
+            <button
+              type="button"
+              onClick={handleCopySummary}
+              className="btn lime"
+              style={{marginTop: 'auto', justifyContent: 'center', padding: '14px 18px', fontSize: 14}}
+            >
+              {copied ? 'Сводка скопирована ✓' : 'Скопировать сводку для CEO/финдира'}
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+// ─────────────────────────────────────────────────────────────
 // FINAL CTA
 // ─────────────────────────────────────────────────────────────
 function FinalCTA() {
@@ -886,6 +1047,22 @@ function FinalCTA() {
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState('');
   const [form, setForm] = useState({ name: '', company: '', phone: '', email: '', task: munaCityTask() });
+  const clarifyOptions = [
+    'Точный бюджет',
+    'Сроки запуска',
+    'Кейсы и гарантии',
+    'Согласование с руководством / тендером',
+  ];
+  const selectedFocus = Array.isArray(form.focus) ? form.focus : [];
+  const toggleFocus = (option) => {
+    setForm((prev) => {
+      const current = Array.isArray(prev.focus) ? prev.focus : [];
+      const next = current.includes(option)
+        ? current.filter((item) => item !== option)
+        : [...current, option];
+      return { ...prev, focus: next };
+    });
+  };
 
   async function handleSubmit(e) {
     e.preventDefault();
@@ -905,6 +1082,8 @@ function FinalCTA() {
   }
 
   return (
+    <>
+    <ConfidencePack />
     <section id="contact" style={{paddingBottom: 60}}>
       <div className="container">
         <div className="card final-cta-card" style={{
@@ -1039,6 +1218,39 @@ function FinalCTA() {
                       required
                     />
                   </div>
+                  <div>
+                    <div className="mono" style={{color:'var(--muted)', display:'block', marginBottom: 8}}>
+                      Что сейчас важнее всего прояснить?
+                    </div>
+                    <div style={{display:'flex', gap: 8, flexWrap:'wrap'}}>
+                      {clarifyOptions.map((option) => {
+                        const active = selectedFocus.includes(option);
+                        return (
+                          <button
+                            key={option}
+                            type="button"
+                            onClick={() => toggleFocus(option)}
+                            aria-pressed={active}
+                            style={{
+                              padding: '8px 13px',
+                              borderRadius: 999,
+                              border: '1.5px solid var(--ink)',
+                              background: active ? 'var(--accent)' : 'var(--bg)',
+                              color: active ? 'var(--bg)' : 'var(--ink)',
+                              fontSize: 13,
+                              fontWeight: 600,
+                              cursor: 'pointer',
+                              boxShadow: active ? '2px 2px 0 0 var(--ink)' : 'none',
+                              transition: 'transform .15s ease, box-shadow .15s ease, background .15s ease',
+                              textAlign: 'left',
+                            }}
+                          >
+                            {option}
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </div>
                   <button type="submit" className="btn" style={{justifyContent:'center', marginTop: 4}} disabled={submitting}>
                     {submitting ? 'Отправляем...' : 'Получить расчет'}
                     <span className="arrow">→</span>
@@ -1053,14 +1265,40 @@ function FinalCTA() {
                   </div>
                 </form>
               ) : (
-                <div style={{display:'flex', flexDirection:'column', gap: 16, alignItems:'center', textAlign:'center', padding: '20px 0'}}>
+                <div style={{display:'flex', flexDirection:'column', gap: 16, alignItems:'center', textAlign:'center', padding: '12px 0'}}>
                   <div style={{
-                    width: 72, height: 72, borderRadius: 999,
+                    width: 68, height: 68, borderRadius: 999,
                     background:'var(--accent)', border:'1.5px solid var(--ink)',
-                    display:'grid', placeItems:'center', fontSize: 32
+                    display:'grid', placeItems:'center', fontSize: 30, color:'var(--bg)'
                   }}>✓</div>
-                  <h3 className="display" style={{fontSize: 32, margin: 0}}>Свяжемся с вами!</h3>
-                  <p style={{margin: 0, color:'var(--ink-soft)'}}>Бриф принят. Аналитики подготовят предварительные расчеты для вашей ниши в течение 48 часов.</p>
+                  <h3 className="display" style={{fontSize: 30, margin: 0}}>Свяжемся с вами!</h3>
+                  <p style={{margin: 0, color:'var(--ink-soft)', fontSize: 15, lineHeight: 1.5}}>
+                    Отвечаем в течение 15 минут в рабочее время, а предварительный медиаплан и смету 15% Open-Book готовим за 24–48 часов.
+                  </p>
+                  <div style={{
+                    width: '100%',
+                    textAlign: 'left',
+                    border: '1.5px solid var(--ink)',
+                    borderRadius: 18,
+                    padding: 18,
+                    background: 'var(--bg-2)',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: 8,
+                  }}>
+                    <div className="mono" style={{color:'var(--accent)', fontWeight: 700, fontSize: 11}}>
+                      Первый созвон · 15–20 мин без давления
+                    </div>
+                    <div style={{fontSize: 14, color:'var(--ink-soft)', lineHeight: 1.45}}>
+                      1. Разбираем задачу, каналы и ограничения по срокам без навязчивых продаж.
+                    </div>
+                    <div style={{fontSize: 14, color:'var(--ink-soft)', lineHeight: 1.45}}>
+                      2. Показываем вилку бюджета, модель 15% Open-Book и релевантные кейсы.
+                    </div>
+                    <div style={{fontSize: 14, color:'var(--ink-soft)', lineHeight: 1.45}}>
+                      3. Фиксируем формат договора с ООО «MAERO» (ИНН 310905670, ЭДО Didox).
+                    </div>
+                  </div>
                 </div>
               )}
             </div>
@@ -1068,6 +1306,7 @@ function FinalCTA() {
         </div>
       </div>
     </section>
+    </>
   );
 }
 
@@ -1078,4 +1317,4 @@ function Footer() {
   return <MunaFooter />;
 }
 
-Object.assign(window, { Hero, TopCases, Partners, WhyMuna, Services, Testimonials, FAQ, FinalCTA, Footer });
+Object.assign(window, { Hero, TopCases, Partners, WhyMuna, Services, Testimonials, FAQ, ConfidencePack, FinalCTA, Footer });

@@ -72,11 +72,34 @@ function buildJsonLd(path, canonicalUrl) {
     '@type': 'AdvertisingAgency',
     '@id': `${base}/#organization`,
     name: 'Muna Media',
+    legalName: 'MAERO LLC',
+    taxID: '310905670',
     url: base + '/',
     logo: `${base}/assets/logo/muna-media-navbar-logo.png`,
+    telephone: '+998 90 138 13 13',
+    email: 'info@munamedia.me',
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: '70 Kichik Beshagach St',
+      addressLocality: 'Tashkent',
+      postalCode: '100100',
+      addressCountry: 'UZ'
+    },
     areaServed: [{ '@type': 'Country', name: 'Uzbekistan' }, { '@type': 'City', name: 'Tashkent' }],
-    contactPoint: [{ '@type': 'ContactPoint', telephone: '+998331301313', contactType: 'sales', availableLanguage: ['ru', 'uz', 'en'] }],
-    sameAs: ['https://t.me/munamedia']
+    contactPoint: [{ '@type': 'ContactPoint', telephone: '+998 90 138 13 13', email: 'info@munamedia.me', contactType: 'sales', availableLanguage: ['ru', 'uz', 'en'] }],
+    sameAs: [
+      'https://munamedia.uz',
+      'https://munaagency.com',
+      'https://munaagency.uz',
+      'https://munaads.uz',
+      'https://munadigital.uz',
+      'https://munaooh.uz',
+      'https://munaevent.uz',
+      'https://munavisibility.uz',
+      'https://t.me/munamedia',
+      'https://www.linkedin.com/company/munamedia',
+      'https://www.instagram.com/munamedia.me/'
+    ]
   }
   const website = {
     '@context': 'https://schema.org',
