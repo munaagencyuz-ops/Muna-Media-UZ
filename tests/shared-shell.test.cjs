@@ -3,8 +3,8 @@ const fs=require('node:fs'),path=require('node:path'),{createHash}=require('node
 const root=path.resolve(__dirname,'..'),dist=path.join(root,'dist'),shell=require('../scripts/site-shell/build.cjs');
 const hash=b=>createHash('sha256').update(b).digest('hex');
 const routes=JSON.parse(fs.readFileSync(path.join(root,'.build/route-manifest.json'))).routes;
-test('all 146 locale routes contain the exact canonical Nav and MunaFooter renderings once',()=>{
- assert.equal(routes.length,146);assert.equal(new Set(routes).size,146);
+test('all 156 locale routes contain the exact canonical Nav and MunaFooter renderings once',()=>{
+ assert.equal(routes.length,156);assert.equal(new Set(routes).size,156);
  for(const p of routes){const f=p==='/'?'index.html':p==='/ru/'?'ru/index.html':p.slice(1)+'.html';assert.ok(require('./shared-shell-preservation.cjs').verifyAuthorizedShell(f,fs.readFileSync(path.join(dist,f),'utf8')));}
 });
 test('published legacy bundle URLs retain their original bytes; all eight current consumers use content hashes',()=>{

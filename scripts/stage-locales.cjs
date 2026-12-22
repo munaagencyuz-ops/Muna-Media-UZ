@@ -32,8 +32,9 @@ const OOH_KEYS=new Set(['led-screens','gas-station-ads','mall-ads','bus-ads','bu
 function uzRegionalFallback(file){
  const key=file.replace('.html','');
  const cs=OOH_KEYS.has(key)?'outdoor-advertising':key==='telegram-marketing'?'telegram-marketing':(key==='influence'||key==='influencer-marketing')?'influencer-marketing':null;
- if(cs)return '<nav aria-label="Shaharlar rejasi">'+REGIONAL_CITIES.map(([id,uz])=>`<a href="/shaharlar/${id}-${cs}">${esc(uz)}</a>`).join(' ')+'</nav>';
- if(key==='index'||key==='services-uzbekistan')return '<nav aria-label="Shaharlar rejasi">'+[['toshkent-outdoor-advertising','Toshkent: tashqi reklama'],['toshkent-telegram-marketing','Toshkent: Telegram'],['toshkent-influencer-marketing','Toshkent: blogerlar'],['samarqand-outdoor-advertising','Samarqand'],['namangan-telegram-marketing','Namangan'],['andijon-influencer-marketing','Andijon'],['buxoro-outdoor-advertising','Buxoro'],['fargona-telegram-marketing',"Farg'ona"]].map(([slug,label])=>`<a href="/shaharlar/${slug}">${esc(label)}</a>`).join(' ')+'</nav>';
+ const pricingLink=(key==='metro-ads'||key==='bus-ads'||key==='bus-stop-ads')?'<a href="/pricing/toshkent-tashqi-reklama-narxlari">Toshkent tashqi reklama narxlari</a> <a href="/pricing/metro-avtobus-reklama-narxi">Metro va avtobus narxlari</a>':key==='mall-ads'?'<a href="/pricing/toshkent-tashqi-reklama-narxlari">Toshkent tashqi reklama narxlari</a> <a href="/pricing/trc-ichki-reklama-narxlari">TRC ichki reklama narxlari</a>':OOH_KEYS.has(key)?'<a href="/pricing/toshkent-tashqi-reklama-narxlari">Toshkent tashqi reklama narxlari</a> <a href="/pricing/viloyatlarda-reklama-narxi">Viloyatlarda reklama narxi</a>':key==='telegram-marketing'?'<a href="/pricing/telegram-reklama-narxlari">Telegram reklama narxlari</a> <a href="/pricing/viloyatlarda-reklama-narxi">Viloyatlarda reklama narxi</a>':(key==='index'||key==='services-uzbekistan')?'<a href="/pricing/toshkent-tashqi-reklama-narxlari">Tashqi reklama narxlari</a> <a href="/pricing/metro-avtobus-reklama-narxi">Metro va avtobus narxlari</a> <a href="/pricing/trc-ichki-reklama-narxlari">TRC reklama narxlari</a> <a href="/pricing/viloyatlarda-reklama-narxi">Viloyatlarda reklama narxi</a> <a href="/pricing/telegram-reklama-narxlari">Telegram reklama narxlari</a>':'';
+ if(cs)return '<nav aria-label="Shaharlar rejasi">'+REGIONAL_CITIES.map(([id,uz])=>`<a href="/shaharlar/${id}-${cs}">${esc(uz)}</a>`).join(' ')+(pricingLink?' '+pricingLink:'')+'</nav>';
+ if(key==='index'||key==='services-uzbekistan')return '<nav aria-label="Shaharlar rejasi">'+[['toshkent-outdoor-advertising','Toshkent: tashqi reklama'],['toshkent-telegram-marketing','Toshkent: Telegram'],['toshkent-influencer-marketing','Toshkent: blogerlar'],['samarqand-outdoor-advertising','Samarqand'],['namangan-telegram-marketing','Namangan'],['andijon-influencer-marketing','Andijon'],['buxoro-outdoor-advertising','Buxoro'],['fargona-telegram-marketing',"Farg'ona"]].map(([slug,label])=>`<a href="/shaharlar/${slug}">${esc(label)}</a>`).join(' ')+' '+pricingLink+'</nav>';
  return '';
 }
 function metadata(file,html){
@@ -80,6 +81,8 @@ module.exports=function generate(root,dist,files){
  }
  const expansion=require('./city-services/render.cjs').generate(root,dist,write);
  routes.push(...expansion.routes);
+ const pricing=require('./pricing-bofu/render.cjs').generate(root,dist,write);
+ routes.push(...pricing.routes);
  const template=fs.readFileSync(path.join(dist,'index.html'),'utf8');
  function cityPage(p,uz,title,desc,body){
   let html=seo(template.replace(/<link rel="alternate"[^>]*>/g,''),p,uz,title,desc);

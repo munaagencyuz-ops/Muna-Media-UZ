@@ -49,7 +49,7 @@ def main():
     out=Path(args.out).resolve();out.mkdir(parents=True,exist_ok=True)
     if (out/'routes.jsonl').exists():raise FileExistsError('Use a new evidence directory to preserve prior runs')
     manifest=json.loads((ROOT/'.build/route-manifest.json').read_text());routes=sorted(set(manifest['routes']))
-    assert len(routes)==146 and len([r for r in routes if r.startswith('/ru/')])==73
+    assert len(routes)==156 and len([r for r in routes if r.startswith('/ru/')])==78
     source=Path(args.root).resolve()
     def inventory(base):
         return {str(p.relative_to(base)):hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(base.rglob('*')) if p.is_file()}
@@ -151,7 +151,7 @@ def main():
     rows=json.loads((out/'routes.json').read_text());counts={l:len([r for r in rows if r['locale']==l]) for l in ['uz','ru']}
     summary={'routes':len(rows),'locales':counts,'passed':sum(not r['problems'] for r in rows),'failed':[{'path':r['path'],'problems':r['problems']} for r in rows if r['problems']],'browser':'Google Chrome / Chromium via Playwright','external_requests_blocked':len(blocked),'non_GET_requests_blocked':sum(x['method'] not in {'GET','HEAD'} for x in blocked),'live_posts':0,'scope':'loopback staged dist; no production request; API unavailable fixture; not routing/lead integration proof'}
     summary.update({'staged_inputs_changed_during_run':inventory(source)!=frozen,'mocked_form_posts':sum(r.get('form_error_fixture',{}).get('intercepted_posts',0) for r in rows),'input_files_hashed':len(frozen)})
-    assert len(rows)==146 and len({r['path'] for r in rows})==146 and counts=={'uz':73,'ru':73}
+    assert len(rows)==156 and len({r['path'] for r in rows})==156 and counts=={'uz':78,'ru':78}
     (out/'summary.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2)+'\n');(out/'blocked.json').write_text(json.dumps(blocked,ensure_ascii=False,indent=2)+'\n');print(json.dumps(summary,ensure_ascii=False,indent=2))
     raise SystemExit(1 if summary['failed'] else 0)
 if __name__=='__main__':main()

@@ -58,8 +58,8 @@ test('synthetic-only contract fixture exercises complete generator and fails clo
 });
 test('real build: complete editorial/image contract, 72 new pages, sitemap and discovery, exact immutable assets',()=>{
  const data=validateInputs(root),dist=path.join(root,'dist'),routes=JSON.parse(fs.readFileSync(path.join(root,'.build/route-manifest.json'))).routes;
- assert.equal(routes.length,146);assert.equal(new Set(routes).size,146);
- const sitemap=fs.readFileSync(path.join(dist,'sitemap.xml'),'utf8');assert.equal((sitemap.match(/<loc>/g)||[]).length,146);
+ assert.equal(routes.length,156);assert.equal(new Set(routes).size,156);
+ const sitemap=fs.readFileSync(path.join(dist,'sitemap.xml'),'utf8');assert.equal((sitemap.match(/<loc>/g)||[]).length,156);
  for(const c of catalog.cities)for(const s of catalog.services)for(const l of ['uz','ru']) {
   const url=(l==='ru'?'/ru':'')+'/shaharlar/'+c.id+'-'+s.id,html=fs.readFileSync(path.join(dist,url.slice(1)+'.html'),'utf8');
   assertPage(html,c,s,l);assert.ok(routes.includes(url));assert.ok(sitemap.includes('https://munamedia.uz'+url+'</loc>'));

@@ -1,0 +1,2757 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "id": "toshkent-tashqi-reklama-narxlari",
+      "slug": "/pricing/toshkent-tashqi-reklama-narxlari",
+      "estimatorMode": "ooh",
+      "image": {
+        "src": "/assets/pricing/toshkent-tashqi-reklama-narxlari.4351dee73a7a.webp",
+        "width": 1200,
+        "height": 675,
+        "alt": {
+          "uz": "Toshkent ko'chasida statik bilbord va bino fasadidagi raqamli LED ekran, pastda avtomobillar harakati va ko'rish yo'nalishi chiziqlari.",
+          "ru": "Городской проспект Ташкента со статичным билбордом и цифровым LED-экраном на фасаде здания, показаны потоки движения и линии видимости."
+        },
+        "caption": {
+          "uz": "Toshkentda tashqi reklama tanlashda bilbord, LED ekran va transport yo'li bir xil mezonlarda solishtiriladi.",
+          "ru": "При планировании наружной рекламы в Ташкенте билборды, LED-экраны и транспортные потоки сравниваются по единой сетке."
+        }
+      },
+      "locales": {
+        "uz": {
+          "title": "Toshkentda tashqi reklama (bilbord, LED) narxlari – 2026 prais | Muna Media",
+          "description": "Toshkentda tashqi reklama (bilbord, LED) narxlari: ko'cha LED ekranlari oyiga 6 800 000 so'mdan, mediafasadlar 10 700 000 so'mdan. 48 soatda smeta va 15% Open-Book sharti.",
+          "h1": "Toshkentda tashqi reklama (bilbord, LED) narxlari",
+          "eyebrow": "MUNA MEDIA / TOSHKENT PRAIS-LISTI",
+          "intro": "Toshkentda tashqi reklama (bilbord, LED) narxlari format va joylashuvga qarab belgilanadi: ko'cha LED ekranlari oyiga 6 800 000 so'mdan, mediafasadlar 10 700 000 so'mdan, bekatlar esa 3 700 000 so'mdan boshlanadi.",
+          "verdictTitle": "Qisqa javob: byudjet va shartlar",
+          "verdictBody": "Muna Media («MAERO» MChJ, STIR 310905670, QQSsiz) 15% Open-Book komissiya modeli bilan ishlaydi: konstruksiya egalarining haqiqiy hisobi ochiq ko'rsatiladi. Aniq manzilli smeta 48 soatda tayyorlanadi. Chop etish va montajsiz LED reklamani 1–3 kunda, standart tashqi kampaniyani esa 5–10 ish kunida ishga tushiramiz.",
+          "primaryCta": "Narxlar ro'yxatini olish",
+          "secondaryCta": "Byudjetni hisoblash",
+          "metaLine": "Yangilangan: 2026-12-14 · Toshkent · «MAERO» MChJ (QQSsiz) · Javob vaqti: 15 daqiqa",
+          "tocTitle": "Sahifa bo'limlari",
+          "toc": [
+            [
+              "#format-rates",
+              "1. Formatlar bo'yicha narxlar jadvali"
+            ],
+            [
+              "#cost-drivers",
+              "2. Narxga ta'sir qiluvchi 5 omil"
+            ],
+            [
+              "#scope-split",
+              "3. 15% Open-Book tarkibi va alohida xarajatlar"
+            ],
+            [
+              "#worked-example",
+              "4. Shartli smeta misoli va kalkulyator"
+            ],
+            [
+              "#confidence",
+              "5. Kafolatlar, cheklovlar va rahbariyat xulosasi"
+            ],
+            [
+              "#faq",
+              "6. Ko'p beriladigan savollar"
+            ]
+          ],
+          "tableSectionTitle": "Toshkentda tashqi reklama formatlari va boshlang'ich stavkalar",
+          "tableSectionIntro": "Quyidagi jadvalda Muna Media orqali Toshkent shahrida rejalashtiriladigan asosiy tashqi va transport formatlarining tasdiqlangan boshlang'ich ijara mo'ljallari keltirilgan. Yakuniy summa aniq manzil, tomon va bandlik tasdig'idan keyin belgilanadi.",
+          "tableCaption": "Toshkent tashqi reklama narxlari (ijara mo'ljali, QQSsiz)",
+          "tableHeads": [
+            "Format",
+            "Boshlang'ich ijara",
+            "Tayyorlash va muddat",
+            "Chop etish va montaj",
+            "Qaysi vazifaga mos"
+          ],
+          "tableRows": [
+            [
+              "Ko'cha LED ekranlari",
+              "6 800 000 so'mdan / oy",
+              "Rolik moslash 5 ish kunigacha; chiqish 1–3 kunda",
+              "Kerak emas (raqamli fayl)",
+              "Tez ishga tushirish, aksiyalar, dinamik vizual"
+            ],
+            [
+              "Katta formatli mediafasadlar",
+              "10 700 000 so'mdan / oy",
+              "Kontent tayyorlash 5 ish kunigacha; 1–3 kun",
+              "Kerak emas (raqamli fayl)",
+              "Markaziy ko'chalarda keng ko'lamli brend qamrovi"
+            ],
+            [
+              "Statik bilbordlar (3x6 m, supersaytlar)",
+              "Manzilli dastur bo'yicha (tuman va kesishmaga ko'ra)",
+              "Manzil va bandlik tekshiruvi 48 soatda; 5–10 ish kuni",
+              "Alohida qatorda hisoblanadi",
+              "Asosiy shohko'chalarda 24/7 doimiy ko'rinish"
+            ],
+            [
+              "Bekatlar va siti-formatlar",
+              "3 700 000 so'mdan / oy",
+              "Tayyorlash 5 ish kunigacha",
+              "Alohida qatorda hisoblanadi",
+              "Piyodalar oqimi, do'kon va dorixonalar yaqini"
+            ],
+            [
+              "Shahar avtobuslari (bort)",
+              "1 430 000 so'mdan / bort (oyiga, 3 oydan)",
+              "Tayyorlash va o'rnatish 7 kungacha",
+              "Alohida qatorda hisoblanadi",
+              "Bir necha tuman bo'ylab kundalik harakatli qamrov"
+            ],
+            [
+              "Savdo markazlari va indoor ekranlar",
+              "12 000 000 so'mdan / oy",
+              "Tayyorlash 5 ish kunigacha; 5–10 ish kuni",
+              "Formatga qarab alohida",
+              "Xarid qarori qabul qilinadigan nuqtaga yaqin aloqa"
+            ],
+            [
+              "Toshkent metrosi va Aeroport",
+              "Metro 15 000 000 so'mdan; Aeroport 22 000 000 so'mdan / oy",
+              "Tayyorlash va ruxsat 7 kungacha",
+              "Alohida qatorda hisoblanadi",
+              "Yuqori kunlik yo'lovchi oqimi va B2B/premium auditoriya"
+            ]
+          ],
+          "driversTitle": "Toshkentda tashqi reklama narxini nima o'zgartiradi?",
+          "driversIntro": "Bir xil 3x6 metr bilbord yoki LED ekran ikki xil ko'chada turlicha baholanadi. Smetani taqqoslashda quyidagi besh mezonni tekshiring:",
+          "drivers": [
+            [
+              "Tuman va magistral oqimi",
+              "Amir Temur, Bunyodkor, Shota Rustaveli yoki markaziy chorrahalar turar-joy massivlaridan yuqoriroq turadi. Biz har bir nuqtani xaritada va savdo nuqtangizga yaqinligiga qarab ajratamiz."
+            ],
+            [
+              "Format va ko'rish tomoni",
+              "Statik bilbordda A tomon (harakatga qaragan asosiy taraf) B tomondan qimmatroq. LED ekranda esa narx blok davomiyligi, rolik uzunligi (masalan, 5–15 soniya) va sutkadagi chiqish soniga bog'liq."
+            ],
+            [
+              "Davr va band qilish muddati",
+              "Bir oylik qisqa aksiya bilan 3–12 oylik shartnoma stavkalari farq qiladi. Avtobus bortlarida minimal davr 3 oydan boshlanadi."
+            ],
+            [
+              "Bosma, montaj va yoritish",
+              "Banner matosi sifati (vinil/mesh), balandlikda o'rnatish va demontaj ishlari ijaradan alohida qatorda qo'yiladi. LED ekranlarda bosma xarajat bo'lmaydi."
+            ],
+            [
+              "Video rolikni texnik moslash",
+              "Har bir LED ekranning piksel o'lchami va kadr nisbati turlicha. Mavjud videoni texnik talablarga moslash 5 ish kunigacha vaqt oladi."
+            ]
+          ],
+          "scopeTitle": "15% Open-Book modeliga nima kiradi va nimalar alohida to'lanadi?",
+          "includedTitle": "Muna Media xizmatiga kiradi (15% Open-Book)",
+          "includedItems": [
+            "Tumanlar va auditoriya yo'li bo'yicha manzilli dastur tuzish",
+            "Konstruksiya egalaridan mavjud sanalar, aniq tomon va yangi suratlarni tekshirish",
+            "Yashirin ustamalarsiz ochiq smeta (ijara + tayyorlash + 15% komissiya alohida)",
+            "Bosma va LED roliklar uchun texnik fayl talablarini tekshirish",
+            "O'rnatish va chiqishlarni foto hamda video hisobot bilan tasdiqlash",
+            "«MAERO» MChJ (STIR 310905670, QQSsiz) orqali rasmiy shartnoma va Didox EHF hujjatlari"
+          ],
+          "excludedTitle": "Alohida qatorda hisoblanadi (ijrochi/operator hisobi bo'yicha)",
+          "excludedItems": [
+            "Konstruksiya egalari va operatorlarga to'lanadigan bevosita ijara haqi",
+            "Banner bosish, material, karkasga tortish, montaj va demontaj ishlari",
+            "Noldan kreativ dizayn, 3D-rolik yoki video suratga olish ishlari",
+            "Savdo markazi yoki metroda qo'shimcha promo-stend qurish va promouterlar ishi",
+            "Qonunchilik va mahalliy ruxsatnomalar bo'yicha maxsus nostandart konstruksiya xarajatlari"
+          ],
+          "exampleTitle": "Shartli smeta misoli: Toshkentda aralash OOH kampaniyasi (o'quv hisobi)",
+          "exampleNote": "Bu real mijoz keysi emas, balki byudjet tuzilishini tushunish uchun tasdiqlangan boshlang'ich stavkalar asosidagi shartli hisobdir.",
+          "exampleRows": [
+            [
+              "4 ta ko'cha LED ekrani (1 oy × 6 800 000 so'mdan)",
+              "27 200 000 so'm",
+              false
+            ],
+            [
+              "2 ta bekat / siti-format (1 oy × 3 700 000 so'mdan)",
+              "7 400 000 so'm",
+              false
+            ],
+            [
+              "Jami media ijara bazasi (6 ta nuqta)",
+              "34 600 000 so'm",
+              false
+            ],
+            [
+              "Agentlik komissiyasi (15% Open-Book, «MAERO» MChJ)",
+              "5 190 000 so'm",
+              false
+            ],
+            [
+              "Bosma, montaj va video moslash",
+              "Pudratchi smetasiga ko'ra alohida qatorda",
+              false
+            ],
+            [
+              "Jami media + agentlik komissiyasi (QQSsiz)",
+              "39 790 000 so'm",
+              true
+            ]
+          ],
+          "estTitle": "Tashqi reklama byudjeti kalkulyatori",
+          "estIntro": "Rejalashtirilayotgan joylar soni, muddat va stavkani kiriting. Kalkulyator media baza va 15% Open-Book komissiyasini darhol hisoblaydi.",
+          "estFields": [
+            [
+              "units",
+              "Reklama joylari soni (dona)",
+              "4"
+            ],
+            [
+              "months",
+              "Muddat (oy)",
+              "1"
+            ],
+            [
+              "rate",
+              "1 ta joyning oylik narxi (so'm)",
+              "6800000"
+            ],
+            [
+              "prod",
+              "Bosma va montaj xarajati (so'm, ixtiyoriy)",
+              "0"
+            ]
+          ],
+          "estBtn": "Smetani hisoblash",
+          "estInitial": "Qiymatlarni kiritib «Smetani hisoblash» tugmasini bosing.",
+          "confidenceTitle": "Ishonch qoidalari va kimga mos kelmasligi",
+          "guardrailsTitle": "Buyurtmadan oldingi kafolatlar",
+          "guardrails": [
+            "Ochiq hisob-kitob: har bir konstruksiya egasining narxi alohida ko'rinadi, yashirin ustama qo'yilmaydi.",
+            "To'lovdan oldin manzil va tomonning yangi fotosurati tekshiriladi.",
+            "Har bir nuqta bo'yicha o'rnatishdan keyingi foto/video hisobot va LED chiqish tasdig'i beriladi.",
+            "Jamoa javobi 15 daqiqa ichida; shoshilinch savollar bo'yicha mas'ul menejer biriktiriladi."
+          ],
+          "disqualifiersTitle": "Bu format kimlarga mos kelmaydi",
+          "disqualifiers": [
+            "5 mln so'mdan kam byudjet bilan bir kunlik to'g'ridan-to'g'ri sotuv (CPL) kutayotgan loyihalarga – bunday holda qidiruv reklamasi yoki Telegram ma'qulroq.",
+            "Faqat sotuv foiziga ishlashni yoki mijoz CRM tizimida qo'ng'iroq qilishni so'raydigan kompaniyalarga – Muna Media sotuv bo'limi vazifasini olmaydi.",
+            "Aniq shahar hududi va maqsadi belgilanmagan umumiy so'rovlarga – avval brif va auditoriya yo'li aniqlanadi."
+          ],
+          "cfoTitle": "Rahbariyat yoki moliya bo'limi uchun tayyor xulosa",
+          "cfoDesc": "Tasdiqlash uchun ichki xatga asosiy shartlar, yuridik shaxs va muddatlarni bir bosishda ko'chirib oling.",
+          "cfoBtn": "Xulosani nusxalash",
+          "cfoCopied": "Nusxalandi – ichki chat yoki xatga joylashtirishingiz mumkin.",
+          "cfoError": "Brauzer nusxalashga ruxsat bermadi.",
+          "cfoText": "Toshkent tashqi reklama smetasi (Muna Media / «MAERO» MChJ, STIR 310905670, QQSsiz): ko'cha LED ekranlari oyiga 6 800 000 so'mdan (chiqish 1-3 kun), mediafasadlar 10 700 000 so'mdan, bekatlar 3 700 000 so'mdan, avtobuslar 1 430 000 so'm/bortdan. Komissiya: media budjetdan 15% Open-Book (bosma va montaj alohida). Manzilli smeta muddati: 48 soat. Aloqa: +998 90 138 13 13 | info@munamedia.me",
+          "faqTitle": "Toshkentda tashqi reklama narxlari bo'yicha savollar",
+          "faq": [
+            [
+              "Toshkentda bitta LED ekran yoki bilbord qancha turadi?",
+              "Ko'cha LED ekranlari ijara narxi oyiga 6 800 000 so'mdan, mediafasadlar 10 700 000 so'mdan boshlanadi. Statik 3x6 m bilbordlar narxi tuman, kesishma va reklama tomoniga qarab 48 soat ichida manzilli dastur orqali beriladi."
+            ],
+            [
+              "Narxga chop etish va montaj ham kiradimi?",
+              "Yo'q. Ijara narxi va ishlab chiqarish (banner bosish, yetkazish, o'rnatish, demontaj) smetada doimo alohida qatorlarda ko'rsatiladi. Raqamli LED ekranlarda esa bosma xarajati bo'lmaydi."
+            ],
+            [
+              "Minimal buyurtma muddati qancha?",
+              "LED ekranlar va ko'pgina statik nuqtalar 1 oydan boshlanadi (ayrim aksiyalar uchun qisqa slotlar kelishiladi). Avtobus bortlarida minimal muddat 3 oydan iborat."
+            ],
+            [
+              "Shartnoma qaysi yuridik shaxs orqali va QQS bilanmi?",
+              "Shartnoma «MAERO» MChJ (STIR 310905670, Toshkent, Kichik Beshog'och ko'chasi, 70) orqali QQSsiz tuziladi. Barcha yopuvchi hujjatlar Didox EHF tizimi orqali taqdim etiladi."
+            ],
+            [
+              "Reklama haqiqatan ham chiqqanini qanday tekshiraman?",
+              "Har bir tasdiqlangan manzil bo'yicha o'rnatishdan oldingi va keyingi fotosuratlar, LED ekranlarda esa video hisobot va chiqish jadvali tasdig'ini taqdim etamiz."
+            ]
+          ],
+          "relatedTitle": "Toshkent tashqi reklamasi bo'yicha keyingi sahifalar",
+          "relatedLinks": [
+            [
+              "/led-screens",
+              "Toshkentda LED ekranlar"
+            ],
+            [
+              "/bus-ads",
+              "Avtobuslarda reklama"
+            ],
+            [
+              "/bus-stop-ads",
+              "Bekatlarda reklama"
+            ],
+            [
+              "/mall-ads",
+              "Savdo markazlarida reklama"
+            ],
+            [
+              "/metro-ads",
+              "Toshkent metrosida reklama"
+            ],
+            [
+              "/shaharlar/toshkent-outdoor-advertising",
+              "Toshkent: tashqi reklama rejasi"
+            ],
+            [
+              "/pricing/telegram-reklama-narxlari",
+              "Telegram reklama narxlari"
+            ]
+          ],
+          "closeTitle": "Toshkent bo'yicha aniq manzilli smeta kerakmi?",
+          "closeText": "Tumanlar, format va budjet mo'ljalini yozing. 48 soat ichida bo'sh joylar va ochiq narxlar bilan manzilli dastur yuboramiz.",
+          "freshness": "Ma'lumotlar tekshirilgan sana: 2026-12-14. Boshlang'ich stavkalar konstruksiya egalarining mavjudligi va mavsumga qarab brifdan keyin tasdiqlanadi.",
+          "homeLabel": "Bosh sahifa",
+          "sectionLabel": "Xizmatlar"
+        },
+        "ru": {
+          "title": "Цены на наружную рекламу в Ташкенте (билборды, LED) – прайс 2026 | Muna Media",
+          "description": "Цены на наружную рекламу в Ташкенте: уличные LED-экраны от 6 800 000 сум/мес, медиафасады от 10 700 000 сум/мес. Смета за 48 часов, комиссия 15% Open-Book.",
+          "h1": "Цены на наружную рекламу в Ташкенте: билборды и LED-экраны",
+          "eyebrow": "MUNA MEDIA / ПРАЙС-ЛИСТ ТАШКЕНТА",
+          "intro": "Цены на наружную рекламу в Ташкенте зависят от носителя и района: уличные LED-экраны начинаются от 6 800 000 сум/мес, медиафасады – от 10 700 000 сум/мес, остановки – от 3 700 000 сум/мес.",
+          "verdictTitle": "Короткий ответ: ставки, комиссия и сроки",
+          "verdictBody": "Muna Media (ООО «MAERO», ИНН 310905670, Без НДС) работает по модели 15% Open-Book от стоимости размещения: вы видите реальные счета владельцев конструкций без скрытых наценок. Адресную программу и смету собираем за 48 часов. Запуск LED-экранов без печати занимает 1–3 дня, стандартная кампания – 5–10 рабочих дней.",
+          "primaryCta": "Получить прайс-лист",
+          "secondaryCta": "Рассчитать смету",
+          "metaLine": "Обновлено: 2026-12-14 · Ташкент · ООО «MAERO» (Без НДС) · Ответ команды: 15 минут",
+          "tocTitle": "В этом прайс-листе",
+          "toc": [
+            [
+              "#format-rates",
+              "1. Таблица цен по форматам"
+            ],
+            [
+              "#cost-drivers",
+              "2. Что влияет на итоговую стоимость"
+            ],
+            [
+              "#scope-split",
+              "3. Что входит в 15% Open-Book, а что оплачивается отдельно"
+            ],
+            [
+              "#worked-example",
+              "4. Учебный расчёт сметы и калькулятор"
+            ],
+            [
+              "#confidence",
+              "5. Гарантии, ограничения и сводка для CFO"
+            ],
+            [
+              "#faq",
+              "6. Частые вопросы о смете"
+            ]
+          ],
+          "tableSectionTitle": "Стартовые ставки на наружную и транспортную рекламу в Ташкенте",
+          "tableSectionIntro": "Ниже приведены актуальные ориентиры аренды конструкций в Ташкенте. Точная цена за конкретный адрес фиксируется после проверки свободных дат у владельца.",
+          "tableCaption": "Ориентиры аренды наружной рекламы в Ташкенте (Без НДС)",
+          "tableHeads": [
+            "Формат носителя",
+            "Стартовая аренда",
+            "Срок запуска и подготовки",
+            "Печать и монтаж",
+            "Для каких задач подходит"
+          ],
+          "tableRows": [
+            [
+              "Уличные LED-экраны",
+              "от 6 800 000 сум/мес",
+              "Адаптация ролика до 5 раб. дней; запуск за 1–3 дня",
+              "Не требуется (цифровой файл)",
+              "Быстрый запуск акций, динамичный визуал на магистралях"
+            ],
+            [
+              "Крупноформатные медиафасады",
+              "от 10 700 000 сум/мес",
+              "Подготовка ролика до 5 раб. дней; запуск 1–3 дня",
+              "Не требуется (цифровой файл)",
+              "Масштабный имиджевый охват в деловом центре"
+            ],
+            [
+              "Статичные билборды (3x6 м, суперсайты)",
+              "По адресной программе (зависит от района)",
+              "Подбор и проверка мест за 48 ч; запуск 5–10 раб. дней",
+              "Отдельная строка в смете",
+              "Постоянное 24/7 присутствие на ключевых перекрёстках"
+            ],
+            [
+              "Остановки и сити-форматы",
+              "от 3 700 000 сум/мес",
+              "Производство и подготовка до 5 раб. дней",
+              "Отдельная строка в смете",
+              "Пешеходный трафик, навигация к магазинам и аптекам"
+            ],
+            [
+              "Городские автобусы (борт)",
+              "от 1 430 000 сум/борт в мес (от 3 мес.)",
+              "Производство и оклейка до 7 дней",
+              "Отдельная строка в смете",
+              "Регулярный охват нескольких районов по маршрутам"
+            ],
+            [
+              "Торговые центры и indoor-экраны",
+              "от 12 000 000 сум/мес",
+              "Подготовка до 5 раб. дней; запуск 5–10 раб. дней",
+              "Зависит от формата носителя",
+              "Контакт с покупателем рядом с кассой и входом в магазин"
+            ],
+            [
+              "Метро Ташкента и Аэропорт",
+              "Метро от 15 000 000 сум/мес; Аэропорт от 22 000 000 сум/мес",
+              "Согласование и подготовка до 7 дней",
+              "Отдельная строка в смете",
+              "Стабильный пассажиропоток и деловая/туристическая аудитория"
+            ]
+          ],
+          "driversTitle": "5 факторов, от которых зависит цена в Ташкенте",
+          "driversIntro": "Два внешне похожих щита или экрана в разных частях города могут отличаться по цене в 2–3 раза. При проверке предложения обращайте внимание на пять параметров:",
+          "drivers": [
+            [
+              "Район и интенсивность магистрали",
+              "Перекрёстки на проспектах Амира Темура, Бунёдкор, Шота Руставели и у крупных ТРЦ стоят дороже спальных массивов. Мы привязываем адреса к вашим точкам продаж."
+            ],
+            [
+              "Сторона обзора и параметры слота",
+              "На статичном билборде сторона А (навстречу потоку) дороже стороны Б. На LED-экране цену определяют длина ролика (5–15 секунд) и частота показов в час."
+            ],
+            [
+              "Длительность размещения",
+              "Размещение на 1 месяц обходится дороже за период, чем фиксация сетки на 3–12 месяцев. Для брендирования автобусов минимальный срок – от 3 месяцев."
+            ],
+            [
+              "Производство, материалы и монтаж",
+              "Печать баннерной ткани, монтаж на высоте, подсветка и демонтаж рассчитываются отдельно от аренды. На цифровых LED-экранах этих трат нет."
+            ],
+            [
+              "Техническая адаптация роликов",
+              "У уличных экранов разное соотношение сторон и разрешение. Пересборка готового видео под технические требования занимает до 5 рабочих дней."
+            ]
+          ],
+          "scopeTitle": "Что входит в комиссию 15% Open-Book, а что оплачивается отдельно",
+          "includedTitle": "Входит в работу Muna Media (15% Open-Book)",
+          "includedItems": [
+            "Сбор адресной программы под нужные районы и маршруты аудитории",
+            "Проверка свободных дат, стороны обзора и актуальных фотографий у владельцев",
+            "Прозрачная смета с разделением аренды, производства и 15% комиссии",
+            "Проверка макетов и видеороликов по техтребованиям каждой конструкции",
+            "Фотоотчёты монтажа и подтверждение выходов на LED-экранах",
+            "Единый договор с ООО «MAERO» (ИНН 310905670, Без НДС) и закрывающие акты/ЭСФ в Didox"
+          ],
+          "excludedTitle": "Оплачивается по отдельным строкам сметы",
+          "excludedItems": [
+            "Арендная ставка владельцев рекламных конструкций и операторов",
+            "Печать баннеров, виниловая плёнка, монтаж и демонтаж",
+            "Разработка креатива с нуля, 3D-анимация или видеосъёмка",
+            "Постройка промо-стоек и работа промоутеров внутри ТРЦ или метро",
+            "Дополнительные согласования для нестандартных фасадных конструкций"
+          ],
+          "exampleTitle": "Учебный расчёт сметы: комбинированный флайт в Ташкенте",
+          "exampleNote": "Это иллюстративный расчёт по утверждённым стартовым ставкам для понимания структуры бюджета, а не отчёт по завершённой кампании.",
+          "exampleRows": [
+            [
+              "4 уличных LED-экрана (1 мес. x 6 800 000 сум)",
+              "27 200 000 сум",
+              false
+            ],
+            [
+              "2 остановки / сити-формата (1 мес. x 3 700 000 сум)",
+              "7 400 000 сум",
+              false
+            ],
+            [
+              "База медиа-аренды (6 поверхностей)",
+              "34 600 000 сум",
+              false
+            ],
+            [
+              "Агентская комиссия (15% Open-Book, ООО «MAERO»)",
+              "5 190 000 сум",
+              false
+            ],
+            [
+              "Печать баннеров, монтаж и адаптация видео",
+              "Отдельной строкой по смете подрядчика",
+              false
+            ],
+            [
+              "Итого медиабаза + комиссия (Без НДС)",
+              "39 790 000 сум",
+              true
+            ]
+          ],
+          "estTitle": "Калькулятор ориентира бюджета наружной рекламы",
+          "estIntro": "Подставьте количество поверхностей, срок в месяцах и ставку за одну точку, чтобы увидеть медиабазу и комиссию 15% Open-Book.",
+          "estFields": [
+            [
+              "units",
+              "Количество поверхностей (шт.)",
+              "4"
+            ],
+            [
+              "months",
+              "Срок размещения (мес.)",
+              "1"
+            ],
+            [
+              "rate",
+              "Ставка за 1 место в месяц (сум)",
+              "6800000"
+            ],
+            [
+              "prod",
+              "Печать и монтаж всего (сум, опционально)",
+              "0"
+            ]
+          ],
+          "estBtn": "Рассчитать смету",
+          "estInitial": "Введите значения и нажмите «Рассчитать смету».",
+          "confidenceTitle": "Гарантии исполнения и кому формат не подойдёт",
+          "guardrailsTitle": "Контроль до и после оплаты",
+          "guardrails": [
+            "Модель Open-Book: клиент видит реальную стоимость конструкций без скрытой накрутки.",
+            "До бронирования проверяем актуальные фото точки и отсутствие препятствий обзору.",
+            "После запуска предоставляем фотоотчёт с датой по каждой поверхности и отчёт по LED.",
+            "Ответ команды по проекту в течение 15 минут в рабочем контуре."
+          ],
+          "disqualifiersTitle": "Кому формат не подходит",
+          "disqualifiers": [
+            "Проектам с бюджетом до 5 млн сум и ожиданием прямых заявок за 1 день – в этом случае быстрее окупятся контекст или Telegram-посевы.",
+            "Компаниям, которые ищут агентство за процент от продаж или прозвон лидов в CRM – Muna Media отвечает за маркетинг и размещения, а не за отдел продаж.",
+            "Запросам без понимания районов и оффера – перед закупкой фиксируем географию и цель кампании."
+          ],
+          "cfoTitle": "Сводка для согласования с руководством и CFO",
+          "cfoDesc": "Скопируйте готовый абзац с ключевыми ставками, сроками и реквизитами юрлица для внутреннего согласования.",
+          "cfoBtn": "Скопировать сводку",
+          "cfoCopied": "Скопировано – можно вставить в письмо или Telegram руководителю.",
+          "cfoError": "Браузер не разрешил копирование.",
+          "cfoText": "Смета наружной рекламы в Ташкенте (Muna Media / ООО «MAERO», ИНН 310905670, Без НДС): уличные LED-экраны от 6 800 000 сум/мес (запуск 1-3 дня), медиафасады от 10 700 000 сум/мес, остановки от 3 700 000 сум/мес, автобусы от 1 430 000 сум/борт. Комиссия агентства: 15% Open-Book (печать и монтаж отдельно). Адресная программа за 48 часов. Контакт: +998 90 138 13 13 | info@munamedia.me",
+          "faqTitle": "Частые вопросы о ценах на наружную рекламу в Ташкенте",
+          "faq": [
+            [
+              "Сколько стоит размещение на одном LED-экране или билборде в Ташкенте?",
+              "Уличные LED-экраны стоят от 6 800 000 сум/мес, медиафасады – от 10 700 000 сум/мес. Статичные билборды 3x6 м рассчитываются по адресной программе за 48 часов в зависимости от района, перекрёстка и стороны обзора."
+            ],
+            [
+              "Включены ли печать баннера и монтаж в стоимость аренды?",
+              "Нет. Аренда конструкции и производство (печать, доставка, монтаж, демонтаж) всегда выделяются в смете отдельными строками. На цифровых LED-экранах затрат на печать нет."
+            ],
+            [
+              "Какой минимальный срок размещения?",
+              "Большинство LED-экранов и билбордов бронируются от 1 месяца (для срочных акций возможны короткие слоты по согласованию). Брендирование автобусов запускается на срок от 3 месяцев."
+            ],
+            [
+              "От какого юрлица выставляются счета и есть ли НДС?",
+              "Работаем от ООО «MAERO» (ИНН 310905670, Ташкент, ул. Кичик Бешагач, 70), без НДС. Закрывающие документы и ЭСФ выставляем через Didox."
+            ],
+            [
+              "Как вы подтверждаете фактический выход рекламы?",
+              "По статике и транспорту сдаём фотоотчёт с адресом и датой до и после монтажа, по LED-экранам – видеоотчёт и подтверждение графика выходов."
+            ]
+          ],
+          "relatedTitle": "Смежные разделы по наружной рекламе в Ташкенте",
+          "relatedLinks": [
+            [
+              "/ru/led-screens",
+              "LED-экраны в Ташкенте"
+            ],
+            [
+              "/ru/bus-ads",
+              "Реклама на автобусах"
+            ],
+            [
+              "/ru/bus-stop-ads",
+              "Реклама на остановках"
+            ],
+            [
+              "/ru/mall-ads",
+              "Реклама в торговых центрах"
+            ],
+            [
+              "/ru/metro-ads",
+              "Реклама в метро Ташкента"
+            ],
+            [
+              "/ru/shaharlar/toshkent-outdoor-advertising",
+              "План наружной рекламы в Ташкенте"
+            ],
+            [
+              "/ru/pricing/telegram-reklama-narxlari",
+              "Цены на рекламу в Telegram"
+            ]
+          ],
+          "closeTitle": "Нужна адресная программа по Ташкенту за 48 часов?",
+          "closeText": "Укажите нужные районы, формат и ориентир бюджета. Проверим свободные конструкции и пришлём открытую смету.",
+          "freshness": "Дата проверки ставок: 2026-12-14. Стартовые ориентиры уточняются по наличию свободных сторон на момент брифа.",
+          "homeLabel": "Главная",
+          "sectionLabel": "Услуги"
+        }
+      }
+    },
+    {
+      "id": "telegram-reklama-narxlari",
+      "slug": "/pricing/telegram-reklama-narxlari",
+      "estimatorMode": "telegram",
+      "image": {
+        "src": "/assets/pricing/telegram-reklama-narxlari.57bd0044264e.webp",
+        "width": 1200,
+        "height": 675,
+        "alt": {
+          "uz": "Markazda smartfon ekrani, chapda Telegram kanal kartalari, o'ngda tahlil ustunlari va tekshiruv ro'yxatini ko'rsatuvchi grafik chizma.",
+          "ru": "Изометрическая схема закупки рекламы в Telegram: смартфон, карточки каналов, аналитическая диаграмма и чек-лист проверки аудитории."
+        },
+        "caption": {
+          "uz": "Telegramda kanal tanlashda auditoriya tekshiruvi, post formati va ko'rishlar statistikasi bitta rejada birlashtiriladi.",
+          "ru": "При закупке рекламы в Telegram аудит каналов, формат постов и учёт просмотров объединяются в одном медиаплане."
+        }
+      },
+      "locales": {
+        "uz": {
+          "title": "O'zbekistonda Telegram kanallarda reklama joylashtirish narxi | Muna Media",
+          "description": "O'zbekistonda Telegram kanallarda reklama joylashtirish narxi: 15% Open-Book komissiya («MAERO» MChJ, QQSsiz), kanallar auditi va 24 soatdan tezkor ishga tushirish.",
+          "h1": "O'zbekistonda Telegram kanallarda reklama joylashtirish narxi",
+          "eyebrow": "MUNA MEDIA / TELEGRAM PRAIS VA SHARTLAR",
+          "intro": "O'zbekistonda Telegram kanallarda reklama joylashtirish narxi ikki qismdan iborat: kanal ma'muri yoki Telegram Ads xarajati hamda reklama budjetidan 15% Open-Book agentlik komissiyasi.",
+          "verdictTitle": "Qisqa javob: narx modeli va muddatlar",
+          "verdictBody": "Muna Media («MAERO» MChJ, STIR 310905670, QQSsiz) kanallar narxiga yashirin ustama qo'ymaydi: siz tanlangan kanallarning ochiq praisi va budjetdan 15% komissiyani ko'rasiz. Standart kampaniya 5–10 ish kunida, shoshilinch PR joylashtirishlar esa 24 soatdan boshlab ishga tushiriladi. Jamoa javobi 15 daqiqa ichida.",
+          "primaryCta": "Kanallar praisini olish",
+          "secondaryCta": "Budjetni hisoblash",
+          "metaLine": "Yangilangan: 2026-12-14 · O'zbekiston · «MAERO» MChJ (QQSsiz) · Tezkor PR: 24 soatdan",
+          "tocTitle": "Sahifa bo'limlari",
+          "toc": [
+            [
+              "#format-rates",
+              "1. Bevosita joylashtirish vs Telegram Ads taqqoslash"
+            ],
+            [
+              "#cost-drivers",
+              "2. Kanal narxini belgilovchi 5 omil"
+            ],
+            [
+              "#scope-split",
+              "3. 15% Open-Book tarkibi va arxiv ko'rsatkichi"
+            ],
+            [
+              "#worked-example",
+              "4. Shartli hisob misoli va CPM kalkulyatori"
+            ],
+            [
+              "#confidence",
+              "5. Kafolatlar, cheklovlar va rahbariyat xulosasi"
+            ],
+            [
+              "#faq",
+              "6. Ko'p beriladigan savollar"
+            ]
+          ],
+          "tableSectionTitle": "Telegram kanallarda joylashtirish va rasmiy Telegram Ads: narx hamda format farqi",
+          "tableSectionIntro": "O'zbekiston bozorida Telegram reklamasi ikki xil xarid yo'li bilan amalga oshiriladi. Ularni bitta narx mezoniga aralashtirmaslik kerak:",
+          "tableCaption": "Telegram xarid usullari taqqoslanishi",
+          "tableHeads": [
+            "Mezon",
+            "Kanallarda bevosita joylashtirish (posev)",
+            "Rasmiy Telegram Ads",
+            "Tanlov bo'yicha tavsiya"
+          ],
+          "tableRows": [
+            [
+              "Narxlash birligi",
+              "Bitta post va saqlanish vaqti (1/24, 2/48, pin) uchun qat'iy narx",
+              "1 000 namoyish (CPM) bo'yicha auksion narxi",
+              "Tez qamrov va katta matn uchun bevosita joylashtirish qulay"
+            ],
+            [
+              "Kontent formati",
+              "Matn, rasm, video, hujjat, nativ tavsiya va inline tugma",
+              "160 belgigacha qisqa reklama bloki va bitta tugma",
+              "Murakkab mahsulotni tushuntirishda kanal posti yaxshiroq ishlaydi"
+            ],
+            [
+              "Auditoriya tekshiruvi",
+              "24 soatlik jonli ko'rishlar, ERR, O'zbekiston ulushi va bot tekshiruvi",
+              "Til, mavzu va maqsadli kanallar bo'yicha platforma targetingi",
+              "Joylashtirishdan oldin har bir kanalni qo'lda audit qilamiz"
+            ],
+            [
+              "Hududiy aniqlik",
+              "Toshkent, Samarqand, Farg'ona kabi hududiy va shahar kanallari mavjud",
+              "Shahar darajasidagi aniq geofencing cheklangan",
+              "Hududiy aksiyalar uchun mahalliy kanallar aniqroq"
+            ],
+            [
+              "Ishga tushirish tezligi",
+              "Shoshilinch PR – 24 soatdan; to'liq mediaplan – 5–10 ish kuni",
+              "Reklama kabineti to'ldirish va moderatsiyadan keyin",
+              "Tezkor xabar berishda kanallar tezroq chiqadi"
+            ],
+            [
+              "Hisobot va nazorat",
+              "Har bir post havolasi, ko'rish dinamikasi, UTM va botga o'tishlar",
+              "Kabinet bo'yicha namoyish va klik statistikasi",
+              "Ikkala usulda ham alohida UTM belgilari qo'yiladi"
+            ]
+          ],
+          "driversTitle": "O'zbekistonda Telegram kanalida reklama narxi nimaga bog'liq?",
+          "driversIntro": "Obunachi soni bir xil bo'lgan ikki kanalning narxi bir necha barobar farq qilishi mumkin. Xarid oldidan beshta ko'rsatkichga qaraymiz:",
+          "drivers": [
+            [
+              "Kanal mavzusi va auditoriya sifati",
+              "Yangiliklar, biznes, iqtisodiyot, avto, ko'chmas mulk va ota-onalar kanallarida xaridorlar ulushi yuqori bo'lgani uchun reklama narxi ko'ngilochar kanallardan balandroq."
+            ],
+            [
+              "24 soatdagi haqiqiy ko'rishlar (ERR)",
+              "Obunachilar soni emas, post chiqqanidan keyingi birinchi sutkadagi jonli ko'rishlar va CPM (1 000 ko'rish narxi) asosiy mezon hisoblanadi."
+            ],
+            [
+              "Til va hududiy tarkib",
+              "O'zbek tilidagi milliy kanallar, rus tilidagi Toshkent biznes kanallari hamda viloyat markazlari kanallarining narxi turlicha shakllanadi."
+            ],
+            [
+              "Joylashtirish formati va topda turish vaqti",
+              "Lentada 1 soat topda va 24 soat tasmada turish (1/24), 48 soat saqlash (2/48), kanal tepasiga qadash (pin) yoki mualliflik nativ sharhi har xil baholanadi."
+            ],
+            [
+              "Matn, vizual va bot integratsiyasi",
+              "Post matnini tayyorlash, kreativ moslash va Telegram-bot yoki saytga o'tish zanjirini sozlash natija narxiga bevosita ta'sir qiladi."
+            ]
+          ],
+          "scopeTitle": "15% Open-Book tarkibi va tasdiqlangan arxiv tajribasi",
+          "includedTitle": "Muna Media ishiga kiradi (15% Open-Book)",
+          "includedItems": [
+            "Kanallarni saralash: sun'iy ko'rishlar, o'lik auditoriya va obro' xavflarini tekshirish",
+            "Kanal ma'murlarining ochiq narxlari bilan prais-list va mediaplan tayyorlash",
+            "Har bir kanal uslubiga mos nativ matn va vizual tayyorlash",
+            "Chiqish jadvalini muvofiqlashtirish va har bir postni chiqqanidan keyin tekshirish",
+            "Havolalar, ko'rishlar va UTM/bot o'tishlari bo'yicha yakuniy hisobot",
+            "«MAERO» MChJ (STIR 310905670, QQSsiz) orqali rasmiy shartnoma va EHF hujjatlari"
+          ],
+          "excludedTitle": "Alohida hisoblanadi va arxiv ma'lumoti",
+          "excludedItems": [
+            "Kanal egalariga to'lanadigan joylashtirish budjeti va Telegram Ads kabinet to'lovlari",
+            "Murakkab Telegram-bot dasturlash yoki alohida veb-sayt yaratish ishlari",
+            "Blogerlar bilan maxsus video suratga olish va studiya ijarasi",
+            "Arxiv ma'lumoti (/unionpay sahifasidan): UnionPay tarixiy kampaniyasida 38 ta Telegram joylashtirish orqali 1 151 439 ta ko'rish qayd etilgan. Bu arxiv ko'rsatkichi bo'lib, yangi kampaniya uchun kafolat emas."
+          ],
+          "exampleTitle": "Shartli smeta misoli: O'zbekiston bo'ylab Telegram kampaniyasi (o'quv hisobi)",
+          "exampleNote": "Bu byudjet taqsimotini ko'rsatuvchi shartli hisob misoli, bajarilgan mijoz hisobi emas.",
+          "exampleRows": [
+            [
+              "Mavzuli va shahar Telegram kanallarida bevosita joylashtirish",
+              "25 000 000 so'm",
+              false
+            ],
+            [
+              "Rasmiy Telegram Ads sinov va qo'shimcha qamrov budjeti",
+              "15 000 000 so'm",
+              false
+            ],
+            [
+              "Jami reklama budjeti (kanallar + Ads)",
+              "40 000 000 so'm",
+              false
+            ],
+            [
+              "Agentlik komissiyasi (15% Open-Book, «MAERO» MChJ)",
+              "6 000 000 so'm",
+              false
+            ],
+            [
+              "Yashirin kanal ustamalari",
+              "0 so'm (barcha kanal narxlari ochiq)",
+              false
+            ],
+            [
+              "Jami shartnoma summasi (QQSsiz)",
+              "46 000 000 so'm",
+              true
+            ]
+          ],
+          "estTitle": "Telegram byudjet va CPM kalkulyatori",
+          "estIntro": "Bevosita joylashtirish va Telegram Ads budjetini kiriting – umumiy summa hamda 15% Open-Book komissiyasini hisoblab beramiz.",
+          "estFields": [
+            [
+              "direct",
+              "Kanallarda bevosita joylashtirish budjeti (so'm)",
+              "25000000"
+            ],
+            [
+              "ads",
+              "Telegram Ads budjeti (so'm, ixtiyoriy)",
+              "15000000"
+            ],
+            [
+              "cpm",
+              "Taxminiy Telegram Ads CPM (so'm, ixtiyoriy)",
+              "18000"
+            ]
+          ],
+          "estBtn": "Budjetni hisoblash",
+          "estInitial": "Budjet qiymatlarini kiritib «Budjetni hisoblash» tugmasini bosing.",
+          "confidenceTitle": "Ishonch qoidalari va kimga mos kelmasligi",
+          "guardrailsTitle": "Xarid oldidan va keyingi nazorat",
+          "guardrails": [
+            "Yashirin ustama yo'q: kanallar narxi admin praisi bilan bir xil, ustiga faqat 15% agentlik komissiyasi qo'shiladi.",
+            "Har bir kanal nashrdan oldin ko'rish dinamikasi va auditoriya tili bo'yicha tekshiriladi.",
+            "To'lovdan keyin har bir chiqish uchun jonli post havolasi va faktik ko'rishlar hisoboti beriladi.",
+            "Tezkor PR joylashtirish 24 soatdan boshlanadi; jamoa javobi 15 daqiqada."
+          ],
+          "disqualifiersTitle": "Bu xizmat kimlarga mos kelmaydi",
+          "disqualifiers": [
+            "Reklama budjetisiz faqat sotuvdan foizga ishlashni so'raydigan loyihalarga.",
+            "Shaxsiy xabarlarga ommaviy spam yuborish yoki ruxsatsiz bazalarni pars qilishni xohlaydigan buyurtmachilarga – bunday usullar bilan ishlamaymiz.",
+            "Mijozning CRM tizimida kiruvchi arizalarga qo'ng'iroq qilishni talab qiladigan kompaniyalarga – sotuvni yopish mijoz tomonida qoladi."
+          ],
+          "cfoTitle": "Rahbariyat yoki moliya bo'limi uchun tayyor xulosa",
+          "cfoDesc": "Telegram kampaniyasi shartlari, komissiya modeli va «MAERO» MChJ rekvizitlarini bir bosishda nusxalab oling.",
+          "cfoBtn": "Xulosani nusxalash",
+          "cfoCopied": "Nusxalandi – rahbariyatga yuborishingiz mumkin.",
+          "cfoError": "Brauzer nusxalashga ruxsat bermadi.",
+          "cfoText": "O'zbekiston Telegram reklama shartlari (Muna Media / «MAERO» MChJ, STIR 310905670, QQSsiz): kanal ma'murlari praisi + budjetdan 15% Open-Book komissiya (yashirin ustamalarsiz). Har bir kanal nashrdan oldin audit qilinadi. Ishga tushirish: 5-10 ish kuni (tezkor PR 24 soatdan). Javob SLA: 15 daqiqa. Aloqa: +998 90 138 13 13 | info@munamedia.me",
+          "faqTitle": "Telegram kanallarda reklama narxlari bo'yicha savollar",
+          "faq": [
+            [
+              "O'zbekistonda Telegram kanalda bitta post qo'yish qancha turadi?",
+              "Narx kanal mavzusi, tili, 24 soatlik ko'rishlar soni va saqlanish formatiga (1/24, 2/48, pin) qarab farqlanadi. Muna Media brifdan keyin 15% Open-Book modeli asosida ochiq kanallar praisini tayyorlaydi."
+            ],
+            [
+              "Kanallardagi sun'iy ko'rishlarni qanday tekshirasiz?",
+              "Har bir kanalni obunachi soniga qarab emas, 24 soatlik ko'rish grafigi, ERR darajasi, oldingi reklama postlari va izohlar faolligi bo'yicha qo'lda tekshiramiz."
+            ],
+            [
+              "Telegram Ads va kanal posevlari o'rtasidagi asosiy farq nima?",
+              "Kanal posevlarida batafsil matn, rasm/video va mualliflik tavsiyasini joylash mumkin, shuningdek aniq shahar va tuman kanallarini tanlash oson. Telegram Ads esa qisqa 160 belgili e'lon bo'lib, CPM auksioni orqali ishlaydi."
+            ],
+            [
+              "Shoshilinch reklamani necha kunda chiqarish mumkin?",
+              "Standart mediaplan va kanallarni kelishish 5–10 ish kunini oladi. Shoshilinch PR-joylashtirishlarni esa 24 soat ichida chiqarish mumkin."
+            ],
+            [
+              "To'lov va yopuvchi hujjatlar qanday rasmiylashtiriladi?",
+              "Shartnoma «MAERO» MChJ (STIR 310905670, QQSsiz) orqali rasmiy hisobvaraq bo'yicha tuziladi va Didox orqali EHF hamda bajarilgan ishlar akti yuboriladi."
+            ]
+          ],
+          "relatedTitle": "Telegram reklama bo'yicha keyingi sahifalar",
+          "relatedLinks": [
+            [
+              "/telegram-marketing",
+              "Telegram marketing xizmati"
+            ],
+            [
+              "/shaharlar/toshkent-telegram-marketing",
+              "Toshkentda Telegram reklama"
+            ],
+            [
+              "/influencer-marketing",
+              "Blogerlar bilan reklama"
+            ],
+            [
+              "/smm",
+              "SMM xizmatlari"
+            ],
+            [
+              "/unionpay",
+              "UnionPay loyihasi arxivi"
+            ],
+            [
+              "/pricing/toshkent-tashqi-reklama-narxlari",
+              "Toshkent tashqi reklama narxlari"
+            ]
+          ],
+          "closeTitle": "Vazifangizga mos Telegram kanallar praisini oling",
+          "closeText": "Mahsulot, til (o'zbek/rus), hudud va budjet mo'ljalini yuboring. Auditoriyasi tekshirilgan kanallar ro'yxati va ochiq smetani tayyorlaymiz.",
+          "freshness": "Ma'lumotlar tekshirilgan sana: 2026-12-14. Kanal stavkalari ma'murlar jadvali va joriy mavjudlikka ko'ra brifdan keyin tasdiqlanadi.",
+          "homeLabel": "Bosh sahifa",
+          "sectionLabel": "Xizmatlar"
+        },
+        "ru": {
+          "title": "Стоимость рекламы в Telegram-каналах Узбекистана – прайс 2026 | Muna Media",
+          "description": "Стоимость рекламы в Telegram-каналах Узбекистана: модель 15% Open-Book (ООО «MAERO», без НДС), аудит каналов до оплаты, запуск от 24 часов.",
+          "h1": "Стоимость рекламы в Telegram-каналах Узбекистана",
+          "eyebrow": "MUNA MEDIA / ПРАЙС И УСЛОВИЯ В TELEGRAM",
+          "intro": "Стоимость рекламы в Telegram-каналах Узбекистана состоит из двух частей: цены размещения у владельцев каналов или бюджета Telegram Ads и комиссии агентства 15% Open-Book.",
+          "verdictTitle": "Короткий ответ: модель оплаты и сроки",
+          "verdictBody": "Muna Media (ООО «MAERO», ИНН 310905670, Без НДС) не закладывает скрытую наценку в стоимость постов: вы видите реальный прайс каждого канала и 15% комиссии агентства от медиабюджета. Стандартный запуск занимает 5–10 рабочих дней, срочные PR-посевы – от 24 часов. Ответ команды – за 15 минут.",
+          "primaryCta": "Получить прайс каналов",
+          "secondaryCta": "Рассчитать бюджет",
+          "metaLine": "Обновлено: 2026-12-14 · Узбекистан · ООО «MAERO» (Без НДС) · Срочные посевы: от 24 часов",
+          "tocTitle": "В этом материале",
+          "toc": [
+            [
+              "#format-rates",
+              "1. Посевы в каналах vs официальный Telegram Ads"
+            ],
+            [
+              "#cost-drivers",
+              "2. 5 факторов стоимости поста в Узбекистане"
+            ],
+            [
+              "#scope-split",
+              "3. Состав 15% Open-Book и архивный ориентир"
+            ],
+            [
+              "#worked-example",
+              "4. Учебный расчёт сметы и калькулятор CPM"
+            ],
+            [
+              "#confidence",
+              "5. Гарантии, ограничения и сводка для CFO"
+            ],
+            [
+              "#faq",
+              "6. Частые вопросы о прайсе"
+            ]
+          ],
+          "tableSectionTitle": "Прямые посевы в каналах и официальный Telegram Ads: сравнение закупки",
+          "tableSectionIntro": "В Узбекистане Telegram-продвижение работает через два разных механизма закупки. Чтобы не ошибиться в бюджете, разделяйте эти инструменты до старта:",
+          "tableCaption": "Сравнение способов покупки рекламы в Telegram",
+          "tableHeads": [
+            "Параметр",
+            "Прямые посевы в каналах",
+            "Официальный Telegram Ads",
+            "Когда выбирать"
+          ],
+          "tableRows": [
+            [
+              "Единица расчёта",
+              "Фиксированная цена за пост и формат (1/24, 2/48, закреп)",
+              "Аукционный CPM за 1 000 показов",
+              "Посевы дают контролируемый выход и большой формат текста"
+            ],
+            [
+              "Формат объявления",
+              "Пост с фото/видео, нативная подводка, кнопка и ссылки",
+              "Короткое текстовое объявление до 160 символов",
+              "Для сложного оффера и доверия лучше работают посты в каналах"
+            ],
+            [
+              "Проверка качества",
+              "Аудит живых просмотров за 24 ч, ERR, доли Узбекистана",
+              "Таргетинг кабинета по языку, темам и списку каналов",
+              "При посевах каждый канал проверяется вручную до оплаты"
+            ],
+            [
+              "География по городам",
+              "Есть городские и областные каналы (Ташкент, Самарканд, Долина)",
+              "Точный таргетинг по районам и областям ограничен",
+              "Для локальных открытий точнее работают региональные каналы"
+            ],
+            [
+              "Скорость запуска",
+              "Срочные PR-посевы – от 24 часов; медиаплан – 5–10 раб. дней",
+              "После пополнения кабинета и модерации объявлений",
+              "Прямые посевы быстрее закрывают срочный инфоповод"
+            ],
+            [
+              "Отчётность",
+              "Ссылка на каждый пост, скрины просмотров, UTM и заявки в боте",
+              "Статистика показов и переходов в рекламном кабинете",
+              "В обоих случаях настраиваем отдельные UTM-метки"
+            ]
+          ],
+          "driversTitle": "От чего зависит цена размещения в Telegram-каналах Узбекистана",
+          "driversIntro": "Два канала с одинаковым числом подписчиков могут отличаться по цене в несколько раз. Перед оплатой мы проверяем пять факторов:",
+          "drivers": [
+            [
+              "Тематика и платёжеспособность аудитории",
+              "Деловые, новостные, авто-, финтех- и нишевые каналы стоят дороже развлекательных пабликов, но дают более целевые переходы."
+            ],
+            [
+              "Живые просмотры за первые 24 часа",
+              "Мы считаем стоимость тысячи реальных просмотров (CPM) и вовлечение (ERR), а не ориентируемся на номинальное число подписчиков."
+            ],
+            [
+              "Язык и регион канала",
+              "Узбекоязычные каналы с национальным охватом, русскоязычные каналы Ташкента и региональные городские сетки имеют разную стоимость контакта."
+            ],
+            [
+              "Формат и время нахождения в топе",
+              "Стандартный пост (1 час в топе / 24 часа в ленте), 48 часов, закрепление или авторская нативная интеграция оцениваются по-разному."
+            ],
+            [
+              "Подготовка контента и воронки",
+              "Адаптация текста под стиль каждого канала, визуалы и связка с Telegram-ботом или посадочной страницей повышают конверсию из просмотра в заявку."
+            ]
+          ],
+          "scopeTitle": "Что входит в 15% Open-Book и архивный ориентир",
+          "includedTitle": "Входит в комиссию Muna Media (15% Open-Book)",
+          "includedItems": [
+            "Ручной аудит каналов: отсеивание накруток, ботов и неактивных площадок",
+            "Открытый медиаплан с прайсом каждого канала без скрытых наценок",
+            "Написание и адаптация рекламных текстов и визуалов под площадку",
+            "Согласование графика с админами и контроль фактического выхода постов",
+            "Отчёт со ссылками, фактическими просмотрами и данными по UTM/боту",
+            "Официальный договор с ООО «MAERO» (ИНН 310905670, Без НДС) и ЭСФ в Didox"
+          ],
+          "excludedTitle": "Отдельные строки бюджета и архивный кейс",
+          "excludedItems": [
+            "Прямая стоимость размещений у владельцев каналов и пополнение кабинета Telegram Ads",
+            "Разработка сложных Telegram-ботов или отдельных лендингов под ключ",
+            "Индивидуальная видеосъёмка интеграций с блогерами",
+            "Архивный пример (/ru/unionpay): в исторической кампании UnionPay 38 размещений в Telegram дали 1 151 439 просмотров публикаций. Это архивные данные кейса, а не гарантия результата новой кампании."
+          ],
+          "exampleTitle": "Учебный расчёт сметы: запуск в Telegram по Узбекистану",
+          "exampleNote": "Это иллюстративный пример распределения бюджета по модели 15% Open-Book, а не отчёт по реальному клиенту.",
+          "exampleRows": [
+            [
+              "Прямые посевы в тематических и городских Telegram-каналах",
+              "25 000 000 сум",
+              false
+            ],
+            [
+              "Тестовый бюджет в официальном Telegram Ads",
+              "15 000 000 сум",
+              false
+            ],
+            [
+              "Итого медиабюджет (каналы + Ads)",
+              "40 000 000 сум",
+              false
+            ],
+            [
+              "Агентская комиссия (15% Open-Book, ООО «MAERO»)",
+              "6 000 000 сум",
+              false
+            ],
+            [
+              "Скрытая наценка на прайс каналов",
+              "0 сум (открытые ставки)",
+              false
+            ],
+            [
+              "Итого к оплате по счёту (Без НДС)",
+              "46 000 000 сум",
+              true
+            ]
+          ],
+          "estTitle": "Калькулятор бюджета и CPM в Telegram",
+          "estIntro": "Укажите планируемый бюджет на посевы и Telegram Ads – калькулятор покажет комиссию 15% Open-Book и итоговую сумму.",
+          "estFields": [
+            [
+              "direct",
+              "Бюджет на прямые посевы (сум)",
+              "25000000"
+            ],
+            [
+              "ads",
+              "Бюджет на Telegram Ads (сум, опционально)",
+              "15000000"
+            ],
+            [
+              "cpm",
+              "Ожидаемый CPM Telegram Ads (сум, опционально)",
+              "18000"
+            ]
+          ],
+          "estBtn": "Рассчитать бюджет",
+          "estInitial": "Введите суммы и нажмите «Рассчитать бюджет».",
+          "confidenceTitle": "Гарантии закупки и кому формат не подойдёт",
+          "guardrailsTitle": "Прозрачность и контроль",
+          "guardrails": [
+            "Без скрытых накруток: цена канала в смете равна прайсу администратора плюс 15% Open-Book.",
+            "Ручной отбор площадок по динамике просмотров и географии до перевода оплаты.",
+            "Фиксация каждого выхода в отчёте со ссылкой на публикацию и замером просмотров.",
+            "Срочные PR-посевы запускаем от 24 часов, ответ команды – в течение 15 минут."
+          ],
+          "disqualifiersTitle": "Кому услуга не подходит",
+          "disqualifiers": [
+            "Проектам без рекламного бюджета с запросом «работать за процент от продаж».",
+            "Задачам по массовой рассылке спама в личные сообщения или парсингу баз.",
+            "Запросам на прозвон лидов и ведение продаж внутри вашей CRM – обработка продаж остаётся на стороне клиента."
+          ],
+          "cfoTitle": "Сводка для руководства и финансового отдела",
+          "cfoDesc": "Скопируйте условия закупки в Telegram и реквизиты ООО «MAERO» одним кликом для быстрого согласования.",
+          "cfoBtn": "Скопировать сводку",
+          "cfoCopied": "Скопировано – можно вставить в документ или переписку.",
+          "cfoError": "Браузер не разрешил копирование.",
+          "cfoText": "Условия закупки в Telegram по Узбекистану (Muna Media / ООО «MAERO», ИНН 310905670, Без НДС): открытый прайс каналов + 15% Open-Book комиссия агентства от медиабюджета (без скрытых наценок). Аудит каждого канала до оплаты. Запуск: 5-10 раб. дней (срочный PR от 24 ч), ответ команды 15 мин. Контакт: +998 90 138 13 13 | info@munamedia.me",
+          "faqTitle": "Частые вопросы о стоимости рекламы в Telegram в Узбекистане",
+          "faq": [
+            [
+              "Сколько стоит один пост в Telegram-канале Узбекистана?",
+              "Цена зависит от тематики, языка, реальных просмотров за 24 часа и формата закрепления (1/24, 2/48). После брифа мы формируем список проверенных каналов с открытыми ставками каждого админа."
+            ],
+            [
+              "Как вы защищаете бюджет от накрученных каналов?",
+              "Мы не покупаем по числу подписчиков: проверяем график просмотров за сутки, вовлечённость, историю прошлых реклам и комментарии вручную."
+            ],
+            [
+              "Что выгоднее: прямые посевы или официальный Telegram Ads?",
+              "Посевы лучше работают, когда нужен подробный пост с картинкой, доверие автора канала и точная география по городам Узбекистана. Telegram Ads подходит для коротких объявлений по аукционному CPM."
+            ],
+            [
+              "Насколько быстро можно запустить посевы?",
+              "Полноценный медиаплан собирается и согласовывается за 5–10 рабочих дней. Срочные PR-размещения можем выпустить уже через 24 часа после согласования текста."
+            ],
+            [
+              "Как оформляются оплата и закрывающие документы?",
+              "Оплата проходит по договору с ООО «MAERO» (ИНН 310905670, Без НДС) с выставлением ЭСФ и актов в Didox."
+            ]
+          ],
+          "relatedTitle": "Смежные разделы по Telegram-маркетингу",
+          "relatedLinks": [
+            [
+              "/ru/telegram-marketing",
+              "Telegram-маркетинг в Узбекистане"
+            ],
+            [
+              "/ru/shaharlar/toshkent-telegram-marketing",
+              "Telegram-реклама в Ташкенте"
+            ],
+            [
+              "/ru/influencer-marketing",
+              "Инфлюенс-маркетинг"
+            ],
+            [
+              "/ru/smm",
+              "SMM-продвижение"
+            ],
+            [
+              "/ru/unionpay",
+              "Архив кейса UnionPay"
+            ],
+            [
+              "/ru/pricing/toshkent-tashqi-reklama-narxlari",
+              "Цены на наружную рекламу в Ташкенте"
+            ]
+          ],
+          "closeTitle": "Нужен прайс проверенных Telegram-каналов под ваш бренд?",
+          "closeText": "Напишите тематику, язык (узбекский/русский), регионы и бюджет. Подготовим адресный медиаплан с открытыми ставками каналов.",
+          "freshness": "Дата проверки условий: 2026-12-14. Конкретные ставки каналов подтверждаются по актуальному графику администраторов на момент брифа.",
+          "homeLabel": "Главная",
+          "sectionLabel": "Услуги"
+        }
+      }
+    },
+    {
+      "id": "metro-avtobus-reklama-narxi",
+      "slug": "/pricing/metro-avtobus-reklama-narxi",
+      "estimatorMode": "ooh",
+      "image": {
+        "src": "/assets/pricing/metro-avtobus-reklama-narxi.dc05d61b999f.webp",
+        "width": 1200,
+        "height": 675,
+        "alt": {
+          "uz": "Toshkent ko'chasidagi avtobus, bekat va yer osti metro bekati yo'lovchi oqimi hamda ko'k reklama panellarini ko'rsatuvchi izometrik grafik chizma.",
+          "ru": "Изометрическая схема транспортной рекламы: городской автобус, остановка и станция метро с пассажиропотоком и синими рекламными панелями."
+        },
+        "caption": {
+          "uz": "Metro, avtobus bortlari va bekatlar bitta yo'lovchi yo'li bo'yicha yagona ochiq smetada birlashtiriladi.",
+          "ru": "Метро, борта автобусов и остановки объединяются в единую смету по маршрутам пассажиропотока."
+        }
+      },
+      "locales": {
+        "uz": {
+          "title": "Toshkentda metro va avtobuslarda reklama narxlari – 2026 | Muna Media",
+          "description": "Toshkent metrosi paketlari oyiga 15 000 000 so'mdan, avtobus bortlari 1 430 000 so'm/bortdan (3 oydan), bekatlar 3 700 000 so'mdan. 15% Open-Book, 48 soatda smeta.",
+          "h1": "Toshkentda metro va avtobuslarda reklama narxlari",
+          "eyebrow": "MUNA MEDIA / TRANSPORT VA METRO PRAIS-LISTI",
+          "intro": "Toshkentda transport reklamasi narxlari aniq formatga bog'liq: metro paketlari oyiga 15 000 000 so'mdan, shahar avtobuslari borti 1 430 000 so'm/bortdan (kamida 3 oy), bekatlar esa 3 700 000 so'mdan boshlanadi.",
+          "verdictTitle": "Qisqa javob: stavkalar, muddat va komissiya",
+          "verdictBody": "Muna Media («MAERO» MChJ, STIR 310905670, QQSsiz) 15% Open-Book komissiya modeli bilan ishlaydi: operatorlarning haqiqiy ijara narxi alohida ko'rsatiladi, chop etish va montaj alohida qatorda yoziladi. Manzilli smeta 48 soatda beriladi, tayyorlash va ruxsatlar 7 kungacha davom etadi.",
+          "primaryCta": "Transport praisini olish",
+          "secondaryCta": "Byudjetni hisoblash",
+          "metaLine": "Yangilangan: 2026-12-22 · Toshkent · «MAERO» MChJ (QQSsiz) · Javob vaqti: 15 daqiqa",
+          "tocTitle": "Sahifa bo'limlari",
+          "toc": [
+            [
+              "#format-rates",
+              "1. Metro, avtobus va bekatlar narx jadvali"
+            ],
+            [
+              "#cost-drivers",
+              "2. Narxga ta'sir qiluvchi 5 omil"
+            ],
+            [
+              "#scope-split",
+              "3. 15% Open-Book tarkibi va alohida xarajatlar"
+            ],
+            [
+              "#worked-example",
+              "4. Shartli smeta misoli va kalkulyator"
+            ],
+            [
+              "#confidence",
+              "5. Kafolatlar, cheklovlar va rahbariyat xulosasi"
+            ],
+            [
+              "#faq",
+              "6. Ko'p beriladigan savollar"
+            ]
+          ],
+          "tableSectionTitle": "Toshkentda metro, avtobus va bekat reklamasi: tasdiqlangan boshlang'ich stavkalar",
+          "tableSectionIntro": "Quyidagi jadvalda Toshkent transport tarmog'idagi asosiy formatlarning amaldagi boshlang'ich ijara mo'ljallari keltirilgan. Aniq yo'nalish, bekatlar va mavjud sanalar brifdan keyin 48 soat ichida tasdiqlanadi.",
+          "tableCaption": "Toshkent metro va transport reklamasi narxlari (ijara mo'ljali, QQSsiz)",
+          "tableHeads": [
+            "Format",
+            "Boshlang'ich ijara",
+            "Minimal muddat",
+            "Tayyorlash va montaj",
+            "Qaysi vazifaga mos"
+          ],
+          "tableRows": [
+            [
+              "Toshkent metrosi paketlari",
+              "15 000 000 so'mdan / oy",
+              "1 oydan",
+              "Ruxsat va montaj 7 kungacha (bosma alohida)",
+              "Yuqori kunlik yo'lovchi oqimi va takroriy ko'rinish"
+            ],
+            [
+              "Shahar avtobuslari (bort)",
+              "1 430 000 so'mdan / bort (oyiga)",
+              "3 oydan",
+              "Ishlab chiqarish va okleyka 7 kungacha (alohida)",
+              "Bir necha tuman bo'ylab kundalik harakatli qamrov"
+            ],
+            [
+              "Bekatlar va siti-formatlar",
+              "3 700 000 so'mdan / oy",
+              "1 oydan",
+              "Tayyorlash 5 ish kunigacha (bosma alohida)",
+              "Kutish vaqtida piyodalar bilan yaqin aloqa"
+            ],
+            [
+              "Ko'cha LED ekranlari (qo'shimcha)",
+              "6 800 000 so'mdan / oy",
+              "1 oydan",
+              "Bosma kerak emas; chiqish 1-3 kun",
+              "Metro kirishlari yaqinida tezkor dinamik aksiya"
+            ],
+            [
+              "Aeroport reklama paketlari",
+              "22 000 000 so'mdan / oy",
+              "1 oydan",
+              "Tayyorlash 7 kungacha (alohida)",
+              "B2B, banklar, sayyohlik va xalqaro brendlar"
+            ]
+          ],
+          "driversTitle": "Metro va avtobuslarda reklama narxini belgilovchi 5 omil",
+          "driversIntro": "Bir xil kampaniya metro liniyasi, avtobus soni va muddatga qarab sezilarli farq qiladi. Smetani solishtirishda beshta mezonni tekshiring:",
+          "drivers": [
+            [
+              "Liniya, bekat va yo'nalish oqimi",
+              "Toshkent metrosidagi asosiy almashuv bekatlari va shahar markazidan o'tuvchi avtobus marshrutlari turar-joy yo'nalishlaridan qimmatroq. Yo'nalishlarni savdo nuqtalaringiz xaritasiga bog'laymiz."
+            ],
+            [
+              "Avtobus bortlari va paket hajmi",
+              "Bitta avtobus bortida reklama oyiga 1 430 000 so'mdan boshlanadi. Katta flot (masalan, 15-30 va undan ortiq bort) tanlanganda bir martalik aloqa narxi yanada pasayadi."
+            ],
+            [
+              "Minimal ijara davri",
+              "Shahar avtobuslarini brendlash minimal 3 oydan boshlanadi, chunki okleyka va yechib olish xarajatlari uzoqroq davrda o'zini oqlaydi. Metro va bekatlar odatda 1 oydan kelishiladi."
+            ],
+            [
+              "Chop etish, plyonka va montaj",
+              "Metro laytbokslari, stikerlar va avtobus plyonkasi sifati, bosma maydoni hamda montaj/demontaj ishlari ijara narxidan doimo alohida qatorda hisoblanadi."
+            ],
+            [
+              "Ruxsatnoma va texnik talablar",
+              "Metro va jamoat transportida maketlarni oldindan operator talablari hamda reklama qonunchiligiga moslash talab etiladi. Tayyorlash jarayoni 7 kungacha vaqt oladi."
+            ]
+          ],
+          "scopeTitle": "15% Open-Book modeliga nima kiradi va nimalar alohida to'lanadi?",
+          "includedTitle": "Muna Media xizmatiga kiradi (15% Open-Book)",
+          "includedItems": [
+            "Yo'lovchi oqimi va savdo nuqtalari bo'yicha metro bekatlari hamda avtobus marshrutlarini tanlash",
+            "Operatorlardan mavjud sanalar, narx va joylashuv shartlarini tekshirish",
+            "Ijara, bosma/montaj va 15% komissiya ajratilgan ochiq smeta",
+            "Maketlarni operator texnik talablariga muvofiqligi bo'yicha tekshirish",
+            "Okleyka va o'rnatishdan keyin sana ko'rsatilgan foto hisobot",
+            "«MAERO» MChJ (STIR 310905670, QQSsiz) orqali yagona shartnoma va Didox EHF"
+          ],
+          "excludedTitle": "Alohida qatorda to'lanadi (operator/pudratchi hisobi bo'yicha)",
+          "excludedItems": [
+            "Metro, avtobus parklari va bekat operatorlariga to'lanadigan bevosita ijara haqi",
+            "Plyonka/banner bosish, avtobus okleykasi, tungi montaj va kampaniya yakunida demontaj",
+            "Noldan kreativ dizayn, brending yoki maxsus nostandart bezak ishlari",
+            "Metro yoki bekatlarda qo'shimcha promouterlar va BTL-aksiyalar",
+            "Shoshilinch qayta bosma yoki muddatidan oldin maket almashtirish xarajatlari"
+          ],
+          "exampleTitle": "Shartli smeta misoli: Toshkentda 10 ta avtobus borti (3 oy, o'quv hisobi)",
+          "exampleNote": "Bu real mijoz keysi emas, balki tasdiqlangan boshlang'ich stavkalar asosida byudjet tuzilishini tushunish uchun shartli hisobdir.",
+          "exampleRows": [
+            [
+              "10 ta avtobus borti (1 430 000 so'm x 3 oy)",
+              "42 900 000 so'm",
+              false
+            ],
+            [
+              "Toshkent metrosi paketi (1 oy, ixtiyoriy qo'shimcha)",
+              "15 000 000 so'm",
+              false
+            ],
+            [
+              "Jami media ijara bazasi (avtobus + metro)",
+              "57 900 000 so'm",
+              false
+            ],
+            [
+              "Agentlik komissiyasi (15% Open-Book, «MAERO» MChJ)",
+              "8 685 000 so'm",
+              false
+            ],
+            [
+              "Bosma, plyonka okleykasi va demontaj",
+              "Pudratchi smetasiga ko'ra alohida qatorda",
+              false
+            ],
+            [
+              "Jami media + agentlik komissiyasi (QQSsiz)",
+              "66 585 000 so'm",
+              true
+            ]
+          ],
+          "estTitle": "Metro va avtobus reklamasi byudjet kalkulyatori",
+          "estIntro": "Avtobus bortlari yoki metro paketlari soni, davr (oy) va boshlang'ich stavkani kiriting. Kalkulyator media baza hamda 15% Open-Book komissiyasini hisoblaydi.",
+          "estFields": [
+            [
+              "units",
+              "Birliklar soni (bort yoki paket)",
+              "10"
+            ],
+            [
+              "months",
+              "Muddat (oy; avtobus uchun 3+)",
+              "3"
+            ],
+            [
+              "rate",
+              "1 ta birlikning oylik narxi (so'm)",
+              "1430000"
+            ],
+            [
+              "prod",
+              "Bosma, okleyka va montaj (so'm, ixtiyoriy)",
+              "0"
+            ]
+          ],
+          "estBtn": "Smetani hisoblash",
+          "estInitial": "Qiymatlarni kiritib «Smetani hisoblash» tugmasini bosing.",
+          "confidenceTitle": "Ishonch qoidalari va kimga mos kelmasligi",
+          "guardrailsTitle": "Buyurtmadan oldingi va keyingi nazorat",
+          "guardrails": [
+            "Ochiq hisob-kitob: operatorlarning haqiqiy ijara narxiga yashirin ustama qo'yilmaydi.",
+            "Ishga tushirishdan oldin har bir marshrut, bekat va texnik maket yozma tasdiqlanadi.",
+            "Har bir o'rnatilgan avtobus va metro reklama yuzasi bo'yicha foto hisobot topshiriladi.",
+            "Jamoa javobi 15 daqiqa ichida; aniq manzilli smeta 48 soatda tayyor bo'ladi."
+          ],
+          "disqualifiersTitle": "Bu format kimlarga mos kelmaydi",
+          "disqualifiers": [
+            "1 haftalik qisqa aksiya uchun avtobus brendlashni so'raydigan loyihalarga – avtobuslar kamida 3 oydan olinadi; tezkor aksiya uchun LED ekranlar yoki Telegram ma'qulroq.",
+            "Aniq savdo foizi asosida ishlashni yoki CRM tizimida mijozlarga qo'ng'iroq qilishni kutadigan kompaniyalarga – sotuv bo'limi vazifasi mijozda qoladi.",
+            "Bosma va montaj xarajatlarini umuman rejalashtirmagan byudjetlarga – barcha transport tashuvchilari uchun bosma/montaj alohida to'lanadi."
+          ],
+          "cfoTitle": "Rahbariyat yoki moliya bo'limi uchun tayyor xulosa",
+          "cfoDesc": "Toshkent metro va transport reklamasi shartlari hamda «MAERO» MChJ rekvizitlarini bir bosishda nusxalab oling.",
+          "cfoBtn": "Xulosani nusxalash",
+          "cfoCopied": "Nusxalandi – ichki chat yoki xatga joylashtirishingiz mumkin.",
+          "cfoError": "Brauzer nusxalashga ruxsat bermadi.",
+          "cfoText": "Toshkent transport va metro reklamasi (Muna Media / «MAERO» MChJ, STIR 310905670, QQSsiz): metro paketlari oyiga 15 000 000 so'mdan, avtobus bortlari 1 430 000 so'm/bortdan (min. 3 oy), bekatlar 3 700 000 so'mdan. Bosma va montaj alohida qatorda. Komissiya: 15% Open-Book. Smeta: 48 soat, tayyorlash: 7 kungacha. Aloqa: +998 90 138 13 13 | info@munamedia.me",
+          "faqTitle": "Toshkent metrosi va avtobuslarda reklama narxlari bo'yicha savollar",
+          "faq": [
+            [
+              "Toshkent metrosida reklama qancha turadi?",
+              "Toshkent metrosidagi reklama paketlari oyiga 15 000 000 so'mdan boshlanadi (chop etish va montaj alohida qatorda hisoblanadi). Yakuniy smeta bekatlar, format va davrga qarab 48 soat ichida beriladi."
+            ],
+            [
+              "Shahar avtobusida reklama joylashtirish narxi va minimal muddati qancha?",
+              "Bitta avtobus borti ijarasi oyiga 1 430 000 so'mdan boshlanadi. Minimal joylashtirish muddati 3 oyni tashkil etadi, plyonka bosish va okleyka alohida smetada ko'rsatiladi."
+            ],
+            [
+              "Bekatlar va siti-formatlar qancha turadi?",
+              "Bekatlardagi reklama ijarasi oyiga 3 700 000 so'mdan boshlanadi. Tayyorlash muddati 5 ish kunigacha davom etadi, chop etish va montaj alohida hisoblanadi."
+            ],
+            [
+              "Okleyka va montaj necha kun davom etadi?",
+              "Metro va avtobus reklamalarini tayyorlash, operator bilan kelishish va montaj qilish odatda 7 kungacha vaqt oladi."
+            ],
+            [
+              "Shartnoma va to'lov hujjatlari qanday rasmiylashtiriladi?",
+              "Shartnoma «MAERO» MChJ (STIR 310905670, Toshkent, Kichik Beshog'och ko'chasi, 70) orqali QQSsiz tuziladi. Barcha akt va EHF hujjatlari Didox orqali yuboriladi."
+            ]
+          ],
+          "relatedTitle": "Transport va tashqi reklama bo'yicha keyingi sahifalar",
+          "relatedLinks": [
+            [
+              "/metro-ads",
+              "Toshkent metrosida reklama"
+            ],
+            [
+              "/bus-ads",
+              "Avtobuslarda reklama"
+            ],
+            [
+              "/bus-stop-ads",
+              "Bekatlarda reklama"
+            ],
+            [
+              "/airport-ads",
+              "Aeroportda reklama"
+            ],
+            [
+              "/pricing/toshkent-tashqi-reklama-narxlari",
+              "Toshkent tashqi reklama narxlari"
+            ],
+            [
+              "/pricing/trc-ichki-reklama-narxlari",
+              "Savdo markazlarida reklama narxlari"
+            ]
+          ],
+          "closeTitle": "Metro va avtobuslar bo'yicha aniq marshrutli smeta kerakmi?",
+          "closeText": "Tumanlar, kerakli muddat va taxminiy budjetni yozing. 48 soat ichida bo'sh paketlar va ochiq narxlar bilan taklif yuboramiz.",
+          "freshness": "Ma'lumotlar tekshirilgan sana: 2026-12-22. Boshlang'ich stavkalar operatorlarning mavjud sanalari va yo'nalishlariga qarab brifdan keyin tasdiqlanadi.",
+          "homeLabel": "Bosh sahifa",
+          "sectionLabel": "Xizmatlar"
+        },
+        "ru": {
+          "title": "Цены на рекламу в метро и на автобусах Ташкента – 2026 | Muna Media",
+          "description": "Цены на рекламу в метро Ташкента от 15 000 000 сум/мес, автобусы от 1 430 000 сум/борт (от 3 мес.), остановки от 3 700 000 сум/мес. Модель 15% Open-Book.",
+          "h1": "Цены на рекламу в метро и на автобусах Ташкента",
+          "eyebrow": "MUNA MEDIA / ПРАЙС НА ТРАНСПОРТ И МЕТРО",
+          "intro": "Цены на транспортную рекламу в Ташкенте зависят от формата: пакеты в метро начинаются от 15 000 000 сум/мес, борта городских автобусов – от 1 430 000 сум/борт (от 3 мес.), остановки – от 3 700 000 сум/мес.",
+          "verdictTitle": "Короткий ответ: ставки, сроки и комиссия",
+          "verdictBody": "Muna Media (ООО «MAERO», ИНН 310905670, Без НДС) работает по модели 15% Open-Book: вы видите реальные ставки операторов транспорта, а печать, оклейка и монтаж выносятся отдельными строками. Смету готовим за 48 часов, производство и согласования занимают до 7 дней.",
+          "primaryCta": "Получить транспортный прайс",
+          "secondaryCta": "Рассчитать бюджет",
+          "metaLine": "Обновлено: 2026-12-22 · Ташкент · ООО «MAERO» (Без НДС) · Ответ команды: 15 минут",
+          "tocTitle": "В этом прайс-листе",
+          "toc": [
+            [
+              "#format-rates",
+              "1. Таблица ставок: метро, автобусы, остановки"
+            ],
+            [
+              "#cost-drivers",
+              "2. 5 факторов итоговой цены"
+            ],
+            [
+              "#scope-split",
+              "3. Состав 15% Open-Book и отдельные расходы"
+            ],
+            [
+              "#worked-example",
+              "4. Учебный расчёт сметы и калькулятор"
+            ],
+            [
+              "#confidence",
+              "5. Гарантии, ограничения и сводка для CFO"
+            ],
+            [
+              "#faq",
+              "6. Частые вопросы о рекламе в транспорте"
+            ]
+          ],
+          "tableSectionTitle": "Стартовые ставки на рекламу в метро, автобусах и на остановках Ташкента",
+          "tableSectionIntro": "Ниже собраны актуальные стартовые ориентиры аренды по транспортной сети Ташкента. Конкретные станции, маршруты и свободные даты фиксируются после брифа за 48 часов.",
+          "tableCaption": "Ориентиры аренды транспортной рекламы в Ташкенте (Без НДС)",
+          "tableHeads": [
+            "Формат",
+            "Стартовая аренда",
+            "Минимальный срок",
+            "Подготовка и монтаж",
+            "Для каких задач подходит"
+          ],
+          "tableRows": [
+            [
+              "Пакеты в метро Ташкента",
+              "от 15 000 000 сум/мес",
+              "от 1 мес.",
+              "Согласование и монтаж до 7 дней (печать отдельно)",
+              "Плотный ежедневный пассажиропоток и частый контакт"
+            ],
+            [
+              "Городские автобусы (борт)",
+              "от 1 430 000 сум/борт в мес.",
+              "от 3 мес.",
+              "Производство и оклейка до 7 дней (отдельно)",
+              "Постоянный динамичный охват нескольких районов"
+            ],
+            [
+              "Остановки и сити-форматы",
+              "от 3 700 000 сум/мес",
+              "от 1 мес.",
+              "Производство до 5 раб. дней (печать отдельно)",
+              "Долгий контакт с пешеходами во время ожидания"
+            ],
+            [
+              "Уличные LED-экраны (доп. слой)",
+              "от 6 800 000 сум/мес",
+              "от 1 мес.",
+              "Без печати; запуск за 1-3 дня",
+              "Быстрое усиление рядом со входами в метро"
+            ],
+            [
+              "Аэропорт Ташкента",
+              "от 22 000 000 сум/мес",
+              "от 1 мес.",
+              "Подготовка до 7 дней (отдельно)",
+              "B2B, банки, туризм и международные бренды"
+            ]
+          ],
+          "driversTitle": "5 факторов, от которых зависит цена рекламы в метро и автобусах",
+          "driversIntro": "Итоговый бюджет меняется в зависимости от линий метро, числа бортов и срока размещения. Перед оплатой проверяйте пять параметров:",
+          "drivers": [
+            [
+              "Линии, станции и маршруты",
+              "Пересадочные узлы метро и центральные автобусные маршруты стоят дороже спальных направлений. Мы привязываем подборку к вашим точкам продаж и районам спроса."
+            ],
+            [
+              "Число бортов и объём пакета",
+              "Базовая аренда одного автобусного борта начинается от 1 430 000 сум/мес. При пакетной закупке на 10-30 и более бортов стоимость контакта снижается."
+            ],
+            [
+              "Минимальный срок размещения",
+              "Брендирование автобусов запускается от 3 месяцев, чтобы оправдать производство и оклейку. Метро и остановки обычно бронируются от 1 месяца."
+            ],
+            [
+              "Печать, плёнка, оклейка и демонтаж",
+              "Лайтбоксы, стикеры в вагонах, виниловая плёнка для автобусов и ночной монтаж всегда рассчитываются отдельной строкой поверх аренды."
+            ],
+            [
+              "Согласование макетов и сроки",
+              "Операторы метро и автопарков проверяют макеты на соответствие техтребованиям и закону о рекламе. Производство и запуск занимают до 7 дней."
+            ]
+          ],
+          "scopeTitle": "Что входит в 15% Open-Book, а что оплачивается отдельно",
+          "includedTitle": "Входит в работу Muna Media (15% Open-Book)",
+          "includedItems": [
+            "Подбор станций метро, автобусных маршрутов и остановок под нужные районы",
+            "Проверка свободных дат, технических условий и актуальных цен у операторов",
+            "Открытая смета с разделением аренды, печати/монтажа и 15% комиссии",
+            "Контроль подготовки макетов под требования каждой конструкции",
+            "Фотоотчёт с датой по каждому забрендированному борту и станции",
+            "Единый договор с ООО «MAERO» (ИНН 310905670, Без НДС) и ЭСФ в Didox"
+          ],
+          "excludedTitle": "Отдельные строки бюджета (по счёту операторов и подрядчиков)",
+          "excludedItems": [
+            "Прямая аренда носителей у операторов метрополитена, автопарков и остановок",
+            "Печать плёнки/баннеров, оклейка автобусов, монтаж и финальный демонтаж",
+            "Разработка креативной концепции с нуля или нестандартные конструкции",
+            "Работа промоутеров и BTL-стойки возле станций метро и остановок",
+            "Внеплановая переклейка или срочная замена макета до конца периода"
+          ],
+          "exampleTitle": "Учебный расчёт сметы: 10 автобусных бортов на 3 месяца + метро (1 мес.)",
+          "exampleNote": "Это иллюстративный расчёт по утверждённым стартовым ставкам для понимания структуры бюджета, а не отчёт по реальному клиенту.",
+          "exampleRows": [
+            [
+              "10 автобусных бортов (1 430 000 сум x 3 мес.)",
+              "42 900 000 сум",
+              false
+            ],
+            [
+              "Пакет в метро Ташкента (1 мес., опционально)",
+              "15 000 000 сум",
+              false
+            ],
+            [
+              "База медиа-аренды (автобусы + метро)",
+              "57 900 000 сум",
+              false
+            ],
+            [
+              "Агентская комиссия (15% Open-Book, ООО «MAERO»)",
+              "8 685 000 сум",
+              false
+            ],
+            [
+              "Печать, плёнка, оклейка и демонтаж",
+              "Отдельной строкой по смете подрядчика",
+              false
+            ],
+            [
+              "Итого медиабаза + комиссия (Без НДС)",
+              "66 585 000 сум",
+              true
+            ]
+          ],
+          "estTitle": "Калькулятор бюджета рекламы в метро и на автобусах",
+          "estIntro": "Введите число бортов или пакетов, срок в месяцах и ставку за 1 единицу, чтобы рассчитать медиабазу и комиссию 15% Open-Book.",
+          "estFields": [
+            [
+              "units",
+              "Количество единиц (борт или пакет)",
+              "10"
+            ],
+            [
+              "months",
+              "Срок (мес.; автобусы от 3)",
+              "3"
+            ],
+            [
+              "rate",
+              "Ставка за 1 единицу в месяц (сум)",
+              "1430000"
+            ],
+            [
+              "prod",
+              "Печать, оклейка и монтаж (сум, опционально)",
+              "0"
+            ]
+          ],
+          "estBtn": "Рассчитать смету",
+          "estInitial": "Введите значения и нажмите «Рассчитать смету».",
+          "confidenceTitle": "Гарантии исполнения и кому формат не подойдёт",
+          "guardrailsTitle": "Контроль до и после оплаты",
+          "guardrails": [
+            "Прозрачность Open-Book: никаких скрытых наценок поверх счетов операторов транспорта.",
+            "До запуска письменно фиксируем список маршрутов, станций и макеты.",
+            "По каждой поверхности сдаём фотоотчёт с датой после монтажа и оклейки.",
+            "Ответ команды за 15 минут, расчёт адресной сметы за 48 часов."
+          ],
+          "disqualifiersTitle": "Кому формат не подходит",
+          "disqualifiers": [
+            "Срочным акциям на 1 неделю – брендирование автобусов запускается минимум на 3 месяца; для короткого флайта лучше подойдут LED-экраны или Telegram.",
+            "Запросам на работу за процент от продаж или прозвон заявок в CRM – закрытие сделок остаётся на стороне клиента.",
+            "Бюджетам без заложенных средств на печать и монтаж – производство всегда оплачивается отдельно от аренды."
+          ],
+          "cfoTitle": "Сводка для руководства и CFO",
+          "cfoDesc": "Скопируйте ключевые ставки на рекламу в метро и автобусах Ташкента вместе с реквизитами ООО «MAERO».",
+          "cfoBtn": "Скопировать сводку",
+          "cfoCopied": "Скопировано – можно вставить в письмо или Telegram руководителю.",
+          "cfoError": "Браузер не разрешил копирование.",
+          "cfoText": "Реклама в метро и на автобусах Ташкента (Muna Media / ООО «MAERO», ИНН 310905670, Без НДС): пакеты в метро от 15 000 000 сум/мес, автобусы от 1 430 000 сум/борт (от 3 мес.), остановки от 3 700 000 сум/мес. Печать и монтаж отдельно. Комиссия: 15% Open-Book. Смета: 48 ч, запуск до 7 дней. Контакт: +998 90 138 13 13 | info@munamedia.me",
+          "faqTitle": "Частые вопросы о ценах на рекламу в метро и автобусах Ташкента",
+          "faq": [
+            [
+              "Сколько стоит реклама в метро Ташкента?",
+              "Пакеты размещения в метро Ташкента начинаются от 15 000 000 сум/мес. Печать и монтаж рассчитываются отдельно, а точная смета по станциям готовится за 48 часов."
+            ],
+            [
+              "Какая цена и минимальный срок рекламы на автобусах?",
+              "Аренда борта городского автобуса начинается от 1 430 000 сум/борт в месяц при минимальном сроке размещения от 3 месяцев. Производство и оклейка идут отдельной строкой."
+            ],
+            [
+              "Сколько стоит размещение на остановках?",
+              "Остановки и сити-форматы начинаются от 3 700 000 сум/мес. Печать и монтаж считаются отдельно, подготовка занимает до 5 рабочих дней."
+            ],
+            [
+              "Сколько времени занимает запуск и оклейка?",
+              "Согласование макетов, печать и монтаж на автобусах или в метро обычно занимают до 7 дней."
+            ],
+            [
+              "От какого юрлица выставляются документы и есть ли НДС?",
+              "Работаем от ООО «MAERO» (ИНН 310905670, Ташкент, ул. Кичик Бешагач, 70), Без НДС. Акты и ЭСФ выставляются через Didox."
+            ]
+          ],
+          "relatedTitle": "Смежные разделы по транспортной и наружной рекламе",
+          "relatedLinks": [
+            [
+              "/ru/metro-ads",
+              "Реклама в метро Ташкента"
+            ],
+            [
+              "/ru/bus-ads",
+              "Реклама на автобусах"
+            ],
+            [
+              "/ru/bus-stop-ads",
+              "Реклама на остановках"
+            ],
+            [
+              "/ru/airport-ads",
+              "Реклама в аэропорту"
+            ],
+            [
+              "/ru/pricing/toshkent-tashqi-reklama-narxlari",
+              "Цены на наружную рекламу в Ташкенте"
+            ],
+            [
+              "/ru/pricing/trc-ichki-reklama-narxlari",
+              "Цены на рекламу в ТРЦ Ташкента"
+            ]
+          ],
+          "closeTitle": "Нужен расчёт маршрутов в метро и автобусах за 48 часов?",
+          "closeText": "Укажите районы, желаемый срок и ориентир бюджета. Проверим доступные пакеты и пришлём открытую смету.",
+          "freshness": "Дата проверки ставок: 2026-12-22. Конкретные станции, маршруты и цены подтверждаются по наличию на момент брифа.",
+          "homeLabel": "Главная",
+          "sectionLabel": "Услуги"
+        }
+      }
+    },
+    {
+      "id": "viloyatlarda-reklama-narxi",
+      "slug": "/pricing/viloyatlarda-reklama-narxi",
+      "estimatorMode": "ooh",
+      "image": {
+        "src": "/assets/pricing/viloyatlarda-reklama-narxi.148df4cd8dea.webp",
+        "width": 1200,
+        "height": 675,
+        "alt": {
+          "uz": "Markaziy shahar atrofida 12 dan ortiq hududiy nuqtalar ko'k chiziqlar bilan bog'langan stilizatsiyalangan O'zbekiston xaritasi chizmasi.",
+          "ru": "Стилизованная изометрическая карта с центральным городом и сетью синих линий, соединяющих региональные точки размещения."
+        },
+        "caption": {
+          "uz": "12 ta asosiy shaharda reklama yagona shartnoma va ochiq smeta asosida muvofiqlashtiriladi.",
+          "ru": "Размещение в 12 ключевых городах координируется по единому договору и открытой смете."
+        }
+      },
+      "locales": {
+        "uz": {
+          "title": "O'zbekiston viloyatlarida reklama xizmatlari narxi – 12 shahar | Muna Media",
+          "description": "O'zbekistonning 12 shahrida reklama narxlari va yagona shartnoma («MAERO» MChJ, QQSsiz): 15% Open-Book komissiya, 48 soatda smeta, 5-10 ish kunida ishga tushirish.",
+          "h1": "O'zbekiston viloyatlarida reklama xizmatlari narxi",
+          "eyebrow": "MUNA MEDIA / HUDUDIY REKLAMA PRAIS-LISTI",
+          "intro": "O'zbekiston viloyatlarida reklama xizmatlari narxi shahar soni, kanal aralashmasi (LED, bilbord, bekat, Telegram) va mahalliy pudratchilar tarifiga qarab 48 soatda yagona smetada hisoblanadi.",
+          "verdictTitle": "Qisqa javob: 12 shahar qamrovi va to'lov modeli",
+          "verdictBody": "Muna Media («MAERO» MChJ, STIR 310905670, QQSsiz) Toshkentdan turib 12 ta asosiy shahar bo'ylab reklama rejalashtiradi va 15% Open-Book komissiyasi bilan ishlaydi. Har bir viloyatdagi bo'sh joy va mahalliy pudratchi narxi brifdan keyin alohida tasdiqlanadi – bizda hududlarda tayyor ofis yoki shaxsiy inventar bor degan asossiz da'vo yo'q.",
+          "primaryCta": "Hududiy smeta olish",
+          "secondaryCta": "Byudjetni hisoblash",
+          "metaLine": "Yangilangan: 2026-12-22 · 12 shahar · «MAERO» MChJ (QQSsiz) · Javob vaqti: 15 daqiqa",
+          "tocTitle": "Sahifa bo'limlari",
+          "toc": [
+            [
+              "#format-rates",
+              "1. Hududiy formatlar va tayanch stavkalar"
+            ],
+            [
+              "#cost-drivers",
+              "2. Viloyat narxini o'zgartiruvchi 5 omil"
+            ],
+            [
+              "#scope-split",
+              "3. 15% Open-Book tarkibi va halol hududiy cheklov"
+            ],
+            [
+              "#worked-example",
+              "4. Shartli smeta misoli va kalkulyator"
+            ],
+            [
+              "#confidence",
+              "5. Kafolatlar, cheklovlar va rahbariyat xulosasi"
+            ],
+            [
+              "#faq",
+              "6. Ko'p beriladigan savollar"
+            ]
+          ],
+          "tableSectionTitle": "O'zbekiston hududlari uchun reklama formatlari va tayanch mo'ljallar",
+          "tableSectionIntro": "Quyida Muna Media tarmog'i bo'yicha tasdiqlangan boshlang'ich stavkalar berilgan. Aniq viloyat markazlari (Samarqand, Buxoro, Namangan, Andijon, Farg'ona, Nukus va boshqalar) bo'yicha yakuniy narx mahalliy operator tasdig'idan so'ng 48 soatda beriladi.",
+          "tableCaption": "Hududiy reklama formatlari va boshlang'ich mo'ljallar (QQSsiz)",
+          "tableHeads": [
+            "Format",
+            "Tayanch narx mo'ljali",
+            "Qamrov hududi",
+            "Tayyorlash muddati",
+            "Qaysi vazifaga mos"
+          ],
+          "tableRows": [
+            [
+              "Ko'cha LED ekranlari",
+              "6 800 000 so'mdan / oy (Toshkent/tarmoq mo'ljali)",
+              "Toshkent va viloyat markazlari (tasdiqlash bilan)",
+              "Chiqish 1-3 kun; moslash 5 ish kunigacha",
+              "Filial ochilishi va tezkor hududiy aksiyalar"
+            ],
+            [
+              "Bekatlar va siti-formatlar",
+              "3 700 000 so'mdan / oy (tarmoq mo'ljali)",
+              "Markaziy ko'chalar (manzilli dastur bilan)",
+              "5 ish kunigacha (bosma alohida)",
+              "Shahar markazidagi do'kon va xizmatlarga oqim"
+            ],
+            [
+              "Shahar avtobuslari (bort)",
+              "1 430 000 so'mdan / bort (3 oydan)",
+              "Yirik shahar marshrutlari (so'rov bo'yicha)",
+              "7 kungacha (bosma va okleyka alohida)",
+              "Bir nechta tumanda uzoq muddatli brend qamrovi"
+            ],
+            [
+              "Telegram hududiy kanallar",
+              "Kanal praisi + 15% Open-Book",
+              "12 ta shahar va viloyat yangiliklar/shahar kanallari",
+              "Standart 5-10 ish kuni; tezkor PR 24 soatdan",
+              "Tez mahalliy qamrov va o'zbek tilidagi aloqa"
+            ],
+            [
+              "Statik bilbordlar va montaj",
+              "Manzilli dastur bo'yicha (viloyat operatori)",
+              "12 ta asosiy shahar va magistrallar",
+              "Smeta 48 soatda; ishga tushirish 5-10 ish kuni",
+              "Kirish yo'llari va gavjum chorrahalarda 24/7 ko'rinish"
+            ]
+          ],
+          "driversTitle": "Viloyatlarda reklama narxini belgilovchi 5 omil",
+          "driversIntro": "Toshkent va boshqa 11 shahar o'rtasida media narx, logistika va ishlab chiqarish xarajatlari farq qiladi. Hududiy smetani rejalashtirishda quyidagilarni inobatga oling:",
+          "drivers": [
+            [
+              "Shaharlar soni va geografiyasi",
+              "Bitta shahar (masalan, Samarqand yoki Farg'ona) bilan 12 shaharni qamrab oluvchi milliy kampaniya logistika va boshqaruv hajmi bo'yicha farq qiladi."
+            ],
+            [
+              "Mahalliy operatorlar mavjudligi",
+              "Viloyatlarda bo'sh bilbord, LED ekran va montaj brigadalari soni mavsumga qarab o'zgaradi. Har bir manzil va narx brifdan keyin to'g'ridan-to'g'ri tekshiriladi."
+            ],
+            [
+              "Til va hududiy moslashtirish",
+              "Farg'ona vodiysi, Buxoro, Samarqand, Nukus va Qarshida o'zbek, rus yoki mahalliy kontekstga mos matn va Telegram kanallari tanlanadi."
+            ],
+            [
+              "Bosma, yetkazib berish va montaj",
+              "Bannerlarni viloyatlarga yetkazish, balandlikda o'rnatish va demontaj ishlari media ijaradan alohida qatorda ko'rsatiladi."
+            ],
+            [
+              "Media-miks va tezkorlik",
+              "OOH + Telegram kombinatsiyasi faqat tashqi reklamaga qaraganda tezroq javob beradi. Shoshilinch PR-joylashtirishlarni 24 soatdan boshlash mumkin."
+            ]
+          ],
+          "scopeTitle": "Yagona shartnomada 15% Open-Book tarkibi va halol hududiy cheklov",
+          "includedTitle": "Muna Media xizmatiga kiradi (15% Open-Book)",
+          "includedItems": [
+            "12 ta shahar bo'yicha (Toshkent, Samarqand, Namangan, Andijon, Buxoro, Farg'ona, Nukus, Qarshi, Qo'qon, Marg'ilon, Termiz, Jizzax) rejalashtirish",
+            "Mahalliy konstruksiya egalari va Telegram kanallar narxlarini yashirin ustamasiz tekshirish",
+            "Barcha viloyatlarni birlashtiruvchi yagona media-reja va ochiq smeta (48 soatda)",
+            "O'zbek va rus tillaridagi maket hamda postlarni texnik talablarga moslash",
+            "O'rnatish va nashrlar bo'yicha fotosuratlar va havolalar asosidagi umumiy hisobot",
+            "«MAERO» MChJ (STIR 310905670, QQSsiz) bilan yagona shartnoma va Didox EHF"
+          ],
+          "excludedTitle": "Alohida qatorda va muhim cheklovlar",
+          "excludedItems": [
+            "Mahalliy operatorlar va kanal egalariga to'lanadigan bevosita ijara/joylashtirish haqi",
+            "Banner bosish, hududga yetkazib berish (logistika), montaj va demontaj xarajatlari",
+            "Viloyatda joyida suratga olish, BTL-promouterlar va tadbir o'tkazish smetasi",
+            "Halol chegaralar: hududiy rejalashtirish masofadan olib boriladi; har bir shaharda doimiy ofisimiz yoki band qilingan tayyor inventarimiz borligi haqida va'da berilmaydi."
+          ],
+          "exampleTitle": "Shartli smeta misoli: 3 ta hududiy shaharda aralash kampaniya (o'quv hisobi)",
+          "exampleNote": "Bu real mijoz keysi emas, balki viloyat kampaniyasining budjet tarkibini ko'rsatuvchi shartli hisobdir (real narxlar shahar operatoridan tasdiqlanadi).",
+          "exampleRows": [
+            [
+              "3 ta LED ekran mo'ljali (3 x 6 800 000 so'm, 1 oy)",
+              "20 400 000 so'm",
+              false
+            ],
+            [
+              "Shahar Telegram kanallarida posevlar (3 ta shahar)",
+              "15 000 000 so'm",
+              false
+            ],
+            [
+              "Jami media baza (OOH + Telegram)",
+              "35 400 000 so'm",
+              false
+            ],
+            [
+              "Agentlik komissiyasi (15% Open-Book, «MAERO» MChJ)",
+              "5 310 000 so'm",
+              false
+            ],
+            [
+              "Bosma, logistika va montaj (agar statika bo'lsa)",
+              "Pudratchi smetasiga ko'ra alohida qatorda",
+              false
+            ],
+            [
+              "Jami media + agentlik komissiyasi (QQSsiz)",
+              "40 710 000 so'm",
+              true
+            ]
+          ],
+          "estTitle": "Hududiy reklama byudjet kalkulyatori",
+          "estIntro": "Shahar yoki nuqtalar soni, muddat (oy) va 1 ta nuqtaning taxminiy stavkasini kiriting. Kalkulyator media baza va 15% Open-Book komissiyasini hisoblaydi.",
+          "estFields": [
+            [
+              "units",
+              "Shahar / reklama nuqtalari soni",
+              "3"
+            ],
+            [
+              "months",
+              "Muddat (oy)",
+              "1"
+            ],
+            [
+              "rate",
+              "1 ta nuqta oylik mo'ljali (so'm)",
+              "6800000"
+            ],
+            [
+              "prod",
+              "Bosma, logistika va montaj (so'm, ixtiyoriy)",
+              "0"
+            ]
+          ],
+          "estBtn": "Smetani hisoblash",
+          "estInitial": "Qiymatlarni kiritib «Smetani hisoblash» tugmasini bosing.",
+          "confidenceTitle": "Ishonch qoidalari va kimga mos kelmasligi",
+          "guardrailsTitle": "Viloyat kampaniyasida nazorat",
+          "guardrails": [
+            "Yagona shartnoma va bitta hisobot: 12 ta alohida pudratchi bilan yozishishga hojat qolmaydi.",
+            "Open-Book 15%: mahalliy operatorlarning haqiqiy hisobi mijozga ochiq ko'rsatiladi.",
+            "Har bir shahar bo'yicha to'lovdan oldin manzil, surat va chiqish sanasi tasdiqlanadi.",
+            "Yakuniy smeta 48 soatda; jamoa javobi 15 daqiqa ichida."
+          ],
+          "disqualifiersTitle": "Bu format kimlarga mos kelmaydi",
+          "disqualifiers": [
+            "Alohida viloyatlarda darhol mijoz qo'ng'iroqlarini yopadigan sotuv bo'limi izlayotgan kompaniyalarga – Muna Media reklama va hisobotga javob beradi, sotuv CRM mijozda qoladi.",
+            "Brifsiz va hudud tanlamasdan qat'iy narx talab qiluvchi so'rovlarga – viloyat inventari so'rov bo'yicha tekshiriladi.",
+            "Faqat oflayn shahar ofisi bilan joyida uchrashishni shart qiladigan loyihalarga – rejalashtirish Toshkentdan masofadan boshqariladi."
+          ],
+          "cfoTitle": "Rahbariyat yoki moliya bo'limi uchun tayyor xulosa",
+          "cfoDesc": "12 shahar bo'yicha reklama shartlari, Open-Book 15% va «MAERO» MChJ rekvizitlarini bir bosishda nusxalab oling.",
+          "cfoBtn": "Xulosani nusxalash",
+          "cfoCopied": "Nusxalandi – rahbariyatga yuborishingiz mumkin.",
+          "cfoError": "Brauzer nusxalashga ruxsat bermadi.",
+          "cfoText": "O'zbekiston viloyatlarida reklama (Muna Media / «MAERO» MChJ, STIR 310905670, QQSsiz): 12 ta asosiy shaharda yagona shartnoma (Toshkent, Samarqand, Buxoro, Namangan, Andijon, Farg'ona, Nukus, Qarshi, Qo'qon, Marg'ilon, Termiz, Jizzax). Model: 15% Open-Book (bosma, logistika va montaj alohida). Tayanch mo'ljal: LED 6 800 000 so'm/oydan, bekat 3 700 000 so'mdan. Smeta: 48 soat. Aloqa: +998 90 138 13 13 | info@munamedia.me",
+          "faqTitle": "Viloyatlarda reklama narxlari bo'yicha savollar",
+          "faq": [
+            [
+              "O'zbekistonning qaysi shaharlarida reklama rejalashtirasiz?",
+              "12 ta asosiy shahar bo'yicha media-reja tuzamiz: Toshkent, Samarqand, Namangan, Andijon, Buxoro, Farg'ona, Nukus, Qarshi, Qo'qon, Marg'ilon, Termiz va Jizzax. Har bir shahar inventari brifdan keyin tasdiqlanadi."
+            ],
+            [
+              "Viloyatlardagi narxlar Toshkentnikidan farq qiladimi?",
+              "Ha. Mahalliy operator stavkasi, bo'sh joylar soni, logistika va montaj xarajatlari har bir viloyatda alohida. Biz 48 soat ichida barcha shaharlar kesimida ochiq smeta tayyorlaymiz."
+            ],
+            [
+              "Viloyatlarda Muna Media filiallari bormi?",
+              "Yo'q. Biz media-reja, matn, pudratchi nazorati va hisobotni Toshkentdan masofadan boshqaramiz. Joyida montaj yoki suratga olish uchun tekshirilgan mahalliy pudratchilar jalb qilinadi."
+            ],
+            [
+              "Bir nechta shaharni bitta shartnoma bilan to'lash mumkinmi?",
+              "Ha. Barcha shaharlar va kanallar «MAERO» MChJ (STIR 310905670, QQSsiz) orqali bitta shartnoma va Didox EHF hujjatlari bilan yopiladi."
+            ],
+            [
+              "Viloyat kampaniyasini necha kunda ishga tushirish mumkin?",
+              "Standart OOH va aralash kampaniya 5-10 ish kunida ishga tushadi. Hududiy Telegram kanallaridagi tezkor PR-joylashtirishlarni esa 24 soatdan boshlash mumkin."
+            ]
+          ],
+          "relatedTitle": "Shaharlar va hududiy reklama bo'yicha sahifalar",
+          "relatedLinks": [
+            [
+              "/shaharlar",
+              "Barcha shaharlar katalogi"
+            ],
+            [
+              "/shaharlar/samarqand",
+              "Samarqandda reklama rejasi"
+            ],
+            [
+              "/shaharlar/buxoro",
+              "Buxoroda reklama rejasi"
+            ],
+            [
+              "/shaharlar/fargona",
+              "Farg'onada reklama rejasi"
+            ],
+            [
+              "/shaharlar/namangan",
+              "Namanganda reklama rejasi"
+            ],
+            [
+              "/pricing/toshkent-tashqi-reklama-narxlari",
+              "Toshkent tashqi reklama narxlari"
+            ],
+            [
+              "/pricing/telegram-reklama-narxlari",
+              "Telegram reklama narxlari"
+            ]
+          ],
+          "closeTitle": "12 ta shahar bo'yicha yagona smeta kerakmi?",
+          "closeText": "Kerakli shaharlar, format (OOH, Telegram, kompleks) va muddatni yozing. 48 soat ichida ochiq narxlar bilan hududiy reja yuboramiz.",
+          "freshness": "Ma'lumotlar tekshirilgan sana: 2026-12-22. Viloyatlardagi mavjud inventar va mahalliy pudratchi narxlari brifdan keyin tasdiqlanadi.",
+          "homeLabel": "Bosh sahifa",
+          "sectionLabel": "Xizmatlar"
+        },
+        "ru": {
+          "title": "Стоимость рекламы в регионах Узбекистана (12 городов) – 2026 | Muna Media",
+          "description": "Стоимость рекламы в 12 городах Узбекистана по единому договору (ООО «MAERO», Без НДС): модель 15% Open-Book, смета за 48 часов, запуск 5-10 рабочих дней.",
+          "h1": "Стоимость рекламы в регионах Узбекистана: 12 городов",
+          "eyebrow": "MUNA MEDIA / ПРАЙС НА РЕГИОНАЛЬНУЮ РЕКЛАМУ",
+          "intro": "Стоимость рекламы в регионах Узбекистана рассчитывается по числу городов, миксу каналов (LED, билборды, остановки, Telegram) и актуальным тарифам местных операторов – единую смету собираем за 48 часов.",
+          "verdictTitle": "Короткий ответ: 12 городов и прозрачная смета",
+          "verdictBody": "Muna Media (ООО «MAERO», ИНН 310905670, Без НДС) координирует кампании в 12 ключевых городах Узбекистана из Ташкента по модели 15% Open-Book. Свободный инвентарь и цены местных подрядчиков подтверждаются по каждому запросу: мы честно не заявляем о собственных офисах или складе щитов в регионах.",
+          "primaryCta": "Получить региональную смету",
+          "secondaryCta": "Рассчитать бюджет",
+          "metaLine": "Обновлено: 2026-12-22 · 12 городов · ООО «MAERO» (Без НДС) · Ответ команды: 15 минут",
+          "tocTitle": "В этом материале",
+          "toc": [
+            [
+              "#format-rates",
+              "1. Форматы и базовые ориентиры ставок"
+            ],
+            [
+              "#cost-drivers",
+              "2. 5 факторов региональной сметы"
+            ],
+            [
+              "#scope-split",
+              "3. Состав 15% Open-Book и честные границы"
+            ],
+            [
+              "#worked-example",
+              "4. Учебный расчёт и калькулятор бюджета"
+            ],
+            [
+              "#confidence",
+              "5. Гарантии, ограничения и сводка для CFO"
+            ],
+            [
+              "#faq",
+              "6. Частые вопросы о рекламе в регионах"
+            ]
+          ],
+          "tableSectionTitle": "Форматы и стартовые ориентиры для кампаний по регионам Узбекистана",
+          "tableSectionIntro": "Ниже указаны базовые ориентиры по сети Muna Media. Точная стоимость в Самарканде, Бухаре, Намангане, Андижане, Фергане, Нукусе и других городах подтверждается у операторов за 48 часов после брифа.",
+          "tableCaption": "Ориентиры регионального размещения (Без НДС)",
+          "tableHeads": [
+            "Формат",
+            "Базовый ориентир",
+            "География",
+            "Срок запуска",
+            "Для каких задач подходит"
+          ],
+          "tableRows": [
+            [
+              "Уличные LED-экраны",
+              "от 6 800 000 сум/мес (ориентир сети/Ташкента)",
+              "Ташкент и обл. центры (по наличию)",
+              "1-3 дня; адаптация ролика до 5 раб. дней",
+              "Открытия филиалов и быстрые акции"
+            ],
+            [
+              "Остановки и сити-форматы",
+              "от 3 700 000 сум/мес (ориентир сети)",
+              "Центральные улицы по адресной программе",
+              "до 5 раб. дней (печать отдельно)",
+              "Трафик к магазинам и точкам продаж"
+            ],
+            [
+              "Городские автобусы (борт)",
+              "от 1 430 000 сум/борт (от 3 мес.)",
+              "Крупные города (по запросу)",
+              "до 7 дней (печать и оклейка отдельно)",
+              "Длительный охват нескольких районов"
+            ],
+            [
+              "Региональные Telegram-каналы",
+              "Прайс каналов + 15% Open-Book",
+              "Городские и областные каналы (12 городов)",
+              "5-10 раб. дней; срочный PR от 24 часов",
+              "Быстрый локальный охват на UZ/RU"
+            ],
+            [
+              "Статичные билборды и монтаж",
+              "По адресной программе местного оператора",
+              "12 ключевых городов и трассы",
+              "Смета 48 ч; запуск 5-10 раб. дней",
+              "24/7 присутствие на въездах и магистралях"
+            ]
+          ],
+          "driversTitle": "5 факторов, от которых зависит цена в регионах Узбекистана",
+          "driversIntro": "Итоговая смета между Ташкентом и региональными центрами отличается по аренде, логистике и производству. Проверяйте пять параметров:",
+          "drivers": [
+            [
+              "Число городов и масштаб сети",
+              "Локальный запуск в одном городе (например, Самарканд или Фергана) и национальный флайт на 12 городов различаются по объёму координации и отчётности."
+            ],
+            [
+              "Наличие местного инвентаря",
+              "В регионах число свободных щитов, LED-экранов и монтажных бригад зависит от сезона. Каждую точку и ставку проверяем перед оплатой."
+            ],
+            [
+              "Язык и локальная адаптация",
+              "Для Долины, Бухары, Самарканда, Нукуса и Карши подбираем тексты и каналы с учётом преобладающего языка и локальной повестки."
+            ],
+            [
+              "Печать, доставка и монтаж",
+              "Тиражирование баннеров, логистика в область, высотный монтаж и демонтаж всегда выделяются отдельными строками от аренды."
+            ],
+            [
+              "Микс каналов и срочность",
+              "Связка OOH + городские Telegram-каналы ускоряет отклик. Срочные PR-посевы запускаются от 24 часов."
+            ]
+          ],
+          "scopeTitle": "Что входит в 15% Open-Book по единому договору и честные границы",
+          "includedTitle": "Входит в работу Muna Media (15% Open-Book)",
+          "includedItems": [
+            "Медиапланирование по 12 городам (Ташкент, Самарканд, Наманган, Андижан, Бухара, Фергана, Нукус, Карши, Коканд, Маргилан, Термез, Джизак)",
+            "Проверка реальных ставок местных операторов и админов Telegram без скрытых наценок",
+            "Сводная открытая смета по всем городам за 48 часов",
+            "Проверка и адаптация макетов и постов на UZ и RU языках",
+            "Единый отчёт с фото монтажа, ссылками на посты и охватами",
+            "Один договор с ООО «MAERO» (ИНН 310905670, Без НДС) и ЭСФ в Didox"
+          ],
+          "excludedTitle": "Отдельные строки бюджета и честные ограничения",
+          "excludedItems": [
+            "Прямые счета владельцев конструкций и администраторов Telegram-каналов",
+            "Печать, логистика баннеров в регионы, монтаж и демонтаж",
+            "Местная съёмка, промоутеры, BTL и организация мероприятий на местах",
+            "Прозрачная граница: координация ведётся дистанционно из Ташкента; наличие собственных региональных офисов или готовых выкупленных конструкций не заявляется."
+          ],
+          "exampleTitle": "Учебный расчёт сметы: запуск в 3 регионах (ориентир)",
+          "exampleNote": "Это иллюстративный пример распределения бюджета, а не отчёт по завершённой кампании (точные региональные ставки подтверждаются после брифа).",
+          "exampleRows": [
+            [
+              "3 LED-экрана (ориентир 3 x 6 800 000 сум, 1 мес.)",
+              "20 400 000 сум",
+              false
+            ],
+            [
+              "Посевы в городских Telegram-каналах (3 города)",
+              "15 000 000 сум",
+              false
+            ],
+            [
+              "Итого медиабаза (OOH + Telegram)",
+              "35 400 000 сум",
+              false
+            ],
+            [
+              "Агентская комиссия (15% Open-Book, ООО «MAERO»)",
+              "5 310 000 сум",
+              false
+            ],
+            [
+              "Печать, логистика и монтаж (для статики)",
+              "Отдельной строкой по смете подрядчика",
+              false
+            ],
+            [
+              "Итого медиабаза + комиссия (Без НДС)",
+              "40 710 000 сум",
+              true
+            ]
+          ],
+          "estTitle": "Калькулятор бюджета региональной кампании",
+          "estIntro": "Укажите число городов или поверхностей, срок (мес.) и ориентир ставки за 1 точку, чтобы рассчитать медиабазу и 15% Open-Book.",
+          "estFields": [
+            [
+              "units",
+              "Количество городов / точек",
+              "3"
+            ],
+            [
+              "months",
+              "Срок размещения (мес.)",
+              "1"
+            ],
+            [
+              "rate",
+              "Ориентир за 1 точку в месяц (сум)",
+              "6800000"
+            ],
+            [
+              "prod",
+              "Печать, логистика и монтаж (сум, опционально)",
+              "0"
+            ]
+          ],
+          "estBtn": "Рассчитать смету",
+          "estInitial": "Введите значения и нажмите «Рассчитать смету».",
+          "confidenceTitle": "Гарантии и кому формат не подойдёт",
+          "guardrailsTitle": "Контроль по всем городам",
+          "guardrails": [
+            "Единый договор и сводный отчёт вместо переписки с десятком разных подрядчиков.",
+            "Модель 15% Open-Book: открытые счета местных операторов без скрытых накруток.",
+            "До оплаты подтверждаем адрес, фото и график выходов по каждому городу.",
+            "Смета за 48 часов, ответ команды за 15 минут."
+          ],
+          "disqualifiersTitle": "Кому формат не подходит",
+          "disqualifiers": [
+            "Компаниям, ожидающим работу отдела продаж или обработку заявок в CRM – Muna Media отвечает за маркетинг и размещения, закрытие продаж остаётся у клиента.",
+            "Запросам на фиксированный прайс без списка городов и брифа – региональный инвентарь проверяется под каждую задачу.",
+            "Проектам, которым обязателен локальный офис агентства в каждом областном центре – координация идёт из Ташкента."
+          ],
+          "cfoTitle": "Сводка для руководства и CFO",
+          "cfoDesc": "Скопируйте условия единого регионального размещения и реквизиты ООО «MAERO» одним кликом.",
+          "cfoBtn": "Скопировать сводку",
+          "cfoCopied": "Скопировано – можно вставить в письмо или Telegram руководителю.",
+          "cfoError": "Браузер не разрешил копирование.",
+          "cfoText": "Региональная реклама в Узбекистане (Muna Media / ООО «MAERO», ИНН 310905670, Без НДС): координация 12 городов по единому договору (Ташкент, Самарканд, Бухара, Наманган, Андижан, Фергана, Нукус, Карши, Коканд, Маргилан, Термез, Джизак). Комиссия: 15% Open-Book (печать, логистика и монтаж отдельно). Смета за 48 ч. Контакт: +998 90 138 13 13 | info@munamedia.me",
+          "faqTitle": "Частые вопросы о стоимости рекламы в регионах Узбекистана",
+          "faq": [
+            [
+              "В каких городах Узбекистана вы ведёте планирование?",
+              "Планируем кампании по 12 ключевым городам: Ташкент, Самарканд, Наманган, Андижан, Бухара, Фергана, Нукус, Карши, Коканд, Маргилан, Термез и Джизак. Инвентарь подтверждается после брифа."
+            ],
+            [
+              "Отличаются ли цены в регионах от Ташкента?",
+              "Да, ставки зависят от местного оператора, свободных поверхностей, доставки баннеров и монтажа. За 48 часов собираем открытую смету в разрезе каждого города."
+            ],
+            [
+              "Есть ли у Muna Media свои офисы в регионах?",
+              "Нет, управление медиапланом, текстами и отчётностью идёт дистанционно из Ташкента. Для монтажа и съёмок на местах отдельно проверяются местные подрядчики."
+            ],
+            [
+              "Можно ли оплатить все города по одному договору?",
+              "Да. Все города и каналы закрываются единым договором с ООО «MAERO» (ИНН 310905670, Без НДС) и ЭСФ через Didox."
+            ],
+            [
+              "Как быстро запускается региональная кампания?",
+              "Стандартное размещение OOH и комбинированный запуск занимают 5-10 рабочих дней. Срочные посевы в городских Telegram-каналах возможны от 24 часов."
+            ]
+          ],
+          "relatedTitle": "Страницы по городам и региональной рекламе",
+          "relatedLinks": [
+            [
+              "/ru/shaharlar",
+              "Каталог всех городов"
+            ],
+            [
+              "/ru/shaharlar/samarqand",
+              "План рекламы: Самарканд"
+            ],
+            [
+              "/ru/shaharlar/buxoro",
+              "План рекламы: Бухара"
+            ],
+            [
+              "/ru/shaharlar/fargona",
+              "План рекламы: Фергана"
+            ],
+            [
+              "/ru/shaharlar/namangan",
+              "План рекламы: Наманган"
+            ],
+            [
+              "/ru/pricing/toshkent-tashqi-reklama-narxlari",
+              "Цены на наружную рекламу в Ташкенте"
+            ],
+            [
+              "/ru/pricing/telegram-reklama-narxlari",
+              "Цены на рекламу в Telegram"
+            ]
+          ],
+          "closeTitle": "Нужна единая смета на 12 городов за 48 часов?",
+          "closeText": "Укажите список городов, форматы (OOH, Telegram, комплекс) и срок. Проверим наличие и пришлём открытую смету.",
+          "freshness": "Дата проверки условий: 2026-12-22. Наличие конструкций и цены местных подрядчиков подтверждаются после брифа.",
+          "homeLabel": "Главная",
+          "sectionLabel": "Услуги"
+        }
+      }
+    },
+    {
+      "id": "trc-ichki-reklama-narxlari",
+      "slug": "/pricing/trc-ichki-reklama-narxlari",
+      "estimatorMode": "ooh",
+      "image": {
+        "src": "/assets/pricing/trc-ichki-reklama-narxlari.e56d99363691.webp",
+        "width": 1200,
+        "height": 675,
+        "alt": {
+          "uz": "Zamonaviy ko'p qavatli savdo markazi atriumida osilgan katta ko'k raqamli LED ekran va vertikal indoor totemlarni ko'rsatuvchi grafik chizma.",
+          "ru": "Графическая иллюстрация многоуровневого торгового центра с подвесным синим LED-экраном в атриуме и вертикальными indoor-тотемами."
+        },
+        "caption": {
+          "uz": "Savdo markazlaridagi atrium LED ekranlari, totemlar va eskalator zonalari xaridor yo'liga qarab bir smetada jamlanadi.",
+          "ru": "Атриумные LED-экраны, вертикальные тотемы и зоны эскалаторов в ТРЦ планируются по пути покупателя в единой смете."
+        }
+      },
+      "locales": {
+        "uz": {
+          "title": "Savdo markazlarida (TRC) ichki reklama narxlari Toshkent – 2026 | Muna Media",
+          "description": "Toshkent savdo markazlari (TRC) va indoor ekranlarda reklama narxlari oyiga 12 000 000 so'mdan. 15% Open-Book («MAERO» MChJ, QQSsiz), tayyorlash 5 ish kunigacha.",
+          "h1": "Savdo markazlarida (TRC) ichki reklama narxlari",
+          "eyebrow": "MUNA MEDIA / TRC VA INDOOR PRAIS-LISTI",
+          "intro": "Toshkent savdo markazlari (TRC) va indoor ekranlarda reklama ijarasi oyiga 12 000 000 so'mdan boshlanadi. Yakuniy summa ekran turi, qavat, joylashuv va chop etish/montaj hajmiga bog'liq.",
+          "verdictTitle": "Qisqa javob: stavka, muddat va komissiya",
+          "verdictBody": "Muna Media («MAERO» MChJ, STIR 310905670, QQSsiz) 15% Open-Book komissiya modeli bilan ishlaydi: TRC operatorining haqiqiy narxi alohida ko'rsatiladi. Tayyorlash muddati 5 ish kunigacha, kampaniyani ishga tushirish 5-10 ish kuni. Manzilli smeta 48 soat ichida yuboriladi.",
+          "primaryCta": "TRC joylashuvlarini olish",
+          "secondaryCta": "Byudjetni hisoblash",
+          "metaLine": "Yangilangan: 2026-12-22 · Toshkent · «MAERO» MChJ (QQSsiz) · Javob vaqti: 15 daqiqa",
+          "tocTitle": "Sahifa bo'limlari",
+          "toc": [
+            [
+              "#format-rates",
+              "1. TRC va indoor formatlar narx jadvali"
+            ],
+            [
+              "#cost-drivers",
+              "2. Narxga ta'sir qiluvchi 5 omil"
+            ],
+            [
+              "#scope-split",
+              "3. 15% Open-Book tarkibi va alohida xarajatlar"
+            ],
+            [
+              "#worked-example",
+              "4. Shartli smeta misoli va kalkulyator"
+            ],
+            [
+              "#confidence",
+              "5. Kafolatlar, cheklovlar va rahbariyat xulosasi"
+            ],
+            [
+              "#faq",
+              "6. Ko'p beriladigan savollar"
+            ]
+          ],
+          "tableSectionTitle": "Savdo markazlari (TRC) va yaqin formatlar: boshlang'ich stavkalar",
+          "tableSectionIntro": "Quyidagi jadvalda Toshkent savdo markazlari hamda unga tutash tashqi va BTL formatlarining amaldagi boshlang'ich mo'ljallari keltirilgan. Aniq TRC va bo'sh sanalar brifdan keyin 48 soatda tasdiqlanadi.",
+          "tableCaption": "Savdo markazlari va indoor reklama narxlari (ijara mo'ljali, QQSsiz)",
+          "tableHeads": [
+            "Format",
+            "Boshlang'ich narx",
+            "Tayyorlash muddati",
+            "Bosma va montaj",
+            "Qaysi vazifaga mos"
+          ],
+          "tableRows": [
+            [
+              "TRC va indoor ekranlar",
+              "12 000 000 so'mdan / oy",
+              "5 ish kunigacha; chiqish 5-10 ish kuni",
+              "Formatga qarab alohida qatorda",
+              "Xarid qarori qabul qilinadigan hududda ko'rinish"
+            ],
+            [
+              "Ko'cha LED ekranlari (TRC kirishi)",
+              "6 800 000 so'mdan / oy",
+              "Moslash 5 ish kunigacha; chiqish 1-3 kun",
+              "Kerak emas (raqamli fayl)",
+              "Savdo markazi tashqarisidan oqim jalb qilish"
+            ],
+            [
+              "Mediafasadlar (katta format)",
+              "10 700 000 so'mdan / oy",
+              "5 ish kunigacha; chiqish 1-3 kun",
+              "Kerak emas (raqamli fayl)",
+              "Magistralda keng qamrovli brend namoyishi"
+            ],
+            [
+              "Bekatlar (TRC yaqinida)",
+              "3 700 000 so'mdan / oy",
+              "5 ish kunigacha",
+              "Alohida qatorda hisoblanadi",
+              "Piyodalar oqimini do'konga yo'naltirish"
+            ],
+            [
+              "BTL-faollashtirish va ochilish (qo'shimcha)",
+              "$4 000 dan (~48 mln so'm)",
+              "Brif va ssenariy bo'yicha",
+              "Alohida smeta bilan",
+              "Mahsulot taqdimoti, degustatsiya va sovrinli aksiyalar"
+            ]
+          ],
+          "driversTitle": "TRC ichida reklama narxini belgilovchi 5 omil",
+          "driversIntro": "Bir savdo markazidagi atrium ekrani va ikkinchi qavatdagi oddiy pilon bir xil baholanmaydi. Xarid oldidan beshta mezonni solishtiring:",
+          "drivers": [
+            [
+              "TRC toifasi va kunlik tashrif",
+              "Markaziy oilaviy va flagman savdo markazlarida haftalik oqim yuqori bo'lgani uchun ijara stavkalari tuman savdo markazlaridan balandroq."
+            ],
+            [
+              "Ekran va konstruksiya turi",
+              "Katta osma atrium LED ekranlari, vertikal raqamli totemlar, eskalator yonidagi stikerlar va liftni brendlash bir-biridan alohida tariflanadi."
+            ],
+            [
+              "Qavat va xaridor yo'nalishi",
+              "Asosiy kirish, fudkort va gipermarket kassa zonalariga yaqin nuqtalarda aloqa chastotasi yuqori."
+            ],
+            [
+              "Video moslash va ishlab chiqarish",
+              "Raqamli indoor ekranlarda chop etish kerak emas, lekin videorolikni har bir ekran piksel o'lchamiga moslash 5 ish kunigacha vaqt oladi. Statik bannerlarda bosma va montaj alohida to'lanadi."
+            ],
+            [
+              "Qo'shimcha BTL va promouterlar",
+              "Agar ekranlarga qo'shimcha ravishda stend qurish yoki promouterlar ishi kerak bo'lsa, ular alohida BTL smetasida hisoblanadi (tadbir/BTL mo'ljali $4 000 dan)."
+            ]
+          ],
+          "scopeTitle": "15% Open-Book tarkibi va alohida qatorlar",
+          "includedTitle": "Muna Media xizmatiga kiradi (15% Open-Book)",
+          "includedItems": [
+            "Auditoriya va do'kon joylashuviga mos TRC va indoor nuqtalar ro'yxatini tuzish",
+            "Operatorlardan mavjud sanalar, narx va texnik cheklovlarni tekshirish",
+            "Ijara, ishlab chiqarish va 15% komissiya ajratilgan ochiq smeta",
+            "Video/maketlarni savdo markazi ma'muriyati talablariga muvofiq tekshirish",
+            "O'rnatishdan keyingi foto/video hisobot va chiqish tasdig'i",
+            "«MAERO» MChJ (STIR 310905670, QQSsiz) orqali yagona shartnoma va Didox EHF"
+          ],
+          "excludedTitle": "Alohida qatorda to'lanadi (operator/pudratchi hisobi bo'yicha)",
+          "excludedItems": [
+            "Savdo markazi operatoriga to'lanadigan bevosita ijara haqi",
+            "Statik konstruksiyalarni bosish, karkas tayyorlash, tungi montaj va demontaj",
+            "Noldan 3D-rolik, video suratga olish yoki kreativ dizayn yaratish",
+            "Atriumda promo-stend qurish, mebel ijarasi va promouterlar xizmati",
+            "Savdo markazi qoidalariga ko'ra qo'shimcha tungi kirish yoki xavfsizlik xarajatlari"
+          ],
+          "exampleTitle": "Shartli smeta misoli: 2 ta TRC indoor nuqtasi (1 oy, o'quv hisobi)",
+          "exampleNote": "Bu real mijoz keysi emas, balki tasdiqlangan boshlang'ich stavka asosida byudjet tuzilishini tushunish uchun shartli hisobdir.",
+          "exampleRows": [
+            [
+              "2 ta TRC indoor joylashuvi (12 000 000 so'm x 2)",
+              "24 000 000 so'm",
+              false
+            ],
+            [
+              "Kirish qismida 1 ta ko'cha LED ekrani (ixtiyoriy)",
+              "6 800 000 so'm",
+              false
+            ],
+            [
+              "Jami media ijara bazasi (indoor + tashqi)",
+              "30 800 000 so'm",
+              false
+            ],
+            [
+              "Agentlik komissiyasi (15% Open-Book, «MAERO» MChJ)",
+              "4 620 000 so'm",
+              false
+            ],
+            [
+              "Statik bosma, montaj yoki promo-stend",
+              "Pudratchi smetasiga ko'ra alohida qatorda",
+              false
+            ],
+            [
+              "Jami media + agentlik komissiyasi (QQSsiz)",
+              "35 420 000 so'm",
+              true
+            ]
+          ],
+          "estTitle": "TRC va indoor reklama byudjet kalkulyatori",
+          "estIntro": "Savdo markazi nuqtalari soni, muddat (oy) va 1 ta nuqta stavkasini kiriting. Kalkulyator media baza va 15% Open-Book komissiyasini hisoblaydi.",
+          "estFields": [
+            [
+              "units",
+              "TRC / indoor nuqtalari soni",
+              "2"
+            ],
+            [
+              "months",
+              "Muddat (oy)",
+              "1"
+            ],
+            [
+              "rate",
+              "1 ta nuqta oylik narxi (so'm)",
+              "12000000"
+            ],
+            [
+              "prod",
+              "Bosma, montaj yoki BTL (so'm, ixtiyoriy)",
+              "0"
+            ]
+          ],
+          "estBtn": "Smetani hisoblash",
+          "estInitial": "Qiymatlarni kiritib «Smetani hisoblash» tugmasini bosing.",
+          "confidenceTitle": "Ishonch qoidalari va kimga mos kelmasligi",
+          "guardrailsTitle": "Buyurtmadan oldingi va keyingi nazorat",
+          "guardrails": [
+            "Ochiq model (15% Open-Book): TRC operatorlari narxiga yashirin ustama qo'yilmaydi.",
+            "To'lovdan oldin qavat, joylashuv fotosurati va chiqish grafigi kelishiladi.",
+            "O'rnatishdan keyin foto/video hisobot taqdim etiladi.",
+            "Manzilli smeta 48 soatda, jamoa javobi 15 daqiqada."
+          ],
+          "disqualifiersTitle": "Bu format kimlarga mos kelmaydi",
+          "disqualifiers": [
+            "Faqat onlayn-sotuvga yo'naltirilgan va budjeti 10 mln so'mdan kam loyihalarga – bunday holda qidiruv reklamasi yoki Telegram samaraliroq.",
+            "Ish haqi sifatida sotuvdan foiz taklif qiladigan so'rovlarga – Muna Media reklama va hisobotni olib boradi, sotuv mijoz tomonida.",
+            "Aniq ochilish sanasi yoki do'kon lokatsiyasi belgilanmagan BTL-loyihalarga – avval brif va muddat kelishiladi."
+          ],
+          "cfoTitle": "Rahbariyat yoki moliya bo'limi uchun tayyor xulosa",
+          "cfoDesc": "Toshkent TRC indoor reklamasi stavkalari va «MAERO» MChJ rekvizitlarini bir bosishda nusxalab oling.",
+          "cfoBtn": "Xulosani nusxalash",
+          "cfoCopied": "Nusxalandi – ichki chat yoki xatga joylashtirishingiz mumkin.",
+          "cfoError": "Brauzer nusxalashga ruxsat bermadi.",
+          "cfoText": "Toshkent savdo markazlari (TRC) va indoor reklamasi (Muna Media / «MAERO» MChJ, STIR 310905670, QQSsiz): indoor ekranlar va TRC joylashuvi oyiga 12 000 000 so'mdan (tayyorlash 5 ish kunigacha, chiqish 5-10 ish kuni). Bosma va montaj alohida qatorda. Komissiya: 15% Open-Book. Smeta: 48 soat. Aloqa: +998 90 138 13 13 | info@munamedia.me",
+          "faqTitle": "Savdo markazlarida (TRC) reklama narxlari bo'yicha savollar",
+          "faq": [
+            [
+              "Toshkent savdo markazlarida reklama qancha turadi?",
+              "TRC va indoor ekranlarda joylashish oyiga 12 000 000 so'mdan boshlanadi (bosma va montaj alohida qatorda). Aniq summa savdo markazi va formatga qarab 48 soat ichida beriladi."
+            ],
+            [
+              "Indoor LED ekranlarda chop etish xarajati bormi?",
+              "Yo'q, raqamli ekranlarda chop etish bo'lmaydi. Faqat rolikni ekran texnik o'lchamlariga moslash talab etiladi (5 ish kunigacha)."
+            ],
+            [
+              "TRC ichida promouterlar va degustatsiya ham tashkil qila olasizmi?",
+              "Ha. BTL-faollashtirishlar va ochilish tadbirlari alohida smeta bo'yicha ($4 000 / ~48 mln so'mdan) qo'shilishi mumkin."
+            ],
+            [
+              "Kampaniyani necha kunda ishga tushirish mumkin?",
+              "Indoor va statik TRC joylashuvlari uchun tayyorlash 5 ish kunigacha, to'liq ishga tushirish 5-10 ish kunini oladi."
+            ],
+            [
+              "Shartnoma va to'lov hujjatlari qanday rasmiylashtiriladi?",
+              "Shartnoma «MAERO» MChJ (STIR 310905670, Toshkent, Kichik Beshog'och ko'chasi, 70) orqali QQSsiz tuziladi va Didox orqali EHF yuboriladi."
+            ]
+          ],
+          "relatedTitle": "Indoor va tashqi reklama bo'yicha keyingi sahifalar",
+          "relatedLinks": [
+            [
+              "/mall-ads",
+              "Savdo markazlarida reklama"
+            ],
+            [
+              "/led-screens",
+              "Toshkentda LED ekranlar"
+            ],
+            [
+              "/event-management",
+              "BTL va tadbirlar"
+            ],
+            [
+              "/pricing/toshkent-tashqi-reklama-narxlari",
+              "Toshkent tashqi reklama narxlari"
+            ],
+            [
+              "/pricing/metro-avtobus-reklama-narxi",
+              "Metro va avtobus reklama narxlari"
+            ]
+          ],
+          "closeTitle": "Toshkent TRC bo'yicha bo'sh joylar va smeta kerakmi?",
+          "closeText": "Maqsadli auditoriya, kerakli tuman va budjet mo'ljalini yuboring. 48 soat ichida indoor ekranlar va ochiq narxlar bilan reja beramiz.",
+          "freshness": "Ma'lumotlar tekshirilgan sana: 2026-12-22. Boshlang'ich stavkalar TRC operatorlarining mavjud joylariga ko'ra brifdan keyin tasdiqlanadi.",
+          "homeLabel": "Bosh sahifa",
+          "sectionLabel": "Xizmatlar"
+        },
+        "ru": {
+          "title": "Цены на рекламу в торговых центрах (ТРЦ) Ташкента – 2026 | Muna Media",
+          "description": "Цены на рекламу в ТРЦ и indoor-экранах Ташкента от 12 000 000 сум/мес. Модель 15% Open-Book (ООО «MAERO», Без НДС), подготовка до 5 рабочих дней.",
+          "h1": "Цены на рекламу в торговых центрах (ТРЦ) и indoor-экранах",
+          "eyebrow": "MUNA MEDIA / ПРАЙС НА ТРЦ И INDOOR",
+          "intro": "Цены на рекламу в торговых центрах (ТРЦ) и на indoor-экранах Ташкента начинаются от 12 000 000 сум/мес. Итоговая сумма зависит от типа экрана, этажа, трафика и объёма печати/монтажа.",
+          "verdictTitle": "Короткий ответ: ставка, сроки и комиссия",
+          "verdictBody": "Muna Media (ООО «MAERO», ИНН 310905670, Без НДС) работает по модели 15% Open-Book: реальная ставка оператора ТРЦ всегда видна в смете. Подготовка занимает до 5 рабочих дней, запуск кампании – 5-10 рабочих дней. Адресную смету отправляем за 48 часов.",
+          "primaryCta": "Получить локации в ТРЦ",
+          "secondaryCta": "Рассчитать бюджет",
+          "metaLine": "Обновлено: 2026-12-22 · Ташкент · ООО «MAERO» (Без НДС) · Ответ команды: 15 минут",
+          "tocTitle": "В этом прайс-листе",
+          "toc": [
+            [
+              "#format-rates",
+              "1. Таблица цен: ТРЦ и indoor-форматы"
+            ],
+            [
+              "#cost-drivers",
+              "2. 5 факторов стоимости в ТРЦ"
+            ],
+            [
+              "#scope-split",
+              "3. Состав 15% Open-Book и отдельные расходы"
+            ],
+            [
+              "#worked-example",
+              "4. Учебный расчёт сметы и калькулятор"
+            ],
+            [
+              "#confidence",
+              "5. Гарантии, ограничения и сводка для CFO"
+            ],
+            [
+              "#faq",
+              "6. Частые вопросы о рекламе в ТРЦ"
+            ]
+          ],
+          "tableSectionTitle": "Стартовые ставки на рекламу в ТРЦ и смежные форматы в Ташкенте",
+          "tableSectionIntro": "Ниже собраны актуальные стартовые ориентиры по торговым центрам и соседним наружным/BTL-носителям. Конкретные ТРЦ и свободные слоты подтверждаются за 48 часов после брифа.",
+          "tableCaption": "Ориентиры аренды indoor-рекламы в ТРЦ (Без НДС)",
+          "tableHeads": [
+            "Формат",
+            "Стартовая цена",
+            "Срок подготовки",
+            "Печать и монтаж",
+            "Для каких задач подходит"
+          ],
+          "tableRows": [
+            [
+              "ТРЦ и indoor-экраны",
+              "от 12 000 000 сум/мес",
+              "до 5 раб. дней; запуск 5-10 раб. дней",
+              "Зависит от формата (отдельной строкой)",
+              "Контакт с покупателем рядом с точкой выбора"
+            ],
+            [
+              "Уличные LED-экраны у входа",
+              "от 6 800 000 сум/мес",
+              "Адаптация до 5 раб. дней; запуск 1-3 дня",
+              "Не требуется (цифровой файл)",
+              "Привлечение потока снаружи к ТРЦ"
+            ],
+            [
+              "Медиафасады",
+              "от 10 700 000 сум/мес",
+              "до 5 раб. дней; запуск 1-3 дня",
+              "Не требуется (цифровой файл)",
+              "Крупный имиджевый охват на магистралях"
+            ],
+            [
+              "Остановки рядом с ТРЦ",
+              "от 3 700 000 сум/мес",
+              "до 5 раб. дней",
+              "Отдельная строка в смете",
+              "Навигация пешеходного трафика ко входу"
+            ],
+            [
+              "BTL-активации и открытия (доп.)",
+              "от $4 000 (~48 млн сум)",
+              "По брифу и сценарию",
+              "Отдельная смета",
+              "Презентации, дегустации и промо-стойки"
+            ]
+          ],
+          "driversTitle": "5 факторов цены на рекламу в торговых центрах",
+          "driversIntro": "Атриумный LED-экран и стандартный пилон на верхнем этаже стоят по-разному. При проверке предложения оцените пять критериев:",
+          "drivers": [
+            [
+              "Уровень ТРЦ и трафик",
+              "Флагманские семейные моллы с высокой посещаемостью стоят дороже районных торговых комплексов."
+            ],
+            [
+              "Тип экрана или конструкции",
+              "Подвесные LED-экраны в атриуме, вертикальные цифровые тотемы, оклейка эскалаторов и лифтов тарифицируются отдельно."
+            ],
+            [
+              "Этаж и зона покупателя",
+              "Максимальную частоту контакта дают главный вход, фудкорт и кассовая зона гипермаркета."
+            ],
+            [
+              "Адаптация ролика и производство",
+              "Для цифровых экранов печать не нужна, но пересборка видео под формат занимает до 5 рабочих дней. Для статики печать и монтаж оплачиваются отдельно."
+            ],
+            [
+              "Комбинация с BTL и промоутерами",
+              "Если нужна промо-стойка или дегустация в атриуме, производство и персонал считаются отдельной BTL-сметой (ориентир от $4 000)."
+            ]
+          ],
+          "scopeTitle": "Что входит в 15% Open-Book, а что оплачивается отдельно",
+          "includedTitle": "Входит в работу Muna Media (15% Open-Book)",
+          "includedItems": [
+            "Подбор ТРЦ и indoor-точек под профиль аудитории и ваши магазины",
+            "Проверка свободных слотов, ставок и требований администрации ТРЦ",
+            "Открытая смета с разделением аренды, производства и 15% комиссии",
+            "Техническая проверка видеороликов и макетов до загрузки",
+            "Фото- и видеоотчёт после запуска и подтверждение выходов",
+            "Единый договор с ООО «MAERO» (ИНН 310905670, Без НДС) и ЭСФ в Didox"
+          ],
+          "excludedTitle": "Отдельные строки бюджета (по счёту оператора и подрядчиков)",
+          "excludedItems": [
+            "Прямая стоимость аренды поверхностей у оператора торгового центра",
+            "Печать статики, изготовление каркасов, ночной монтаж и демонтаж",
+            "Производство 3D-роликов, видеосъёмка или разработка креатива с нуля",
+            "Застройка промо-стоек, аренда мебели и работа промоутеров",
+            "Дополнительные сборы ТРЦ за ночной доступ или охрану монтажа"
+          ],
+          "exampleTitle": "Учебный расчёт сметы: 2 точки в ТРЦ + уличный LED (1 мес.)",
+          "exampleNote": "Это иллюстративный расчёт по утверждённым стартовым ставкам для понимания структуры бюджета, а не отчёт по клиенту.",
+          "exampleRows": [
+            [
+              "2 indoor-позиции в ТРЦ (12 000 000 сум x 2)",
+              "24 000 000 сум",
+              false
+            ],
+            [
+              "1 уличный LED-экран у входа (опционально)",
+              "6 800 000 сум",
+              false
+            ],
+            [
+              "База медиа-аренды (indoor + наружная)",
+              "30 800 000 сум",
+              false
+            ],
+            [
+              "Агентская комиссия (15% Open-Book, ООО «MAERO»)",
+              "4 620 000 сум",
+              false
+            ],
+            [
+              "Печать статики, монтаж или промо-стойка",
+              "Отдельной строкой по смете подрядчика",
+              false
+            ],
+            [
+              "Итого медиабаза + комиссия (Без НДС)",
+              "35 420 000 сум",
+              true
+            ]
+          ],
+          "estTitle": "Калькулятор бюджета рекламы в ТРЦ и indoor",
+          "estIntro": "Укажите число точек в ТРЦ, срок в месяцах и ставку за 1 место, чтобы увидеть медиабазу и комиссию 15% Open-Book.",
+          "estFields": [
+            [
+              "units",
+              "Количество точек в ТРЦ",
+              "2"
+            ],
+            [
+              "months",
+              "Срок размещения (мес.)",
+              "1"
+            ],
+            [
+              "rate",
+              "Ставка за 1 точку в месяц (сум)",
+              "12000000"
+            ],
+            [
+              "prod",
+              "Печать, монтаж или BTL (сум, опционально)",
+              "0"
+            ]
+          ],
+          "estBtn": "Рассчитать смету",
+          "estInitial": "Введите значения и нажмите «Рассчитать смету».",
+          "confidenceTitle": "Гарантии и кому формат не подойдёт",
+          "guardrailsTitle": "Контроль до и после оплаты",
+          "guardrails": [
+            "Прозрачность 15% Open-Book: никаких скрытых наценок к прайсу ТРЦ.",
+            "До оплаты согласовываем этаж, актуальное фото точки и график трансляции.",
+            "После запуска предоставляем фото- и видеоотчёт по каждой поверхности.",
+            "Смета за 48 часов, ответ команды за 15 минут."
+          ],
+          "disqualifiersTitle": "Кому формат не подходит",
+          "disqualifiers": [
+            "Проектам с бюджетом до 10 млн сум, ориентированным только на онлайн-заявки – быстрее сработают поиск или Telegram.",
+            "Запросам на работу за процент от продаж – Muna Media отвечает за маркетинг и размещения, отдел продаж остаётся у клиента.",
+            "BTL-активациям без подтверждённых дат открытия и локации – сначала фиксируется бриф."
+          ],
+          "cfoTitle": "Сводка для руководства и CFO",
+          "cfoDesc": "Скопируйте условия размещения в ТРЦ Ташкента и реквизиты ООО «MAERO» одним кликом.",
+          "cfoBtn": "Скопировать сводку",
+          "cfoCopied": "Скопировано – можно вставить в письмо или Telegram руководителю.",
+          "cfoError": "Браузер не разрешил копирование.",
+          "cfoText": "Реклама в ТРЦ и indoor-экранах Ташкента (Muna Media / ООО «MAERO», ИНН 310905670, Без НДС): от 12 000 000 сум/мес (подготовка до 5 раб. дней, запуск 5-10 раб. дней). Печать и монтаж отдельно. Комиссия: 15% Open-Book. Смета за 48 ч. Контакт: +998 90 138 13 13 | info@munamedia.me",
+          "faqTitle": "Частые вопросы о ценах на рекламу в ТРЦ Ташкента",
+          "faq": [
+            [
+              "Сколько стоит реклама в торговых центрах Ташкента?",
+              "Размещение в ТРЦ и на indoor-экранах начинается от 12 000 000 сум/мес (печать и монтаж отдельно). Адресная смета собирается за 48 часов."
+            ],
+            [
+              "Нужна ли печать для indoor LED-экранов?",
+              "Нет, для цифровых экранов печать не требуется. Понадобится только техническая адаптация видеоролика под разрешение экрана (до 5 рабочих дней)."
+            ],
+            [
+              "Можно ли добавить промо-стойку или дегустацию?",
+              "Да. BTL-активации и запуски рассчитываются отдельной сметой (ориентир от $4 000 / ~48 млн сум)."
+            ],
+            [
+              "За сколько дней запускается кампания?",
+              "Подготовка занимает до 5 рабочих дней, стандартный запуск indoor-кампании – 5-10 рабочих дней."
+            ],
+            [
+              "Как оформляются договор и ЭСФ?",
+              "Договор заключается с ООО «MAERO» (ИНН 310905670, Ташкент, ул. Кичик Бешагач, 70), Без НДС, закрывающие документы через Didox."
+            ]
+          ],
+          "relatedTitle": "Смежные разделы по indoor и наружной рекламе",
+          "relatedLinks": [
+            [
+              "/ru/mall-ads",
+              "Реклама в торговых центрах"
+            ],
+            [
+              "/ru/led-screens",
+              "LED-экраны в Ташкенте"
+            ],
+            [
+              "/ru/event-management",
+              "BTL и мероприятия"
+            ],
+            [
+              "/ru/pricing/toshkent-tashqi-reklama-narxlari",
+              "Цены на наружную рекламу в Ташкенте"
+            ],
+            [
+              "/ru/pricing/metro-avtobus-reklama-narxi",
+              "Цены на рекламу в метро и автобусах"
+            ]
+          ],
+          "closeTitle": "Нужны свободные локации в ТРЦ Ташкента за 48 часов?",
+          "closeText": "Укажите целевую аудиторию, районы и бюджет. Пришлём подборку экранов и открытую смету.",
+          "freshness": "Дата проверки ставок: 2026-12-22. Конкретные ТРЦ и слоты подтверждаются по наличию на момент брифа.",
+          "homeLabel": "Главная",
+          "sectionLabel": "Услуги"
+        }
+      }
+    }
+  ]
+}
